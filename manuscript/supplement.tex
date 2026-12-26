@@ -1,0 +1,154 @@
+% Compile as a second root document with pdfLaTeX.
+\documentclass[journal,onecolumn]{IEEEtran}
+\usepackage[T1]{fontenc}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage{graphicx,amsmath,amssymb,booktabs,array,xcolor}
+\definecolor{ink}{HTML}{123C53}
+\definecolor{accent}{HTML}{006E68}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=black]{hyperref}
+\input{authors}
+\hypersetup{pdftitle={Measurement Validity and Prognostic Analyses in Colon Cancer},pdfauthor={\authornames}}
+\graphicspath{{figures/}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\newcommand{\D}{\ensuremath{\Delta\rho}}
+\newcommand{\um}{\ensuremath{\mu\mathrm{m}}}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{ink}#1\par}\smallskip{\color{accent}\hrule height .6pt}\medskip}
+\newcommand{\sub}[1]{\par\medskip\textbf{#1}\quad}
+\makeatletter
+\let\plaininput\@@input
+\newcommand{\fc}[1]{{\def\@captype{figure}\caption{#1}}}
+\newcommand{\tc}[1]{{\def\@captype{table}\caption{#1}}}
+\makeatother
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{1em}
+\renewcommand{\arraystretch}{1.22}
+\begin{document}
+\raggedbottom
+\markboth{Lymphocyte Assessment in Colon Cancer \quad / \quad Supplementary Analyses}{Supplementary Analyses}
+\begin{center}
+{\Large\bfseries Measurement Validity and Prognostic Analyses\par}
+{\small Supplement to \emph{Whole-Tissue AI Scores and Compartment-Specific Lymphocyte Grades in Colon Cancer}\par}
+{\normalsize\authornames\par}
+\end{center}
+\begingroup\fontsize{9.4}{10.8}\selectfont\setlength{\parskip}{2pt}
+\head{S1. Grade distributions, error channels and alternate measurements}
+\sub{Simulation under equal latent associations}
+Let $X^*$ be a standard normal score and $G^*_k=aX^*+\sqrt{1-a^2}\epsilon_k$ for compartment $k$. The errors are standard normal, independent of $X^*$, with correlation $(b-a^2)/(1-a^2)$. The mean of two fitted polyserial correlations gave $a=0.39731$. Calibration to the manual grade correlation gave $b=0.85608$. Within each simulated sample of 392 patients we sorted each grade and imposed its observed counts. The central 95\% of simulated contrasts ranged from $-0.051$ to 0.102. Of 200,000 simulations, 186 reached the observed gap in its direction and 187 in absolute magnitude. These are conditional model checks. For example, the underlying threshold model expected about 0.05 cases with $E=1$ and $S=0$, compared with two observed.
+
+\sub{Expected additional grading error}
+For codes $i,j\in\{0,1,2,3\}$, set $U_{ij}=1\{j=\min(i+1,3)\}$ and $L_{ij}=1\{j=\max(i-1,0)\}$. The transition matrix is $(1-q)I+qA$ for $A\in\{U,L,(U+L)/2\}$. We multiplied category counts and sums of centred AI ranks by this matrix. For expected category counts $m_j$, the new midrank is $\sum_{k<j}m_k+(m_j+1)/2$. Computing the weighted covariance and variance then gives the correlation for the implied distribution. This calculation does not overwrite grades or estimate the reader's actual confusion matrix.
+
+\begin{center}
+\includegraphics[width=.75\linewidth]{grading-error.pdf}
+\fc{Expected difference between the AI correlations with stromal and epithelial grade across one-compartment error scenarios. The other grade remains fixed. Shading shows 95\% pointwise bootstrap intervals for symmetric moves. Attempted changes at the end of the scale may leave a label unchanged.}
+\end{center}
+The grid crossed three error directions and eleven probabilities in each compartment ($3\times11$ choices per grade, 1,089 combinations). Figure S1 varies the error probability for one grade while holding the other at zero. Stromal-only attempts at 50\% left gaps of 0.048 for upward moves and 0.026 for downward moves. Epithelial-only errors left positive lower limits throughout. Holding all other measurements fixed is a sensitivity assumption.
+
+\begin{center}
+\tc{Matched differences from Saltz in 324 colon cancers}
+\footnotesize
+\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Zhang measure & \D & Change (95\% CI) & $P$ & Holm $P$ & Equivalence $P$ & Holm $P$\\
+\midrule
+Whole tissue & 0.080 & $-0.067$ ($-0.144$, 0.005) & 0.0785 & 0.1570 & 0.6852 & 1.0000\\
+Tumour restricted & 0.060 & $-0.088$ ($-0.165$, $-0.017$) & 0.0217 & 0.0651 & 0.8415 & 1.0000\\
+Stromal cell density & 0.037 & $-0.111$ ($-0.187$, $-0.038$) & 0.0042 & 0.0168 & 0.9401 & 1.0000\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Changes subtract Saltz (\D\ 0.148). Equivalence uses the larger of the two one-sided probabilities at $\pm0.05$ and requires a 95\% interval within both margins. The density interval excludes zero but overlaps $-0.05$. Combining mild and moderate grades gave 0.063 in 392 patients. The original draws were not retained. The planned equivalence analysis left this test unperformed and counted four slots in both Holm adjustments.
+
+\sub{Selection and coding}
+The 392 graded and 22 ungraded colon cases had median ages of 69 and 62.5 years and median scores of 6.51\% and 5.80\%. Stage was known in 381 and 22, respectively. Genomic eligibility was not required. Grasso S23 lists 17 included patients for low tumour coverage (10), unavailable alignment (4), low normal coverage (2) or no tumour sample (1). The latter is a genomic exclusion code. Restriction to S1 left 375.
+
+We replayed 10,000 paired patient draws (seed 22886), reproducing the archived regrouping summaries. Merging 0--1, 1--2 or 2--3 in both grades changed \D\ by 0.022 ($-0.073$, 0.116), $-0.083$ ($-0.158$, $-0.010$) and $-0.001$ ($-0.007$, 0.006), respectively. These post hoc, pointwise intervals neither resolve the published coding nor change the equivalence tests.
+
+\endgroup
+\newpage
+\head{S2. Human assessments and molecular comparisons}
+\sub{Phenotypes}
+Two pathologists reviewed 616 TCGA colorectal images in Wu \emph{et al.} [21]. Of 254 cases with adequate images and an evaluable invasive margin, 189 in file 1i matched our cohort. The other 65 were outside our series and 203 of our 392 patients lacked a phenotype. Reader-specific calls and exact section identity could not be verified.
+
+Deserts have sparse infiltration, excluded tumours retain lymphocytes in stroma and inflamed tumours permit contact with malignant cells. For each nominal comparison we averaged $1(x_a>x_b)+\tfrac12 1(x_a=x_b)$ over cross-group pairs and resampled patients within phenotype. Saltz medians (quartiles) were 5.09\% (2.08--9.87) in deserts, 8.09\% (4.39--13.26) in excluded and 9.68\% (6.54--15.21) in inflamed tumours.
+
+\begin{center}
+\tc{Patient-linked comparisons of human assessments, RNA expression and the image score}
+\renewcommand{\arraystretch}{1.07}
+\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Comparison & Estimate & 95\% CI & Raw $P$ & Holm $P$\\
+\midrule
+\multicolumn{5}{l}{\emph{Probability of a higher value in the first group, null 0.5}}\\
+Inflamed versus excluded, AI & 0.564 & 0.452 to 0.669 & 0.2516 & 0.2516\\
+Inflamed versus excluded, stromal grade & 0.685 & 0.595 to 0.772 & 0.0002 & 0.0010\\
+Inflamed versus excluded, epithelial grade & 0.616 & 0.519 to 0.713 & 0.0186 & 0.0372\\
+Excluded versus desert, AI & 0.640 & 0.547 to 0.731 & 0.0031 & 0.0093\\
+Inflamed versus desert, AI & 0.699 & 0.603 to 0.788 & 0.0002 & 0.0010\\
+\midrule
+\multicolumn{1}{l}{Stromal minus epithelial probability (post hoc)} & 0.069 & $-0.003$ to 0.139 & --- & ---\\
+\midrule
+\multicolumn{5}{l}{\emph{Visual stromal percentage, null zero}}\\
+2022 series, AI--area correlation & 0.060 & $-0.055$ to 0.171 & 0.3056 & 1.0000\\
+2022 series, change in \D\ with adjustment & 0.0009 & $-0.0066$ to 0.0083 & 0.6528 & 1.0000\\
+2021 series, AI--area correlation & 0.040 & $-0.076$ to 0.155 & 0.4883 & 1.0000\\
+2021 series, change in \D\ with adjustment & 0.0006 & $-0.0066$ to 0.0070 & 0.7052 & 1.0000\\
+\midrule
+\multicolumn{5}{l}{\emph{AI correlation difference minus transcript correlation difference, null zero}}\\
+\textit{CD3E} & 0.134 & 0.038 to 0.232 & 0.0067 & 0.0134\\
+\textit{CD8A} & 0.188 & 0.083 to 0.296 & 0.0004 & 0.0020\\
+\textit{CD3D} & 0.107 & 0.012 to 0.204 & 0.0311 & 0.0311\\
+\textit{CD8B} & 0.150 & 0.046 to 0.253 & 0.0044 & 0.0132\\
+\textit{PTPRC} & 0.152 & 0.051 to 0.255 & 0.0029 & 0.0116\\
+\midrule
+\multicolumn{5}{l}{\emph{Common latent scale (post hoc, 391 patients). Last two columns give the correlations with each grade.}}\\
+Indicator & Gap & AI minus gene (95\% CI) & Stromal & Epithelial\\
+Saltz & 0.152 & --- & 0.464 & 0.312\\
+\textit{CD3E} & $-0.021$ & 0.173 (0.067 to 0.279) & 0.498 & 0.518\\
+\textit{CD8A} & $-0.103$ & 0.255 (0.147 to 0.364) & 0.474 & 0.577\\
+\textit{CD3D} & 0.014 & 0.137 (0.028 to 0.244) & 0.506 & 0.492\\
+\textit{CD8B} & $-0.074$ & 0.225 (0.111 to 0.340) & 0.247 & 0.321\\
+\textit{PTPRC} & $-0.014$ & 0.166 (0.055 to 0.279) & 0.351 & 0.364\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Intervals are pointwise over 10,000 patient bootstrap draws. Holm correction applies separately to the three blocks with tests. For the 391 tumours the five rank-based transcript gaps in table order were 0.014, $-0.040$, 0.041, $-0.003$ and $-0.004$. All differences use unrounded estimates.
+
+For the post hoc probability difference we kept both grades together in each draw of 49 inflamed and 61 excluded cases. Neither this comparison nor the post hoc latent-scale contrasts entered the Holm families.
+
+\sub{Stromal area}
+Ravensbergen \emph{et al.} [22], [23] assessed a stroma-rich field. The 2022 series used two trained observers and repeat readings in a subset. We matched 311 of 333 and 300 of 335 cases, with identical percentages in 296 shared records. Adjustment changed \D\ from 0.172 to 0.173 and from 0.176 to 0.177, respectively.
+
+\sub{Latent measurement model}
+A unit-variance immune factor oriented toward \textit{CD3E} linked normal scores for AI and RNA with latent probit grades. Both models allowed residual dependence within \textit{CD3E}/\textit{CD3D} and \textit{CD8A}/\textit{CD8B}. Only the expanded model added dependence between $X$ and latent $S$. For the post hoc check we re-estimated normal scores and grade thresholds (S3) in each paired draw. All 10,000 draws were valid. The Saltz gap was 0.152 (0.076 to 0.230). These are marginal latent correlations. Repeat-measure reliability remains unknown.
+
+\newpage
+\head{S3. Internal validation, microsatellite status and site heterogeneity}
+\sub{Measurement model checks}
+We minimised unweighted squared discrepancies over 28 pairwise latent correlation moments. Grade thresholds used training counts with 0.5 added in each category. The continuous--ordinal moment divides the normal-score covariance with the observed grade by the sum of standard normal densities at the thresholds. The ordinal pair used a thresholded Gaussian covariance equation. Full-data Jacobian ranks were 10 and 11, matching the free parameter counts. Both implied matrices were positive definite. Root mean squared moment error fell from 0.1081 to 0.0967.
+
+Five fixed folds held 79, 78, 78, 78 and 78 patients. Training cases alone determined transforms and thresholds. The conditional log density of $X$ given RNA and both grades equals its log density given RNA plus the log ratio of the grade rectangle probabilities conditional on RNA with versus without $X$. We integrated the bivariate probabilities numerically. All five folds favoured the expanded model. The patient-weighted mean log scores were $-1.386$ and $-1.328$. All 10,000 paired within-fold bootstrap refits were estimable. The observed gain of 0.058 (95\% CI 0.025 to 0.093) is conditional on the partition and transformed scale. The endpoint here is prediction of the AI measurement.
+
+\sub{Microsatellite interaction}
+The MSI-H and MSS groups contained 61 and 302 patients. The other 29 remained in the primary analysis, including 18 with unknown status and 11 with \textit{POLE} mutation alone. The observed high-minus-stable difference divided by its jackknife standard error of 0.1013 gave $-2.941$. In 10,000 label permutations, 29 absolute statistics reached this magnitude. The plus-one probability was 0.0030. Different grade margins or other group characteristics can violate exchangeability. Studentisation alone cannot make this an exact randomisation test.
+
+In MSI-H and MSS, respectively, median Saltz scores were 6.97\% (quartiles 2.25--14.26) and 6.11\% (2.23--11.16). Counts for grades 0 through 3 were 1/28/29/3 and 47/188/63/4 for stroma, and 14/26/14/7 and 226/59/17/0 for epithelium. Among distinct within-group patient pairs, 43.0\% and 45.4\% tied on $S$, and 28.9\% and 60.0\% on $E$.
+
+Using pooled grade margins, latent grade correlation 0.60 and observed sample sizes, we calibrated a two-sided critical value in 10,000 null simulations. Another 10,000 runs per scenario gave 4.79\% rejection at zero and 6.50\%, 10.61\%, 27.77\% and 56.49\% at planned differences of $+0.05$, $+0.10$, $+0.20$ and $+0.30$. In a post hoc scenario targeting the observed $-0.298$, the simulated mean was $-0.294$. There were 5,434 rejections in 10,000 runs (54.34\%, Wilson Monte Carlo interval 53.36--55.31\%). This describes design sensitivity conditional on the model and cutoff. It supplies no independent evidence for the observed interaction.
+
+\begin{center}
+\includegraphics[width=.81\linewidth]{site_sensitivity.pdf}
+\fc{Site-specific differences between the two AI--grade correlations. Estimates use the 11 eligible tissue source sites covering 374 patients. Intervals for individual sites use valid patient bootstrap samples. The summary estimates a random-effects mean. The wider prediction interval includes estimated between-site variation.}
+\end{center}
+
+\sub{Site sensitivity}
+Site size ranged from 2 to 143. Five sites did not enter the random-effects summary. Two site estimates were undefined because a grade was constant. Among eligible sites, 402 draws for site DM were undefined, leaving 9,598 valid draws. The between-site standard deviation was 0.091. Flooring the Hartung--Knapp variance scale at one gave limits of $-0.009$ to 0.227. The pooled analysis retained all sites. Omitting each site in turn left the pooled estimate positive, which is compatible with substantial heterogeneity across sites.
+
+\input{supplement-images}
+\input{reporting}
+\input{remark}
+\end{document}

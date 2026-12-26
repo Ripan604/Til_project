@@ -75,7 +75,7 @@ The second command saves FigS2.pdf as the source of colorectal-survival.pdf and 
 | Output | Source and generator | Approximate CPU time, excluding downloads |
 |---|---|---|
 | Main I, II and Fig. 3 | paired/manual.py, analysis/paired_checks.py, upgrade/flow.py and upgrade/plot-source/draw.py | Seconds to minutes |
-| Main III, S6, Table S5, Fig. S7 | prediction/risk.py and risk.cpp, upgrade/plot-source/draw.py | Minutes for refits, seconds for artwork |
+| Main III, S6, Table S5, Fig. S8 | prediction/risk.py and risk.cpp, upgrade/plot-source/draw.py | Minutes for refits, seconds for artwork |
 | Main IV | extension/stats/results/simulations.csv, revised RNA and MSI outputs, field_contrasts.csv and performance.csv | Table checked with audit.py in under a second |
 | Main Figs. 1, 2 | upgrade/plot-source/draw.py and upgrade/flow.py | Seconds |
 | Main V | Section IV-C | Interpretive checklist, no additional fitted model |
@@ -86,7 +86,7 @@ The second command saves FigS2.pdf as the source of colorectal-survival.pdf and 
 | Fig. S2 and S3 text | upgrade/structure scripts | Tens of seconds for sites and MSI, about 4 minutes for factor refits |
 | Table S3 and Fig. S3 | upgrade/imaging/validate.py, finnish.py and upgrade/figures.py | Approximately 20 minutes for inference plus plotting |
 | Fig. S4 | extension/vision/alignment.py and the original paired fields | Original complete slide runtime unverified |
-| Figs. S5 and S8 | replication/spatial.py and prognosis/survival.py with upgrade/legacy_figures.py | Seconds to draw from a prepared cache |
+| Figs. S5 and S9 | replication/spatial.py and prognosis/survival.py with upgrade/legacy_figures.py | Seconds to draw from a prepared cache |
 | Main II-F, III-E and IV-B, S5, Table S4, Fig. S6 | pilot20/verify.py, upgrade/pilot_artwork.py | Seconds for verification or drawing from released measurements |
 | S7 and S8 reporting maps | reporting.tex and remark.tex, earlier extension/clinical/crude.csv | Editorial checks, no new model |
 
@@ -109,4 +109,8 @@ From the archive root, supply the directory containing article.tex as the last a
     python research/upgrade/audit.py path/to/extracted-overleaf
     python research/upgrade/number_inventory.py path/to/extracted-overleaf
 
-The first compares 795 rounded numerical entries across 235 groups. The second scans all TeX files for numerical candidates and lists unmatched or ambiguous tokens. Review results/metric_ledger.csv, results/number_inventory.csv and results/number_review.txt under research/upgrade. Printed figures, rounded repeats and contextual interpretation need separate review.
+The first compares 884 rounded numerical entries across 274 groups. The second scans all TeX files for numerical candidates and lists unmatched or ambiguous tokens. Review results/metric_ledger.csv, results/number_inventory.csv and results/number_review.txt under research/upgrade. Printed figures, rounded repeats and contextual interpretation need separate review.
+
+## Pathology audit in version 1.3.0
+
+See ../pathology/README.md for the independent source audit, S1 paired coding changes, field robustness, computational replay and Fig. S7. The public Fig. S4 is a sampling schematic. The local manuscript retains the diagnostic overview and the spatial alignment. The public project does not distribute reader sessions or source slides.

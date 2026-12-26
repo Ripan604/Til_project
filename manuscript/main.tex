@@ -1,0 +1,45 @@
+% Main file for Overleaf. Use pdfLaTeX and BibTeX.
+\documentclass[journal]{IEEEtran}
+\usepackage[T1]{fontenc}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage[nocompress]{cite}
+\usepackage{amsmath,amssymb,graphicx,booktabs,url,xcolor}
+\definecolor{referenceblue}{HTML}{005B75}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=referenceblue,urlcolor=referenceblue]{hyperref}
+\graphicspath{{figures/}}
+\newcommand{\ci}{95\% CI}
+\newcommand{\m}{\ensuremath{\mu\mathrm{m}}}
+\newcommand{\tablenote}[1]{\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize #1\end{minipage}}
+\newcommand{\studytitle}{Whole-Tissue AI Scores and Compartment-Specific Lymphocyte Grades in Colon Cancer}
+\input{authors}
+\hypersetup{pdftitle={\studytitle},pdfauthor={\authornames},pdfsubject={Paired comparison of stromal and intraepithelial grades with a whole-tissue score in colon adenocarcinoma},pdfkeywords={Computational pathology, tumour-infiltrating lymphocytes, colon cancer, survival analysis}}
+\hyphenation{histo-path-ology histo-path-o-log-i-cal lympho-cytes intra-ep-i-the-lial co-lo-rec-tal}
+\setlength{\dbltextfloatsep}{13pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{14pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setcounter{dbltopnumber}{2}
+\newcommand{\D}{\ensuremath{\Delta\rho}}
+\usepackage{array}
+\setlength{\emergencystretch}{1em}
+\begin{document}
+\bstctlcite{IEEEexample:BSTcontrol}
+\title{\studytitle}
+\markboth{Computational Pathology \quad / \quad Lymphocyte Assessment in Colon Cancer}{Bhatia, Miglani and Konar \quad / \quad Lymphocyte Assessment in Colon Cancer}
+\maketitle
+\raggedbottom
+\input{article}
+
+
+% A single bibliography closes the manuscript.
+\clearpage
+\begingroup
+\renewcommand{\IEEEbibitemsep}{2.25pt plus .3pt minus .4pt}
+\let\sourceurl\url
+\renewcommand{\url}[1]{\unskip\newline{\fontsize{8}{9.45}\selectfont\sourceurl{#1}}}
+\newcommand{\BIBdecl}{\fontsize{8.3}{9.45}\selectfont\raggedright}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\endgroup
+\end{document}

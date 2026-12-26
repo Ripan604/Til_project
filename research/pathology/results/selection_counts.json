@@ -1,0 +1,14 @@
+{
+  "pilot": {
+    "n": 20,
+    "sites": 5,
+    "largest": 10
+  },
+  "remainder": {
+    "n": 327,
+    "sites": 16,
+    "largest": 140
+  },
+  "known_stage_graded": 381,
+  "known_stage_omitted": 22
+}

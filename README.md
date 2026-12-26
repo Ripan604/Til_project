@@ -2,6 +2,38 @@
 
 Govind Bhatia, Vanshika Miglani and Ripan Konar
 
+## Research review · version 1.3.0
+
+[Faculty brief](research/pathology/MEETING.md) · [IEEE paper](reports/Colon_Cancer_Lymphocyte_Assessment.pdf) · [Supplement](reports/Measurement_Validity_and_Prognostic_Analyses.pdf) · [Review questions](research/pathology/REVIEW.md) · [Editable IEEE sources](manuscript) · [Data sources](research/pilot20/SOURCES.md)
+
+**Research use only.** The authors' final verification, complete disclosures and institutional review determination are outstanding. No clinical validation, regulatory authorisation, external patient validation, DOI or peer review is claimed.
+
+| Question | Finding |
+|---|---|
+| Which grade tracked the pooled score? | In 392 patients the stromal minus epithelial correlation difference was 0.146 (95% interval 0.072 to 0.219). The difference weakened after combining the middle grades. |
+| Did the image implementation run? | All 20 scans passed. A complete second pass reproduced all 960 field totals. There was patient overlap with the main analysis. |
+| Is an inflammatory prediction a lymphocyte? | In annotated DigestPath biopsy fields, 761 of 1,147 matched a lymphocyte. This recovered 31.5% of the labelled lymphocytes. These figures cannot calibrate TCGA measurements. |
+| Is there demonstrated prognostic gain? | Added two-year discrimination and clinical net benefit were not established. |
+
+The [technical review](research/pathology/README.md) gives commands to rerun all new analyses. To reproduce the main uncertainty checks and reader tooling, use a fresh environment as specified there. The reader [protocol](research/pathology/reader/Protocol.md) and viewer generator ship without any images, keys, approvals or real ratings. The public manuscript omits private contact details and uses a design schematic in Fig. S4 in place of the local tissue thumbnail. The original data and precomputed parameters are subject to source-specific restrictions. The [reference index](manuscript/Reference_Index.html) contains fallback routes for sources that block automated retrieval. Download it before opening locally.
+
+### Offline checks
+
+Starting in a clean clone before generating any output, run
+
+    python -B verify_archive.py
+    python -B research/pilot20/verify.py
+    python -B research/upgrade/refit.py offline
+    python -B provenance/verify_history.py
+
+With the scientific environment installed, also run
+
+    python -B research/pathology/test.py
+
+[Source selection](research/pathology/results/selection.csv) · [Grade sensitivity](research/pathology/results/grade_changes.csv) · [Cell estimates](research/pathology/results/cell_metrics.csv) · [Pilot robustness](research/pathology/robustness/results) · [Independent reconstruction](research/pathology/results/independent.txt) · [Numerical review](research/upgrade/results/number_review.txt)
+
+## Study and provenance
+
 Analysis software and aggregate results for a retrospective study of paired histological grades in 392 TCGA colon adenocarcinomas. The analysis compares published whole-tissue AI scores against two separate grades. It includes a secondary mortality analysis, tissue classification benchmarks and two image pilots. This work does not validate cell localisation, clinical use or an individual prediction tool.
 
 ## Verification from the extracted directory
@@ -12,7 +44,7 @@ Use CPython 3.10.11 with assertions enabled. The first two commands use the Pyth
     python research/upgrade/refit.py offline
     python provenance/verify_history.py
 
-Read provenance/README.md for the dated plans, commit corrections and limits of the evidence. Local plans were not publicly preregistered. The code checks 795 numerical entries across 235 groups. To compare the results directly with manuscript source, extract the separate IEEE project into a new directory and supply that directory to python research/upgrade/audit.py as its only argument. The latter operation updates the local metric ledger.
+Read provenance/README.md for the dated plans, commit corrections and limits of the evidence. Local plans were not publicly preregistered. The code checks 884 numerical entries across 274 groups. To compare the results with the supplied LaTeX, use python research/upgrade/audit.py manuscript in a fresh working copy. The latter operation updates the local metric ledger.
 
 ## Contents
 

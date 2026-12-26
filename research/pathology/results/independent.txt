@@ -1,0 +1,20 @@
+Source rebuild 556 -> 555 -> 414 COAD -> 392 paired. Every grade, score, stage, MSI, differentiation, age, sex, OS and time agrees.
+Paired in S1 and S23: 375 17
+S23 reasons: {'Low coverage in tumor': 10, 'Could not obtain hg18 or hg19 alignment from CGHub': 4, 'Low coverage in normal': 2, 'No tumor sample': 1}
+Primary d,rho CI [0.14602332 0.07218242 0.21890472]
+S1 sensitivity 375 [0.14093892 0.06430616 0.21808387]
+E rho, tau_b, binary AUC [0.2794850060489512, 0.21889901057663702, 0.6734375]
+S rho, tau_b, binary AUC [0.42550832140031897, 0.3392090055466888, 0.7222063628001397]
+MSI difference -0.29798251492912253
+Matched scores [0.14780476483485278, 0.08047233837452572, 0.05950543895571453, 0.03687572157346758]
+cohort colon n/deaths overall, deaths by 2y, controls, censored 366 79 49 178 139
+  log-time model AI 0 max beta difference 2.2107515817992862e-10
+  prediction [0.15469  0.155864 0.692604 0.120552 0.799445] max discrepancy 4.982180001888992e-09
+  log-time model AI 1 max beta difference 1.3985016478201828e-09
+  prediction [0.154623 0.155864 0.680798 0.121438 0.764386] max discrepancy 2.871357263067864e-09
+cohort MSI n/deaths overall, deaths by 2y, controls, censored 340 74 45 167 128
+  log-time model AI 0 max beta difference 7.231264476104116e-10
+  prediction [0.152897 0.154075 0.704959 0.121958 0.730513] max discrepancy 3.764069278489046e-09
+  log-time model AI 1 max beta difference 2.443570512600246e-09
+  prediction [0.153182 0.154075 0.694245 0.123214 0.691728] max discrepancy 4.563740718666054e-09
+PASS. Source joins, primary rank statistic with interval, paired sensitivity, adjusted Efron coefficients, time curves, risk sets and all 20 prediction point estimates. No patient-level outputs.

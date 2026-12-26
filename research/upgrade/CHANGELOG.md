@@ -1,3 +1,9 @@
+# Update for version 1.3.0
+
+See [the pathology review](../pathology/REVIEW.md) and [analysis notes](../pathology/README.md). The current manuscript includes ten supplementary pages, nine supplementary figures, 884 checked entries in 274 groups, 69 DigestPath regions, the full-slide pilot replay and case-selection checks. The sensitivity analysis replays the grade draws as post hoc contrasts. The original equivalence family is unchanged. The public GitHub record does not supply a DOI. No investigator verification or clinical approval is implied. The older audit below documents the state of version 1.2.0, including at that point no public deposit. Its statements about correspondence do not establish current correspondence status.
+
+---
+
 # Scientific revision and audit record
 
 **Whole-Tissue AI Scores and Compartment-Specific Lymphocyte Grades in Colon Cancer**

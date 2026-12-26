@@ -1,0 +1,29 @@
+\newpage
+\begingroup
+\setlength{\parskip}{3.0pt}
+\head{S5 (continued). Sampling stability and cell identity}
+\fontsize{10}{11.75}\selectfont
+
+\sub{Selection of diagnostic slides}
+The 20 smallest eligible scans came from five sites, with ten scans from one site. The other 327 came from 16 sites. Median file sizes were 128 and 595 MB. Median tumour-patch positivity was 11.38\% versus 12.57\%, and median published stromal density was 543 versus 538/mm$^2$. The probability that a selected value exceeded an unselected one, splitting ties equally, was 0.474 for positivity and 0.492 for stromal density. Similar medians cannot remove selection by scanner, tissue area or site.
+
+\sub{Precision of the field sample}
+Reprocessing all 20 scans on a GPU reproduced the CPU totals for detected nuclei, inflammatory nuclei and positive U-Net pixels in each of 960 cores. These checks assess computation, not cell identity.
+Of the 960 accepted cores, 718 had no predicted inflammatory nucleus and 49 had no nuclear detection of any kind. Across 10,000 resamples of 20 complete slides, the central 95\% of median densities was 233--730/mm$^2$. For U-Net area the corresponding range was 0.55--1.12\%. These post hoc intervals describe reweighting of selected slides. They exclude model error and cannot quantify transport to the other 327.
+
+Using a nominal rather than calibrated core area changed the median from 385 to 387/mm$^2$. In each of 10,000 random splits, we divided the 48 accepted fields on each slide into two disjoint sets of 24 and correlated the two rankings of 20 slides. The median Spearman correlation was 0.686 for inflammatory density (central 95\% of splits 0.498--0.833) and 0.669 for nuclear area (0.475--0.823). The median across splits of the median absolute density difference between halves was 202/mm$^2$. The splits reuse fields and are not independent replicates.
+
+Requiring 80\% instead of 70\% coverage in both windows retained 839 fields and at least 24 per slide. At 90\%, 626 remained and only 14 slides retained at least 24. We drew no replacements. The median density was 773/mm$^2$ on ten upsampled slides versus 304/mm$^2$ on ten downsampled slides. The interval for their difference was wide ($-140$ to 867/mm$^2$, resampling slides within groups). Different cases supplied the two groups, so the contrast cannot isolate resampling effects.
+
+\sub{What do the inflammatory predictions represent?}
+We applied both fixed models to all 69 DigestPath biopsy regions in the Lizard release [32]. U-Net training used CRAG, GlaS and PanNuke, with CoNSeP for threshold choice. DigestPath was excluded from both steps, although we had previously inspected whole-region performance. Lizard labels were produced with algorithmic assistance, including HoVer-Net, and expert refinement. They are an imperfect reference. We cannot exclude pretraining overlap between some sources and TCGA.
+
+At approximately 0.5~\um/pixel we tiled from the upper left, omitted incomplete borders and kept 1,035 of 1,175 nonoverlapping $256\times256$ windows under the same 70\% rule. We doubled the central $128\times128$ pixels for HoVer-Net. Within the common $64\times64$ native core, we paired predicted and reference nuclear centres without using class, maximising the number of one-to-one matches within six native pixels and then minimising total distance. This tolerance of about 3~\um\ allows small centring differences. At four and eight pixels, the lymphocyte match fractions were 0.661 and 0.664.
+
+\begin{center}
+\includegraphics[width=.96\linewidth]{cell-check.pdf}
+\fc{Correspondence with DigestPath annotations. For the first two rows, precision is the fraction of predicted inflammatory centroids matched to the specified target, and recall is the fraction of target centroids recovered. The broader grouping includes lymphocytes, plasma cells and granulocytes. The final row compares U-Net and annotated lymphocyte pixels. Pooled ratios use 95\% percentile intervals from 10,000 resamples of whole regions. Regions may share patients, so intervals may be too narrow.}
+\end{center}
+
+Of 1,147 inflammatory predictions, 761 matched lymphocytes, 231 plasma cells, 24 granulocytes, 48 connective tissue cells and five epithelial cells. Another 78 had no match. The source notes duplicate a granulocyte label, so we combined classes 1 and 5 without distinguishing subtypes. The annotations contained 2,413 lymphocytes and 3,164 cells in the broader grouping. The U-Net threshold of 0.80 maximised validation Dice over 19 cutoffs from 0.05 to 0.95. The U-Net predicted 2.79\% nuclear area versus 3.31\% annotated, a difference of $-0.52$ percentage points ($-0.76$ to $-0.28$). Pixel Dice was 0.625 (0.590 to 0.658). These are biopsy-region comparisons. They cannot calibrate TCGA cell counts or assign cells to tumour compartments.
+\endgroup

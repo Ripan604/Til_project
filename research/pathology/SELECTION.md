@@ -1,0 +1,6 @@
+# Additional selection audit
+Local post hoc analysis on 26 December 2026. At the time of this note, sample sizes, prioritisation by file size, pilot median and overlap were known. The within-slide analysis is ongoing. Before calculating the following new contrasts, the goal is to quantify case selection rather than test significance.
+
+Contrast the first 20 versus the other 327 among all 347 verified diagnostic scans. Report the median and interquartile range of file size in decimal MB, the published percentage of tumour patches jointly positive and the supplied stromal inflammatory density. Report the number of represented source sites and largest share, without publishing site keys. Describe separation using the probability a selected value exceeds an unselected one, giving half credit for ties. A value near 0.5 indicates little rank separation for that quantity, not random sampling. Keep every observation, flag missingness and never label these probabilities clinical AUCs. Do not link to new endpoints.
+
+For the principal comparison contrast the 392 graded versus 22 remaining Saltz colon cases with clinical records. Report age, score and stage availability. Verify that the two groups exactly partition the known colon records. No weights or imputation. A difference suggests possible selection. Similar values cannot rule it out.

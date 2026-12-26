@@ -1,0 +1,16 @@
+{
+  "accepted": 960,
+  "counts_matching": 80,
+  "invalid_centroids": 0,
+  "mask_instances_without_info": 0,
+  "model_fields": 80,
+  "model_slides": 20,
+  "objective_20x": 10,
+  "objective_40x": 10,
+  "objective_unknown_or_other": 0,
+  "opaque_pixel_failures": 0,
+  "oversampled_slides": 10,
+  "positions": 3664,
+  "slides": 20,
+  "unet_matching": 80
+}

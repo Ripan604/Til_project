@@ -1,0 +1,7 @@
+metric,quantity,draws,valid,p025,p50,p975
+inflammatory_per_mm2,spearman_between_halves,10000,10000,0.4977362814,0.6861939152,0.8327684207
+inflammatory_per_mm2,median_abs_half_difference,10000,10000,121.7320946741,202.3739811755,284.0415542397
+unet_area_pct,spearman_between_halves,10000,10000,0.4751879699,0.6691729323,0.8225563910
+unet_area_pct,median_abs_half_difference,10000,10000,0.2166748047,0.3545125326,0.5330403646
+nominal_inflammatory_per_mm2,spearman_between_halves,10000,10000,0.4935653782,0.6823601611,0.8273544521
+nominal_inflammatory_per_mm2,median_abs_half_difference,10000,10000,122.0703125000,203.4505208333,284.8307291667

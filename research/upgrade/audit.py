@@ -26,7 +26,7 @@ def textnums(s):
 res=[];mismatches=[];checked=set()
 src={}
 files=['article','results','discussion','table1','table2','risk','supplement','supplement-images','patch-rows']
-files.extend(['remark','pilot','figures/pilot-rows'])
+files.extend(['checks','remark','pilot','figures/pilot-rows'])
 if paper:
     for k in files:src[k]=[textnums(x) for x in (paper/(k+'.tex')).read_text('utf8').splitlines()]
 def check(dest,key,source,values,n=3):
@@ -42,6 +42,65 @@ def check(dest,key,source,values,n=3):
 def add(dest,key,k,r,c='estimate lower upper',n=3):check(dest,key,k,[r[x] for x in c.split()],n)
 R='results';S='supplement';I='supplement-images';T='table2'
 def test():
+    # Post hoc pathology checks, kept separate from the original inference families.
+    base='pathology/results/';rob='pathology/robustness/results/'
+    gr=base+'grade_changes'
+    restrict=first(gr,sample='paired_in_S1',scheme='four_codes')
+    add(R,'genomic S1 restriction',gr,restrict,'n gap lo hi',[0,3,3,3])
+    for scheme in ['merge_01','merge_12','merge_23']:
+        row=first(gr,sample='paired',scheme=scheme)
+        add(S,'paired change '+scheme,gr,row,'change change_lo change_hi')
+        if scheme=='merge_12':add(R,'paired recoding change',gr,row,'change change_lo change_hi')
+    f=base+'selection'
+    def sel(var,column='median'):
+        return [float(first(f,variable=var,group=k)[column]) for k in ['included','remainder']]
+    check(S,'age by grade availability',f,sel('age_at_initial_pathologic_diagnosis'),[0,1])
+    check(S,'score by grade availability',f,sel('til_percentage'),2)
+    C='checks'
+    k=rob+'full_replay';a=js(k)
+    assert a['counts_matching']==a['unet_matching']==a['accepted']==a['model_fields']==960
+    assert all(a[v]==0 for v in ['invalid_centroids','absolute_count_change','absolute_pixel_change','absolute_type2_change','opaque_pixel_failures','mask_instances_without_info'])
+    add(C,'raw scan replay',k,a,'model_slides model_fields',0)
+    k=base+'selection_counts';n=js(k)
+    check(S,'stage available by selection',k,[n['known_stage_graded'],n['known_stage_omitted']],0)
+    check(C,'site counts outside pilot',k,[n['remainder']['n'],n['remainder']['sites']],0)
+    check(C,'scan sizes MB',f,sel('file_MB'),0)
+    check(C,'selected patch positivity',f,sel('tumour_positive_pct'),2)
+    check(C,'published stromal densities',f,sel('sTIL'),0)
+    check(C,'selection probabilities',f,[sel(z,'p_greater_with_half_ties')[0] for z in ['tumour_positive_pct','sTIL']])
+    f=base+'source_exclusions';check(S,'exclusion counts',f,[sum(int(x['cases']) for x in rows(f))]+[x['cases'] for x in rows(f)[:3]],0)
+    k=rob+'screen_totals';add(C,'accepted / no inflammatory / no nucleus',k,rows(k)[0],'fields zero_inflammatory_fields zero_nucleus_fields',0)
+    k=rob+'slide_summaries'
+    for code,dec in [('inflammatory_per_mm2',0),('unet_area_pct',2)]:
+        add(C,'slide bootstrap '+code,k,first(k,metric=code),'boot_low boot_high',dec)
+    k=rob+'split_halves'
+    for row in rows(k)[:4]:
+        if row['quantity']=='spearman_between_halves':add(C,'split halves '+row['metric'],k,row,'p50 p025 p975')
+    add(C,'median absolute difference between halves',k,rows(k)[1],'p50',0)
+    k=rob+'thresholds'
+    add(C,'80% retention',k,rows(k)[2],'n_fields',0)
+    add(C,'90% retention',k,rows(k)[4],'n_fields n_at_least_24',0)
+    k=rob+'denominator';add(C,'denominator change',k,rows(k)[0],'original_median nominal_median',0)
+    k=rob+'group_differences';a=rows(k)[0];add(C,'spacing medians',k,a,'median_up median_down',0);add(C,'spacing difference interval',k,a,'boot_low boot_high',0)
+    k=base+'regions';a=[r for r in rows(k) if r['radius']=='6']
+    def totals(*names):return [sum(int(r[name]) for r in a) for name in names]
+    check(C,'source regions',k,[len(a)],0)
+    check(C,'biopsy sampling frame',k,totals('cores','windows'),0)
+    check(C,'types of matches',k,totals('inflammatory','tp','plasma','gran','connective'),0)
+    check(C,'no match',k,totals('no_pair'),0)
+    check(C,'cell reference counts',k,totals('lymph','immune'),0)
+    check(R,'matches and predictions',k,totals('cores','tp','inflammatory'),0)
+    check(R,'annotated lymphocytes',k,totals('lymph'),0)
+    k=base+'cell_metrics'
+    def val(metric,r=6):return float(first(k,metric=metric,radius=r)['estimate'])
+    check('article','annotation correspondence',k,[100*val('lymph_precision'),100*val('lymph_recall')],1)
+    check(R,'annotation recall',k,[100*val('lymph_recall')],1)
+    check(C,'tolerance limits',k,[val('lymph_precision',r) for r in [4,8]])
+    check(C,'model versus annotation area',k,[val('area_est_pct'),val('area_ref_pct')],2)
+    for var,dec in [('bias_pp',2),('Dice',3)]:
+        add(C,'area '+var,k,first(k,metric=var,radius=6),'estimate low high',dec)
+
+
     import statistics
     f='pilot20/results/slides'
     d=rows(f)

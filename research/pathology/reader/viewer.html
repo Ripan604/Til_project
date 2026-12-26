@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; worker-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Independent field review | Session __SESSION__</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;font:16px/1.42 "Segoe UI",system-ui,sans-serif;background:#f2f6f7;color:#18374c}
+h1,h2,h3,p{margin:0 0 10px} h1{font-size:24px} h2{font-size:20px} h3{font-size:15px}
+header{background:#132f42;color:#fff;border-top:4px solid #27b9aa;padding:16px 25px}
+header small{color:#a1d9d7;font-size:12px;font-weight:700;letter-spacing:1.4px}
+main,.row{max-width:1380px;margin:auto}main{padding:18px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.grow{flex:1}.muted{color:#455f71;font-size:14px}
+.card{background:white;border:1px solid #cedde4;border-radius:8px;padding:16px;min-width:0}
+button,select,input{font:inherit;padding:8px 11px;border-radius:5px;border:1px solid #91abba;color:#0d3249;background:white}
+button{font-size:14px;font-weight:600;cursor:pointer}button:hover{background:#e4f0f1}
+.b{color:white;background:#006760;border-color:#006760}.b:hover{background:#034744}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #e5a42c;outline-offset:2px}
+button[aria-pressed="true"]{background:#143a52;color:white}
+.msg{font-size:15px;color:#8f3715;margin:9px 0 0}.good{color:#016653}
+#start{margin:28px auto;max-width:730px;padding:26px}li{margin:8px 0}
+progress{width:100%;height:8px;accent-color:#00746c;margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1.22fr minmax(310px,.92fr);gap:12px;align-items:start}
+.well{position:relative;line-height:0;margin:10px 0 8px}
+img,canvas{width:100%;display:block;aspect-ratio:1}canvas{cursor:crosshair;touch-action:manipulation}
+.outline{position:absolute;inset:43.75%;border:1px solid white;box-shadow:0 0 0 1px #132634}
+.core{inset:46.875%;border-color:#ffdf62}
+.scale{font-size:13px;color:#3f6171;margin-bottom:12px}.scale:before{content:"";display:inline-block;background:#203443;height:3px;vertical-align:middle;margin-right:6px;width:19.53125%}.scale.small:before{width:15.625%}
+select{display:block;width:100%;margin:5px 0 12px;font-size:15px}
+label{font-weight:600;font-size:15px}input[type="checkbox"]{width:18px;height:18px;vertical-align:middle}
+#types button{margin-bottom:5px;display:flex;width:100%;justify-content:space-between}
+#types span{min-width:22px}#position{font-variant-numeric:tabular-nums}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600}
+#guide{margin-top:16px}#done{padding:15px;margin-top:15px;color:#124c47;background:#d9f1eb}
+@media(max-width:1030px){.grid{grid-template-columns:1fr 1fr}.form{grid-column:1/-1}}
+@media(max-width:680px){.grid{display:block}.card{margin:0 0 12px}main{padding:9px}}
+</style></head>
+<body><header><div class="row"><div class="grow"><small>COLON HISTOLOGY &nbsp; / &nbsp; INDEPENDENT REVIEW</small><h1 style="margin:2px 0 0">H&amp;E field assessment</h1></div><div>Session __SESSION__ &nbsp; · &nbsp; Local use only</div></div></header>
+<main>
+<div class="card" id="start">
+<h1>Before you begin</h1>
+<p>For authorised pathologists on a private workstation. No data leave this page. Keep images, checkpoints and ratings in an approved local folder.</p>
+<ol>
+<li>Use your assigned code only. Work independently and avoid looking at model output or other readings.</li>
+<li>Read the context image first. In the enlarged image, mark every relevant nucleus whose centre lies within the yellow square. If there are none, confirm zero. You can flag an unreadable field.</li>
+<li>Use <b>Save checkpoint</b> before taking a break. This page keeps edits in memory. Closing it loses anything you have not downloaded. A checkpoint restores the position and the marks on this device.</li>
+</ol>
+<p class="muted" id="countInfo"></p>
+<div class="row"><label for="reader">Reader code</label><input id="reader" placeholder="R01" maxlength="3" size="5" autocomplete="off" autocapitalize="characters"><button class="b" id="begin">Start session</button><button id="restore">Load checkpoint</button><input type="file" accept=".json" id="file" hidden></div>
+<p class="msg" id="error" role="alert"></p>
+</div>
+<section id="app" hidden>
+<div class="row"><strong id="position"></strong><span id="progressText" class="muted grow"></span>
+<button id="prev">Previous</button><button id="next">Next</button><button id="todo">First incomplete</button><button id="save">Save checkpoint</button><button class="b" id="export" disabled>Export final CSV</button></div>
+<progress id="bar"></progress>
+<div class="grid">
+<section class="card"><h2>1 &nbsp; Tissue context</h2>
+<div class="well"><img id="overview" alt="Low magnification context around the counting square"><div class="outline"></div><div class="outline core"></div></div>
+<div class="scale">100 µm</div>
+<p class="muted">The white square shows the enlarged field. Yellow marks the counting area. Grey padding indicates a slide edge.</p>
+<label for="context">Tissue within the counting square</label>
+<select id="context"><option value="">Select a category</option><option value="EP">Predominantly malignant epithelium</option><option value="ST">Predominantly tumour-associated stroma</option><option value="MIX">Mixed tumour and stroma</option><option value="OTHER">Other tissue</option><option value="UNCLEAR">Insufficient context</option></select>
+<p class="muted">Use the context for orientation. Choose insufficient context if malignancy or compartment is unclear. Judge cell visibility separately.</p></section>
+<section class="card"><h2>2 &nbsp; Counting square</h2>
+<div class="well"><canvas width="768" height="768" id="detail" aria-label="Enlarged field for marking lymphocyte and inflammatory nuclear centres"></canvas></div>
+<div class="scale small">10 µm</div>
+<div class="row"><button id="undo">Undo mark</button><button id="toggle">Hide markings</button><button id="outline">Hide border</button></div>
+<p class="muted" style="margin-top:12px">Count centres in the central 32 µm square. Include top and left edges. Exclude bottom and right. Scale bars are approximate.</p>
+</section>
+<section class="card form"><h2>3 &nbsp; Independent reading</h2>
+<label for="grade">Cell visibility</label><select id="grade"><option value="">Select one</option><option value="YES">Countable</option><option value="NO">Ungradable</option></select>
+<div id="bad" hidden><label for="reason">Main limitation</label><select id="reason"><option value="">Choose a reason</option><option value="BLUR">Focus or scan resolution</option><option value="STAIN">Staining</option><option value="DAMAGE">Fold or damage</option><option value="DEBRIS">Debris or necrosis</option><option value="EMPTY">Insufficient tissue</option><option value="OTHER">Other limitation</option></select></div>
+<div id="marking" hidden><p class="muted">Choose a class, then click each nuclear centre in the enlarged image.</p>
+<div id="types"><button id="L" aria-pressed="true">L &nbsp; Definite lymphocyte <span id="nL">0</span></button><button id="O" aria-pressed="false">O &nbsp; Other inflammatory <span id="nO">0</span></button><button id="U" aria-pressed="false">U &nbsp; Uncertain candidate <span id="nU">0</span></button></div>
+<p><label><input type="checkbox" id="zero"> No cells in these categories</label></p>
+<div id="lymph" hidden><label for="location">Definite lymphocyte location</label>
+<select id="location"><option value="">Choose a location</option><option value="EP">Within tumour epithelium only</option><option value="ST">Within tumour stroma only</option><option value="BOTH">In both compartments</option><option value="OTHER">Other tissue only</option><option value="UNCLEAR">Uncertain or mixed with other tissue</option></select></div>
+</div>
+<p id="status" role="status" class="msg"></p>
+<button id="advance" class="b" style="margin-top:12px">Confirm and continue</button>
+</section></div>
+<div id="done" hidden>All fields confirmed. Export the final CSV and keep a checkpoint before closing. Do not share the checkpoint with another reader.</div>
+<details class="card" id="guide"><summary>Counting instructions and limitations</summary>
+<p>First choose the tissue category. If over half the core is clearly malignant epithelium or clearly tumour-associated stroma, select that category. Use mixed when the two visibly coexist without a clear majority. Choose other for clearly non-target tissue. Use insufficient context whenever you cannot tell.</p>
+<p>Mark small, round, densely staining definite lymphocytes with scant cytoplasm as L. Mark other identifiable inflammatory cells, including plasma cells, as O. Use U for possible inflammatory cells whose identity remains uncertain. Ignore clearly non-inflammatory cells, nuclear fragments and debris. If blur or damage prevents counting, choose ungradable and specify the main reason.</p>
+<p>For L, report the location of cell centres. Intraepithelial requires a position within malignant epithelial nests or glands. Mere adjacency is insufficient. Choose uncertain whenever anatomy cannot be resolved. The images cannot establish a tumour border or a whole-slide grade.</p>
+<p>Undo removes the last mark. The controls to hide marks and borders affect viewing only. Use browser zoom for a larger view. A checkpoint is a private JSON file. Reload it with the same session and reader code. No reader names or case identifiers are needed.</p>
+</details></section></main>
+<script>
+'use strict';
+const $=k=>document.getElementById(k),pack='__PACK__',session='__SESSION__',items=__DATA__;
+let idx=0,reader='',ratings={},active='L',dirty=false,ready=false,marks=true,border=true,focusImage=null;
+const ids=items.map(item=>item.id),ctx=$('detail').getContext('2d');
+const blank=()=>({context:'',grade:'',reason:'',location:'',zero:false,points:[],confirmed:false});
+const current=()=>ratings[ids[idx]];
+const count=(r,t)=>r.points.filter(p=>p[2]===t).length;
+const problem=r=>!r.context?'Choose the tissue category.':!r.grade?'Assess cell visibility.':r.grade==='NO'?(r.reason?'':'Choose a reason.'):!r.points.length&&!r.zero?'Mark cells or confirm zero.':count(r,'L')&&!r.location?'Record the location of definite lymphocytes.':'';
+function audit(r){
+ if(!r||typeof r!=='object'||Object.keys(r).sort().join()!=Object.keys(blank()).sort().join())return false;
+ for(const k of ['context','grade','reason','location'])if(![...$(k).options].some(o=>o.value===r[k]))return false;
+ if(typeof r.zero!=='boolean'||typeof r.confirmed!=='boolean'||!Array.isArray(r.points)||r.points.length>500)return false;
+ if(!r.points.every(p=>Array.isArray(p)&&p.length===3&&['L','O','U'].includes(p[2])&&p.slice(0,2).every(x=>Number.isInteger(x)&&x>=64&&x<192)))return false;
+ if((r.zero&&r.points.length)||(r.grade!=='YES'&&(r.zero||r.points.length))||(!count(r,'L')&&r.location)||(r.grade!=='NO'&&r.reason))return false;
+ return !r.confirmed||!problem(r);
+}
+function display(){
+ if(!ready)return;
+ ctx.drawImage(focusImage,0,0,768,768);
+ if(border){ctx.lineWidth=4;ctx.strokeStyle='#20394a';ctx.strokeRect(188,188,392,392);ctx.lineWidth=3;ctx.strokeStyle='#ffdc48';ctx.strokeRect(190,190,388,388)}
+ if(marks)for(const [x,y,k] of current().points){
+   const a=3*x+1.5,b=3*y+1.5;
+   ctx.lineWidth=3;ctx.strokeStyle='#11283b';ctx.fillStyle=({L:'#77ffed',O:'#fff4ad',U:'#ffb7e2'})[k];
+   ctx.beginPath();ctx.arc(a,b,12,0,2*Math.PI);ctx.fill();ctx.stroke();ctx.fillStyle='#11283b';ctx.font='bold 16px sans-serif';ctx.textAlign='center';ctx.fillText(k,a,b+5);
+ }
+}
+function status(text,ok=false){$('status').textContent=text;$('status').className=ok?'msg good':'msg'}
+function controls(){
+ const r=current(),n=ids.filter(k=>ratings[k]?.confirmed).length;
+ $('position').textContent=reader+'  /  Field '+(idx+1)+' of '+ids.length;
+ $('bar').max=ids.length;$('bar').value=n;$('progressText').textContent=n+' confirmed';
+ $('prev').disabled=idx===0;$('next').disabled=idx===ids.length-1;$('todo').disabled=n===ids.length;
+ $('export').disabled=n!==ids.length||!ready;$('done').hidden=n!==ids.length;
+ $('bad').hidden=r.grade!=='NO';$('marking').hidden=r.grade!=='YES';$('lymph').hidden=!count(r,'L');
+ $('zero').checked=r.zero;$('zero').disabled=!!r.points.length;
+ $('undo').disabled=!r.points.length;$('toggle').textContent=marks?'Hide markings':'Show markings';$('outline').textContent=border?'Hide border':'Show border';
+ for(const k of ['L','O','U']){$('n'+k).textContent=count(r,k);$(k).setAttribute('aria-pressed',String(active===k))}
+ $('advance').disabled=!ready||!!problem(r);
+ status(!ready?'Loading both views...':r.confirmed?'Reading confirmed.':problem(r)||'Ready to confirm.',ready&&!problem(r));
+ display();
+}
+function show(i){
+ idx=i;ready=false;marks=border=true;active='L';const id=ids[i],row=items[i];ratings[id]??=blank();const r=current();
+ for(const k of ['context','grade','reason','location'])$(k).value=r[k];
+ ctx.clearRect(0,0,768,768);const im=new Image();im.src='data:image/png;base64,'+row.focus;$('overview').src='data:image/png;base64,'+row.overview;
+ controls();
+ Promise.all([im.decode(),$('overview').decode()]).then(()=>{
+  if(idx!==i)return;
+  if(im.width!==256||im.height!==256||$('overview').naturalWidth!==384||$('overview').naturalHeight!==384)throw Error();
+  focusImage=im;ready=true;controls()
+ }).catch(()=>{if(idx===i)status('Image error. Save a checkpoint and report this field number.')});
+}
+function changed(){current().confirmed=false;dirty=true;controls()}
+for(const k of ['context','grade','reason','location'])$(k).onchange=()=>{
+ let r=current();
+ if(k==='grade'){
+  if((r.points.length||r.zero||r.reason)&&!confirm('Changing visibility will clear this field’s marks and reason. Continue?')){$('grade').value=r.grade;return}
+  r.zero=false;r.points=[];r.reason=r.location=$('reason').value=$('location').value='';
+ }
+ r[k]=$(k).value;changed()
+};
+for(const k of ['L','O','U'])$(k).onclick=()=>{active=k;marks=true;controls()};
+$('zero').onchange=()=>{current().zero=$('zero').checked;changed()};
+$('detail').onclick=e=>{
+ const r=current();if(!ready||r.grade!=='YES')return status('Choose countable before marking cells.');
+ if(!marks)return status('Show markings before adding cells.');
+ const rect=$('detail').getBoundingClientRect(),x=Math.floor(256*(e.clientX-rect.left)/rect.width),y=Math.floor(256*(e.clientY-rect.top)/rect.height);
+ if(x<64||x>=192||y<64||y>=192)return status('Outside counting area. No mark added.');
+ if(r.points.some(p=>Math.hypot(p[0]-x,p[1]-y)<2)||r.points.length>=500)return status('Check the existing marks before adding another.');
+ r.points.push([x,y,active]);r.zero=false;changed()
+};
+$('undo').onclick=()=>{const r=current();r.points.pop();if(!count(r,'L'))r.location=$('location').value='';changed()};
+$('toggle').onclick=()=>{marks=!marks;controls()};$('outline').onclick=()=>{border=!border;controls()};
+$('prev').onclick=()=>show(idx-1);$('next').onclick=()=>show(idx+1);
+$('todo').onclick=()=>{let j=ids.findIndex(k=>!ratings[k]?.confirmed);if(j>=0)show(j)};
+$('advance').onclick=()=>{
+ let r=current();if(!ready||problem(r)||!audit(r))return status('Review this record.');
+ r.confirmed=true;dirty=true;controls();if(idx+1<ids.length)show(idx+1);else $('todo').click()
+};
+function start(state){
+ reader=$('reader').value.trim().toUpperCase();if(!/^R(0[1-9]|[1-9]\d)$/.test(reader))return $('error').textContent='Use your assigned code from R01 to R99.';
+ if(state){
+  if(state.pack!==pack||state.session!==session||state.reader!==reader||!Number.isInteger(state.idx)||state.idx<0||state.idx>=ids.length||!state.ratings||Array.isArray(state.ratings)||typeof state.ratings!=='object'||!Object.entries(state.ratings).every(([k,r])=>ids.includes(k)&&audit(r)))throw Error();
+  ratings=state.ratings;
+ }
+ $('start').hidden=true;$('app').hidden=false;show(state?state.idx:0)
+}
+$('countInfo').textContent=items.length+' presentations in this session. You can pause at any time.';
+$('begin').onclick=()=>start(null);$('restore').onclick=()=>$('file').click();
+$('file').onchange=async()=>{
+ try{const f=$('file').files[0];if(!f||f.size>5000000)throw Error();const state=JSON.parse(await f.text());if(!state)throw Error();start(state)}
+ catch(e){$('error').textContent='Invalid checkpoint, or different reader, pack or session.'}
+ $('file').value='';
+};
+function download(s,ext){
+ const url=URL.createObjectURL(new Blob([s],{type:ext==='csv'?'text/csv':'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download=reader+'_'+session+'_'+pack+'.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
+ dirty=false;status('Download requested. Check the saved file before closing.',true)
+}
+$('save').onclick=()=>download(JSON.stringify({pack,session,reader,idx,ratings}),'json');
+$('export').onclick=()=>{
+ if(!ids.every(k=>ratings[k]?.confirmed&&audit(ratings[k])))return status('Complete all readings before export.');
+ let rows=['pack,session,reader,field_id,context,grade,reason,lymphocytes,other_inflammatory,uncertain,location'];
+ for(const id of ids){const r=ratings[id],n=k=>r.grade==='YES'?count(r,k):'';
+ rows.push([pack,session,reader,id,r.context,r.grade,r.reason,n('L'),n('O'),n('U'),r.grade==='YES'?(r.location||'NONE'):''].join(','))}
+ download(rows.join('\r\n')+'\r\n','csv')
+};
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+</script></body></html>

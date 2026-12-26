@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering\footnotesize
+\caption{Two-Year Mortality Prediction With Both Manual Grades}
+\label{tab:risk}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Model & Mean risk & AUC & Brier & Slope\\
+\midrule
+Core & 15.47\% & 0.693 & 0.1206 & 0.799\\
+Core + AI & 15.46\% & 0.681 & 0.1214 & 0.764\\
+Extended & 15.29\% & 0.705 & 0.1220 & 0.731\\
+Extended + AI & 15.32\% & 0.694 & 0.1232 & 0.692\\
+\bottomrule
+\end{tabular*}
+\tablenote{Observed two-year mortality was 15.59\% in the core set ($n=366$) and 15.41\% in the extended set ($n=340$). Both models include age per decade, sex, stage indicators and both grades per level. The AI score enters per 10 percentage points. Lower Brier scores indicate smaller squared errors. The extended model adds microsatellite status and differentiation. Risks are internally cross-validated.}
+\end{table}

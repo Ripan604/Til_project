@@ -1,0 +1,5 @@
+source_reason,cases
+Low coverage in tumor,10
+Could not obtain hg18 or hg19 alignment from CGHub,4
+Low coverage in normal,2
+No tumor sample,1

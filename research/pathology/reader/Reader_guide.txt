@@ -1,0 +1,10 @@
+COLON HISTOLOGY  |  INDEPENDENT FIELD READING
+
+Use only after local authorisation. Open Open_Review_A.html or Open_Review_B.html in a desktop browser. Use the assigned reader code. Read independently. Do not consult model scores, another reader or the pairing file. Use the general instructions inside the page. If an image fails to load, stop and notify the coordinator. Never assign a zero to a missing or unreadable image.
+
+1. Read the surrounding tissue. The white frame maps the enlarged field and the inner yellow frame marks the counting square. The wider image is for context only. If the tissue compartment cannot be identified confidently, choose insufficient context. Cell visibility is a separate question.
+2. Assess the central square. For a countable field mark nuclear centres of definite lymphocytes, other inflammatory cells and uncertain candidates separately. Confirm zero only if there are no candidates of any of these types. Choose ungradable if reliable counting is impossible. Use uncertain location whenever warranted.
+3. Confirm each field. Pause as needed and save a JSON checkpoint in a secure location. Confirm that the download exists. This page does not autosave. Reopen the same file and use the same code to reload a checkpoint. Keep the final checkpoint with the point annotations.
+4. Export the CSV once all fields are complete. Return it through the approved local route. Keep both files private. Do not upload images or checkpoints to GitHub or messaging services.
+
+These fields cannot determine a whole-slide grade or invasive margin. Report technical problems and protocol ambiguities before changing your scoring approach.

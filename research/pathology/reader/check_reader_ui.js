@@ -1,0 +1,12 @@
+// Standalone test of the local JS controls using only the offline session and DOM stubs.
+const fs=require('fs'),assert=require('node:assert/strict'),vm=require('node:vm')
+for (let s of ['A','B']){
+  const page=fs.readFileSync('outputs/local_reader_review/Session_'+s+'/Open_Review_'+s+'.html','utf8')
+  const script=page.split('<script>')[1].split('</script>')[0]
+  const el={}
+  for(const [,id] of page.matchAll(/ id="(\w+)"/g)) el[id]={value:'',getBoundingClientRect:()=>({left:0,top:0,width:256,height:256}),getContext:()=>new Proxy({},{get:()=>()=>{}}),setAttribute(){},click(){if(!this.disabled)this.onclick()},decode(){return Promise.resolve()},naturalWidth:384,naturalHeight:384}
+  for(const [,id,markup] of page.matchAll(/<select id="(\w+)">(.*?)<\/select>/g))el[id].options=[...markup.matchAll(/option value="([^"]*)"/g)].map(x=>({value:x[1]}))
+  const env={document:{getElementById:id=>el[id],createElement:()=>({click(){}})},window:{addEventListener(){}},Image:class{constructor(){this.width=this.height=256}decode(){return Promise.resolve()}},confirm:()=>true,assert,console}
+  vm.runInNewContext(script+"\n$('reader').value='R01';start(null);\nassert.equal(items.length,session==='A'?100:120)\nready=true;focusImage=new Image()\n$('context').value='ST';$('context').onchange();\n$('grade').value='YES';$('grade').onchange();assert.equal($('advance').disabled,true)\n$('detail').onclick({clientX:63,clientY:64});assert.equal(current().points.length,0)\n$('detail').onclick({clientX:64,clientY:64});assert.equal(current().points.length,1)\n$('detail').onclick({clientX:192,clientY:154});assert.equal(current().points.length,1)\n$('location').value='ST';$('location').onchange();assert.equal($('advance').disabled,false)\n$('advance').click();assert.equal(idx,1)\nassert.equal(ratings[ids[0]].confirmed,true)\nlet checkpoint=JSON.stringify({reader,session,pack,idx,ratings})\nassert.throws(()=>start({...JSON.parse(checkpoint),pack:'mismatch'}))\nstart(JSON.parse(checkpoint));assert.equal(ratings[ids[0]].points.length,1)\nfor(let i=1;i<items.length;i++)ratings[ids[i]]={...blank(),context:'UNCLEAR',grade:'NO',reason:'BLUR',confirmed:true}\nlet csv; download=(x,y)=>csv=x;ready=true;controls();$('export').onclick()\nassert.equal(csv.trim().split('\\r\\n').length,items.length+1)\nconsole.log(session,items.length,'PASS. Entry, edge rule, confirmation, checkpoint validation, export.')\n",new Proxy(env,{}))
+}
+

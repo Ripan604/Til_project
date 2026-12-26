@@ -1,0 +1,80 @@
+\section{Results}
+\subsection{Linked Patients and the Primary Contrast}
+Of 556 colorectal AI records, 555 linked to clinical data. Both grades were available for 392 of 414 colon cases and none of 141 rectal cases (Table~\ref{tab:1}). Diagnoses spanned 1998--2013. Reconstructed positive-patch counts matched the published counts. Among 389 patients with one listed diagnostic slide, \D\ was 0.149 (\ci\ 0.075 to 0.221). Restricting to the 375 cases in Grasso Table S1 gave 0.141 (0.064 to 0.218).
+
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.94\linewidth]{paired-grades.pdf}
+\caption{Patient counts and coding sensitivity in 392 colon cancers. (A) Each cell represents one pair of manual grades, ranging from absent (0) to severe (3). (B) The diamond uses the released codes. Circles show post hoc mergers of adjacent grades in both compartments. Bars are paired 95\% bootstrap intervals for the difference in rank correlations.}
+\label{fig:paired}
+\end{figure*}
+
+Intraepithelial reaction was absent in 253 patients, of whom 190 had mild stromal reaction (Fig.~\ref{fig:paired}). The grades correlated with each other ($\rho=0.654$, \ci\ 0.587 to 0.714). Correlations with $X$ were 0.426 for stroma and 0.279 for epithelium (Table~\ref{tab:2}). The paired difference was 0.146 (\ci\ 0.072 to 0.219). The partial correlations showed that $S$ retained an association conditional on ranked $E$. The binary AUC difference of 0.049 ($-0.027$ to 0.124) allowed either ordering.
+\input{table2}
+
+\subsection{Ties, Grading Error and Choice of Score}
+Across pairs of patients, 48.6\% tied on $E$ and 43.4\% on $S$. The difference in Kendall's $\tau_b$ was 0.120 (0.061 to 0.179). A polyserial analysis gave 0.141 (0.063 to 0.219). In the equal-latent-association simulation, the mean gap was 0.026. Only 186 of 200,000 simulated gaps equalled or exceeded the observed value. Under this particular model, unequal grade frequencies alone seldom produced a gap this large.
+
+Combining mild and moderate grades put 337 stromal observations in one category. The gap fell to 0.063 ($-0.042$ to 0.168), a paired change of $-0.083$ ($-0.158$ to $-0.010$). Perturbing only stromal grade brought the lower limit to zero at 25\% attempted changes in each direction. With symmetric attempts at 50\%, the point estimate reached $-0.006$ ($-0.077$ to 0.065). The actual reader error rate is unknown.
+
+Among 324 patients with matched AI slides, \D\ was 0.148 for Saltz, 0.080 for Zhang whole tissue, 0.060 for Zhang tumour patches and 0.037 ($-0.046$ to 0.124) for Zhang stromal cell density. The paired density-minus-Saltz difference was $-0.111$ ($-0.187$ to $-0.038$, adjusted $P=0.0168$). All three equivalence tests were inconclusive at $\pm0.05$. Restricting tissue within Zhang changed the gap by $-0.021$ ($-0.067$ to 0.025), providing little evidence for a denominator explanation.
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=1.00\linewidth]{comparators.pdf}
+\caption{Whole-tissue Saltz score in TCGA colon cancer. (A) Probability that a tumour in the first group has a higher value, with half credit for ties. Squares show the two histological grades for the same inflamed versus excluded comparison. The null is 0.5. (B) Stromal minus intraepithelial rank correlation for the AI score less the corresponding difference for each RNA marker. The null is zero. Bars show pointwise 95\% patient bootstrap intervals.}
+\label{fig:checks}
+\end{figure*}
+
+\subsection{What Does the Score Distinguish?}
+We matched 189 patients to a second human assessment. Median AI scores were 5.09\% in immune deserts ($n=79$), 8.09\% in excluded tumours ($n=61$) and 9.68\% in inflamed tumours ($n=49$). Both excluded and inflamed tumours tended to score higher than deserts (Fig.~\ref{fig:checks}). For inflamed versus excluded, the probability of a higher AI score was 0.564 (0.452 to 0.669, adjusted $P=0.252$). The corresponding probabilities for $S$ and $E$ were 0.685 and 0.616. In a post hoc paired comparison, their difference was 0.069 (\ci\ $-0.003$ to 0.139, Section S2).
+
+In 311 cases with visual stromal area estimates, the score--area correlation was 0.060 ($-0.055$ to 0.171). Adjustment for area changed \D\ by 0.0009 ($-0.0066$ to 0.0083). The second series showed a similarly small change and shared 296 records with the first. A local visual field may poorly represent the area of an entire section.
+
+\subsection{Molecular and Site Heterogeneity}
+We matched primary tumour RNA in 391 patients. The score correlated with \textit{CD3E} ($\rho=0.282$) and \textit{CD8A} ($\rho=0.270$). Its grade gap exceeded each transcript gap by 0.107 to 0.188 (all Holm-adjusted $P\leq 0.0311$). Allowing residual dependence between the score and stromal grade gave a correlation of 0.371 (0.264 to 0.474) after accounting for the shared factor. The mean held-out log score improved by 0.058 natural log units per patient (0.025 to 0.093). The five contrasts remained positive on a common latent scale (Section S2).
+
+The estimated gap was $-0.106$ ($-0.283$ to 0.069) in 61 MSI-H cases and 0.192 (0.097 to 0.285) in 302 MSS cases. The interaction was $-0.298$ ($-0.495$ to $-0.100$, permutation $P=0.003$). The interval within MSI-H includes zero. Section S3 gives grade distributions and simulation results for both directions of the interaction.
+
+Omitting any one of 16 sites gave a pooled gap from 0.123 to 0.160. In a different analysis weighting 11 eligible sites, the mean was 0.109 ($-0.008$ to 0.225). The prediction interval for another comparable site extended from $-0.129$ to 0.347.
+
+\subsection{Image Evidence and Measurement Error}
+On 7,180 benchmark patches, ResNet-18 achieved 59.8\% stromal precision and 76.7\% recall. DenseNet achieved 70.3\% and 44.4\%, respectively. Although DenseNet correctly classified all 847 background patches, it missed more than half of true stromal patches. Neither met all criteria. Across 2,770 external Finnish patches, the corresponding precision and recall were 69.6\% and 90.4\% for ResNet and 74.2\% and 69.2\% for DenseNet. Differences in class definitions and sampling preclude a direct accuracy comparison between datasets.
+
+In the map-guided pilot, 19 of 144 positive fields and 19 of 144 negative fields were labelled stromal. The paired difference was 0.0 percentage points ($-11.1$ to 10.4). Positive locations contained 3.49 more predicted inflammatory nuclei per central field (2.17 to 5.03).
+
+All 20 slides passed the feasibility checks. Seventeen patients overlapped the primary cohort and five slides overlapped the first pilot. We kept the analyses separate. Across 960 fields, HoVer-Net classified 528 of 6,562 nuclei as inflammatory. Median density was 385 inflammatory nuclei/mm$^2$ of sampled area (quartiles 183--871). Median U-Net lymphocyte nuclear area was 0.86\% (0.53--1.17\%). Table~S4 and Fig.~S6 show the measurements.
+
+In 1,035 biopsy fields from DigestPath, 761 of 1,147 inflammatory predictions matched a lymphocyte. This recovered 31.5\% of 2,413 annotated lymphocytes (Fig.~S7).
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.98\linewidth]{effects.pdf}
+\caption{Adjusted log hazard ratios per grade at each failure time in colon adenocarcinoma. The core model allows a time-varying stromal association. The model stratified by microsatellite status also permits an epithelial time trend. Both include the AI score and both grades. Shading gives pointwise 95\% bootstrap intervals across the central 90\% of death times. Zero denotes no association. Counts below each panel give patients at risk.}
+\label{fig:effects}
+\end{figure*}
+
+\subsection{Survival Associations and Prediction}
+Among 366 eligible patients, 79 died. Reverse Kaplan--Meier median follow-up was 822 days. The constant-effect model violated proportional hazards for stromal grade ($P=0.0029$). Its log-time interaction in the continuous model was $-0.471$ ($-0.828$ to $-0.152$, raw $P=0.0071$, adjusted $P=0.0142$). Intervals for the stromal log hazard ratio included zero at one and three years (Fig.~\ref{fig:effects}). The AI hazard ratio per ten percentage points was 1.025 (0.738 to 1.365).
+
+Among 340 patients with 74 deaths in the MSI-stratified analysis, the residual epithelial trend in the split-time model had $P=0.022$. The continuous epithelial log-time coefficient was $-0.397$ ($-0.981$ to 0.117, raw and adjusted $P=0.157$). The AI hazard ratio was 1.011 (0.678 to 1.403). Global residual trend tests gave $P=0.356$ and 0.368 in the core and extended analyses. In the core model the residual trend test gave unadjusted $P=0.033$ for stage IV and $P=0.143$ for all stage indicators jointly.
+
+\input{risk}
+\begin{table*}[!t]
+\caption{Hypotheses and Evidence Synthesis}
+\label{tab:synthesis}
+\centering\footnotesize
+\renewcommand{\arraystretch}{1.16}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{.25\linewidth}>{\raggedright\arraybackslash}p{.206\linewidth}>{\raggedright\arraybackslash}p{.32\linewidth}>{\raggedright\arraybackslash}p{.17\linewidth}@{}}
+\toprule
+Hypothesis & Metric & Observed result (95\% CI) & Verdict\\
+\midrule
+Unequal grade frequencies often produce the observed gap & Directional tail frequency at least 5\% & 0.093\% (0.081--0.107\%, Monte Carlo interval) & Contradicted under this model\\
+The AI gap exceeds each transcript gap & Paired gap difference & \textit{CD3E} 0.134 (0.038 to 0.232). All five pass Holm correction & Supported (exploratory)\\
+The gap varies by MSI status & MSI-H minus MSS & $-0.298$ ($-0.495$ to $-0.100$), permutation $P=0.003$ & Supported (exploratory)\\
+Positive locations are enriched for stromal lymphocytes & Stromal fraction of eligible nuclei & Compartment membership was unknown. Field difference 0.0 ($-11.1$ to 10.4) percentage points & Not tested\\
+AI improves mortality prediction beyond both grades and clinical factors & Two-year AUC change in the extended model & $-0.011$ ($-0.032$ to 0.023), paired bootstrap range. Net benefit uncertain & Inconclusive\\
+\bottomrule
+\end{tabular*}
+\tablenote{The first row assumes equal latent score correlations under a Gaussian model. The anatomical endpoint requires validated compartment masks. Prediction used internal validation. None of these results constitutes an independent confirmatory test.}
+\end{table*}
+Adding AI changed the two-year AUC by $-0.012$ (bootstrap range $-0.031$ to 0.018) in the core model and by $-0.011$ ($-0.032$ to 0.023) in the extended model (Table~\ref{tab:risk}). Both calibration slopes declined. All pointwise ranges for changes in net benefit included zero. These data do not establish incremental prognostic utility.

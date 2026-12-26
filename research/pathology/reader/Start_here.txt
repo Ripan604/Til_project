@@ -1,0 +1,8 @@
+COORDINATOR ONLY  |  Blinded field review
+
+No reader has graded these images. These files are for local, authorised research review. They do not establish ethical approval or access for a new reader. Do not distribute this folder, the private key, any images or responses publicly.
+
+1. Read Coordinator_only/Protocol.md. Obtain the applicable review determination, confirm data-use permissions and document the clinical lead's choices before any readings. Test the viewer using a separate practice set. Do not train readers on study fields.
+2. Issue anonymous reader codes R01, R02 and R03. Provide only Session_A to each reader at first. Keep model outputs, media, keys and completed ratings separate. After a documented washout, provide only Session_B. All readers use the same assignment.
+3. Retain original exports unchanged. Place final CSVs in a separate secure folder. The key remains with the coordinator. Never post any copy of this pack.
+4. Run summarise.py from Coordinator_only with the six CSV paths followed by --out and a new results directory. The protocol gives the details. Save the dates, reader eligibility, failures, deviations and any withdrawals separately. No result should be labelled as expert validation without real independent review.

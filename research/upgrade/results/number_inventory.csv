@@ -27,6 +27,8 @@ article.tex,2,25,0.452,ledger sequence on this line,inflamed versus excluded,upg
 article.tex,2,26,0.669,ledger sequence on this line,inflamed versus excluded,upgrade/results/phenotype_pairs
 article.tex,2,27,960,ledger sequence on this line,pilot fields and slides,pilot20/results/slides
 article.tex,2,28,20,ledger sequence on this line,pilot fields and slides,pilot20/results/slides
+article.tex,2,29,66.3,ledger sequence on this line,annotation correspondence,pathology/results/cell_metrics
+article.tex,2,30,31.5,ledger sequence on this line,annotation correspondence,pathology/results/cell_metrics
 article.tex,29,1,12,"same value elsewhere, check context",,
 article.tex,31,1,50,"design, descriptive or other, check manually",,
 article.tex,33,1,429,"design, descriptive or other, check manually",,
@@ -41,7 +43,7 @@ article.tex,33,9,1,"same value elsewhere, check context",,
 article.tex,33,10,2,"same value elsewhere, check context",,
 article.tex,33,11,3,"same value elsewhere, check context",,
 article.tex,43,1,10000,"same value elsewhere, check context",,
-article.tex,45,1,24,"design, descriptive or other, check manually",,
+article.tex,45,1,24,"same value elsewhere, check context",,
 article.tex,45,2,2026,"design, descriptive or other, check manually",,
 article.tex,45,3,25,"same value elsewhere, check context",,
 article.tex,45,4,26,"same value elsewhere, check context",,
@@ -68,14 +70,96 @@ article.tex,68,6,75,"design, descriptive or other, check manually",,
 article.tex,68,7,90,"design, descriptive or other, check manually",,
 article.tex,70,1,12,"same value elsewhere, check context",,
 article.tex,70,2,20,"same value elsewhere, check context",,
-article.tex,70,3,32,"design, descriptive or other, check manually",,
-article.tex,70,4,20,"same value elsewhere, check context",,
-article.tex,70,5,24,"design, descriptive or other, check manually",,
+article.tex,70,3,20,"same value elsewhere, check context",,
+article.tex,70,4,24,"same value elsewhere, check context",,
+article.tex,70,5,32,"design, descriptive or other, check manually",,
 article.tex,79,1,30,"same value elsewhere, check context",,
 article.tex,79,2,395.25,"design, descriptive or other, check manually",,
 article.tex,84,1,2,"same value elsewhere, check context",,
 article.tex,84,2,100,"design, descriptive or other, check manually",,
 article.tex,84,3,1000,"design, descriptive or other, check manually",,
+checks.tex,8,1,20,"same value elsewhere, check context",,
+checks.tex,8,2,327,ledger sequence on this line,site counts outside pilot,pathology/results/selection_counts
+checks.tex,8,3,16,ledger sequence on this line,site counts outside pilot,pathology/results/selection_counts
+checks.tex,8,4,128,ledger sequence on this line,scan sizes MB,pathology/results/selection
+checks.tex,8,5,595,ledger sequence on this line,scan sizes MB,pathology/results/selection
+checks.tex,8,6,11.38,ledger sequence on this line,selected patch positivity,pathology/results/selection
+checks.tex,8,7,12.57,ledger sequence on this line,selected patch positivity,pathology/results/selection
+checks.tex,8,8,543,ledger sequence on this line,published stromal densities,pathology/results/selection
+checks.tex,8,9,538,ledger sequence on this line,published stromal densities,pathology/results/selection
+checks.tex,8,10,0.474,ledger sequence on this line,selection probabilities,pathology/results/selection
+checks.tex,8,11,0.492,ledger sequence on this line,selection probabilities,pathology/results/selection
+checks.tex,11,1,20,ledger sequence on this line,raw scan replay,pathology/robustness/results/full_replay
+checks.tex,11,2,960,ledger sequence on this line,raw scan replay,pathology/robustness/results/full_replay
+checks.tex,12,1,960,ledger sequence on this line,accepted / no inflammatory / no nucleus,pathology/robustness/results/screen_totals
+checks.tex,12,2,718,ledger sequence on this line,accepted / no inflammatory / no nucleus,pathology/robustness/results/screen_totals
+checks.tex,12,3,49,ledger sequence on this line,accepted / no inflammatory / no nucleus,pathology/robustness/results/screen_totals
+checks.tex,12,4,10000,"same value elsewhere, check context",,
+checks.tex,12,5,20,"same value elsewhere, check context",,
+checks.tex,12,6,233,ledger sequence on this line,slide bootstrap inflammatory_per_mm2,pathology/robustness/results/slide_summaries
+checks.tex,12,7,730,ledger sequence on this line,slide bootstrap inflammatory_per_mm2,pathology/robustness/results/slide_summaries
+checks.tex,12,8,0.55,ledger sequence on this line,slide bootstrap unet_area_pct,pathology/robustness/results/slide_summaries
+checks.tex,12,9,1.12,ledger sequence on this line,slide bootstrap unet_area_pct,pathology/robustness/results/slide_summaries
+checks.tex,12,10,327,"same value elsewhere, check context",,
+checks.tex,14,1,385,ledger sequence on this line,denominator change,pathology/robustness/results/denominator
+checks.tex,14,2,387,ledger sequence on this line,denominator change,pathology/robustness/results/denominator
+checks.tex,14,3,10000,"same value elsewhere, check context",,
+checks.tex,14,4,48,"same value elsewhere, check context",,
+checks.tex,14,5,24,"same value elsewhere, check context",,
+checks.tex,14,6,20,"same value elsewhere, check context",,
+checks.tex,14,7,0.686,ledger sequence on this line,split halves inflammatory_per_mm2,pathology/robustness/results/split_halves
+checks.tex,14,8,0.498,ledger sequence on this line,split halves inflammatory_per_mm2,pathology/robustness/results/split_halves
+checks.tex,14,9,0.833,ledger sequence on this line,split halves inflammatory_per_mm2,pathology/robustness/results/split_halves
+checks.tex,14,10,0.669,ledger sequence on this line,split halves unet_area_pct,pathology/robustness/results/split_halves
+checks.tex,14,11,0.475,ledger sequence on this line,split halves unet_area_pct,pathology/robustness/results/split_halves
+checks.tex,14,12,0.823,ledger sequence on this line,split halves unet_area_pct,pathology/robustness/results/split_halves
+checks.tex,14,13,202,ledger sequence on this line,median absolute difference between halves,pathology/robustness/results/split_halves
+checks.tex,16,1,80,"design, descriptive or other, check manually",,
+checks.tex,16,2,70,"design, descriptive or other, check manually",,
+checks.tex,16,3,839,ledger sequence on this line,80% retention,pathology/robustness/results/thresholds
+checks.tex,16,4,24,"same value elsewhere, check context",,
+checks.tex,16,5,90,"design, descriptive or other, check manually",,
+checks.tex,16,6,626,ledger sequence on this line,90% retention,pathology/robustness/results/thresholds
+checks.tex,16,7,14,ledger sequence on this line,90% retention,pathology/robustness/results/thresholds
+checks.tex,16,8,24,"same value elsewhere, check context",,
+checks.tex,16,9,773,ledger sequence on this line,spacing medians,pathology/robustness/results/group_differences
+checks.tex,16,10,304,ledger sequence on this line,spacing medians,pathology/robustness/results/group_differences
+checks.tex,16,11,-140,ledger sequence on this line,spacing difference interval,pathology/robustness/results/group_differences
+checks.tex,16,12,867,ledger sequence on this line,spacing difference interval,pathology/robustness/results/group_differences
+checks.tex,19,1,69,ledger sequence on this line,source regions,pathology/results/regions
+checks.tex,21,1,0.5,"design, descriptive or other, check manually",,
+checks.tex,21,2,1035,ledger sequence on this line,biopsy sampling frame,pathology/results/regions
+checks.tex,21,3,1175,ledger sequence on this line,biopsy sampling frame,pathology/results/regions
+checks.tex,21,4,256,"same value elsewhere, check context",,
+checks.tex,21,5,70,"design, descriptive or other, check manually",,
+checks.tex,21,6,128,"same value elsewhere, check context",,
+checks.tex,21,7,64,"design, descriptive or other, check manually",,
+checks.tex,21,8,3,"same value elsewhere, check context",,
+checks.tex,21,9,0.661,ledger sequence on this line,tolerance limits,pathology/results/cell_metrics
+checks.tex,21,10,0.664,ledger sequence on this line,tolerance limits,pathology/results/cell_metrics
+checks.tex,25,1,10000,"same value elsewhere, check context",,
+checks.tex,28,1,1147,ledger sequence on this line,types of matches,pathology/results/regions
+checks.tex,28,2,761,ledger sequence on this line,types of matches,pathology/results/regions
+checks.tex,28,3,231,ledger sequence on this line,types of matches,pathology/results/regions
+checks.tex,28,4,24,ledger sequence on this line,types of matches,pathology/results/regions
+checks.tex,28,5,48,ledger sequence on this line,types of matches,pathology/results/regions
+checks.tex,28,6,78,ledger sequence on this line,no match,pathology/results/regions
+checks.tex,28,7,1,"same value elsewhere, check context",,
+checks.tex,28,8,5,"same value elsewhere, check context",,
+checks.tex,28,9,2413,ledger sequence on this line,cell reference counts,pathology/results/regions
+checks.tex,28,10,3164,ledger sequence on this line,cell reference counts,pathology/results/regions
+checks.tex,28,11,0.80,"design, descriptive or other, check manually",,
+checks.tex,28,12,19,"design, descriptive or other, check manually",,
+checks.tex,28,13,0.05,"design, descriptive or other, check manually",,
+checks.tex,28,14,0.95,"design, descriptive or other, check manually",,
+checks.tex,28,15,2.79,ledger sequence on this line,model versus annotation area,pathology/results/cell_metrics
+checks.tex,28,16,3.31,ledger sequence on this line,model versus annotation area,pathology/results/cell_metrics
+checks.tex,28,17,-0.52,ledger sequence on this line,area bias_pp,pathology/results/cell_metrics
+checks.tex,28,18,-0.76,ledger sequence on this line,area bias_pp,pathology/results/cell_metrics
+checks.tex,28,19,-0.28,ledger sequence on this line,area bias_pp,pathology/results/cell_metrics
+checks.tex,28,20,0.625,ledger sequence on this line,area Dice,pathology/results/cell_metrics
+checks.tex,28,21,0.590,ledger sequence on this line,area Dice,pathology/results/cell_metrics
+checks.tex,28,22,0.658,ledger sequence on this line,area Dice,pathology/results/cell_metrics
 declarations.tex,11,1,26,"same value elsewhere, check context",,
 declarations.tex,11,2,2026,"design, descriptive or other, check manually",,
 discussion.tex,5,1,0.685,ledger sequence on this line,grade probabilities,upgrade/results/phenotype_grade_difference
@@ -85,6 +169,7 @@ discussion.tex,18,2,6.11,ledger sequence on this line,subgroup medians,upgrade/r
 discussion.tex,18,3,28.9,ledger sequence on this line,epithelial ties by MSI,upgrade/results/msi_margins
 discussion.tex,18,4,60.0,ledger sequence on this line,epithelial ties by MSI,upgrade/results/msi_margins
 discussion.tex,18,5,61,"same value elsewhere, check context",,
+discussion.tex,22,1,20,"same value elsewhere, check context",,
 discussion.tex,41,1,1,"same value elsewhere, check context",,
 discussion.tex,42,1,2,"same value elsewhere, check context",,
 discussion.tex,43,1,3,"same value elsewhere, check context",,
@@ -350,7 +435,7 @@ pilot.tex,17,4,215,"design, descriptive or other, check manually",,
 pilot.tex,17,5,3664,ledger sequence on this line,"positions, accepted and per slide",pilot20/results/slides
 pilot.tex,17,6,960,ledger sequence on this line,"positions, accepted and per slide",pilot20/results/slides
 pilot.tex,17,7,48,ledger sequence on this line,"positions, accepted and per slide",pilot20/results/slides
-pilot.tex,17,8,24,"design, descriptive or other, check manually",,
+pilot.tex,17,8,24,"same value elsewhere, check context",,
 pilot.tex,19,1,256,"same value elsewhere, check context",,
 pilot.tex,19,2,254,"same value elsewhere, check context",,
 pilot.tex,19,3,10,ledger sequence on this line,upsampled images,pilot20/results/slides
@@ -486,7 +571,7 @@ reporting.tex,55,1,21,"same value elsewhere, check context",,
 reporting.tex,56,1,22,"same value elsewhere, check context",,
 reporting.tex,57,1,23,"same value elsewhere, check context",,
 reporting.tex,58,1,23,"same value elsewhere, check context",,
-reporting.tex,59,1,24,"design, descriptive or other, check manually",,
+reporting.tex,59,1,24,"same value elsewhere, check context",,
 reporting.tex,60,1,25,"same value elsewhere, check context",,
 reporting.tex,60,2,6,"same value elsewhere, check context",,
 reporting.tex,61,1,26,"same value elsewhere, check context",,
@@ -498,8 +583,8 @@ reporting.tex,64,1,27,"design, descriptive or other, check manually",,
 reporting.tex,64,2,7,"same value elsewhere, check context",,
 results.tex,3,1,556,ledger sequence on this line,AI,upgrade/results/flow
 results.tex,3,2,555,ledger sequence on this line,clinical,upgrade/results/flow
-results.tex,3,3,414,ledger sequence on this line,COAD,upgrade/results/flow
-results.tex,3,4,392,ledger sequence on this line,paired,upgrade/results/flow
+results.tex,3,3,392,ledger sequence on this line,paired,upgrade/results/flow
+results.tex,3,4,414,ledger sequence on this line,COAD,upgrade/results/flow
 results.tex,3,5,141,"design, descriptive or other, check manually",,
 results.tex,3,6,1998,"design, descriptive or other, check manually",,
 results.tex,3,7,2013,"design, descriptive or other, check manually",,
@@ -507,6 +592,10 @@ results.tex,3,8,389,"design, descriptive or other, check manually",,
 results.tex,3,9,0.149,ledger sequence on this line,one slide,extension/slides/results/single_slide
 results.tex,3,10,0.075,ledger sequence on this line,one slide,extension/slides/results/single_slide
 results.tex,3,11,0.221,ledger sequence on this line,one slide,extension/slides/results/single_slide
+results.tex,3,12,375,ledger sequence on this line,genomic S1 restriction,pathology/results/grade_changes
+results.tex,3,13,0.141,ledger sequence on this line,genomic S1 restriction,pathology/results/grade_changes
+results.tex,3,14,0.064,ledger sequence on this line,genomic S1 restriction,pathology/results/grade_changes
+results.tex,3,15,0.218,ledger sequence on this line,genomic S1 restriction,pathology/results/grade_changes
 results.tex,8,1,392,"same value elsewhere, check context",,
 results.tex,8,2,0,"same value elsewhere, check context",,
 results.tex,8,3,3,"same value elsewhere, check context",,
@@ -538,11 +627,14 @@ results.tex,18,1,337,ledger sequence on this line,merged middle stromal category
 results.tex,18,2,0.063,ledger sequence on this line,historical grouping,extension/stats/original_contrasts
 results.tex,18,3,-0.042,ledger sequence on this line,historical grouping,extension/stats/original_contrasts
 results.tex,18,4,0.168,ledger sequence on this line,historical grouping,extension/stats/original_contrasts
-results.tex,18,5,25,"same value elsewhere, check context",,
-results.tex,18,6,50,"design, descriptive or other, check manually",,
-results.tex,18,7,-0.006,ledger sequence on this line,symmetric channel,upgrade/results/error_limits
-results.tex,18,8,-0.077,ledger sequence on this line,symmetric channel,upgrade/results/error_limits
-results.tex,18,9,0.065,ledger sequence on this line,symmetric channel,upgrade/results/error_limits
+results.tex,18,5,-0.083,ledger sequence on this line,paired recoding change,pathology/results/grade_changes
+results.tex,18,6,-0.158,ledger sequence on this line,paired recoding change,pathology/results/grade_changes
+results.tex,18,7,-0.010,ledger sequence on this line,paired recoding change,pathology/results/grade_changes
+results.tex,18,8,25,"same value elsewhere, check context",,
+results.tex,18,9,50,"design, descriptive or other, check manually",,
+results.tex,18,10,-0.006,ledger sequence on this line,symmetric channel,upgrade/results/error_limits
+results.tex,18,11,-0.077,ledger sequence on this line,symmetric channel,upgrade/results/error_limits
+results.tex,18,12,0.065,ledger sequence on this line,symmetric channel,upgrade/results/error_limits
 results.tex,20,1,324,"same value elsewhere, check context",,
 results.tex,20,2,0.148,ledger sequence on this line,slide-matched contrasts,replication/results/contrasts
 results.tex,20,3,0.080,ledger sequence on this line,slide-matched contrasts,replication/results/contrasts
@@ -647,56 +739,61 @@ results.tex,45,7,871,ledger sequence on this line,field_inflammatory_mm2 median 
 results.tex,45,8,0.86,ledger sequence on this line,unet_area_pct median and IQR,pilot20/results/slides
 results.tex,45,9,0.53,ledger sequence on this line,unet_area_pct median and IQR,pilot20/results/slides
 results.tex,45,10,1.17,ledger sequence on this line,unet_area_pct median and IQR,pilot20/results/slides
-results.tex,49,1,90,"design, descriptive or other, check manually",,
-results.tex,54,1,366,ledger sequence on this line,deaths core,upgrade/results/flow
-results.tex,54,2,79,ledger sequence on this line,deaths core,upgrade/results/flow
-results.tex,54,3,822,"design, descriptive or other, check manually",,
-results.tex,54,4,0.0029,ledger sequence on this line,original PH,survival_update/results/coefficients
-results.tex,54,5,-0.471,ledger sequence on this line,colon interaction,upgrade/survival/results/coefficients
-results.tex,54,6,-0.828,ledger sequence on this line,colon interaction,upgrade/survival/results/coefficients
-results.tex,54,7,-0.152,ledger sequence on this line,colon interaction,upgrade/survival/results/coefficients
-results.tex,54,8,0.0071,ledger sequence on this line,interaction tests,upgrade/survival/results/time_tests
-results.tex,54,9,0.0142,ledger sequence on this line,interaction tests,upgrade/survival/results/time_tests
-results.tex,54,10,1.025,ledger sequence on this line,colon AI HR,upgrade/survival/results/coefficients
-results.tex,54,11,0.738,ledger sequence on this line,colon AI HR,upgrade/survival/results/coefficients
-results.tex,54,12,1.365,ledger sequence on this line,colon AI HR,upgrade/survival/results/coefficients
-results.tex,56,1,340,ledger sequence on this line,deaths extended,upgrade/results/flow
-results.tex,56,2,74,ledger sequence on this line,deaths extended,upgrade/results/flow
-results.tex,56,3,0.022,ledger sequence on this line,earlier extended epithelial trend,survival_update/results/rank_score
-results.tex,56,4,-0.397,ledger sequence on this line,MSI interaction,upgrade/survival/results/coefficients
-results.tex,56,5,-0.981,ledger sequence on this line,MSI interaction,upgrade/survival/results/coefficients
-results.tex,56,6,0.117,ledger sequence on this line,MSI interaction,upgrade/survival/results/coefficients
-results.tex,56,7,0.157,ledger sequence on this line,interaction test,upgrade/survival/results/time_tests
-results.tex,56,8,1.011,ledger sequence on this line,MSI AI HR,upgrade/survival/results/coefficients
-results.tex,56,9,0.678,ledger sequence on this line,MSI AI HR,upgrade/survival/results/coefficients
-results.tex,56,10,1.403,ledger sequence on this line,MSI AI HR,upgrade/survival/results/coefficients
-results.tex,56,11,0.356,ledger sequence on this line,colon global_test,upgrade/survival/results/diagnostics
-results.tex,56,12,0.368,ledger sequence on this line,MSI global_test,upgrade/survival/results/diagnostics
-results.tex,56,13,0.033,ledger sequence on this line,colon stage_IV,upgrade/survival/results/diagnostics
-results.tex,56,14,0.143,ledger sequence on this line,colon stage_block,upgrade/survival/results/diagnostics
-results.tex,69,1,5,"same value elsewhere, check context",,
-results.tex,69,2,0.093,ledger sequence on this line,null tail percent,extension/stats/results/simulations
-results.tex,69,3,0.081,ledger sequence on this line,null tail percent,extension/stats/results/simulations
-results.tex,69,4,0.107,ledger sequence on this line,null tail percent,extension/stats/results/simulations
-results.tex,70,1,0.134,"same value elsewhere, check context",,
-results.tex,70,2,0.038,"same value elsewhere, check context",,
-results.tex,70,3,0.232,"same value elsewhere, check context",,
-results.tex,71,1,-0.298,"same value elsewhere, check context",,
-results.tex,71,2,-0.495,"same value elsewhere, check context",,
-results.tex,71,3,-0.100,"same value elsewhere, check context",,
-results.tex,71,4,0.003,"same value elsewhere, check context",,
-results.tex,72,1,0.0,"same value elsewhere, check context",,
-results.tex,72,2,-11.1,"same value elsewhere, check context",,
-results.tex,72,3,10.4,"same value elsewhere, check context",,
-results.tex,73,1,-0.011,ledger sequence on this line,extended AUC,prediction/results/performance
-results.tex,73,2,-0.032,ledger sequence on this line,extended AUC,prediction/results/performance
-results.tex,73,3,0.023,ledger sequence on this line,extended AUC,prediction/results/performance
-results.tex,78,1,-0.012,ledger sequence on this line,core AUC,prediction/results/performance
-results.tex,78,2,-0.031,ledger sequence on this line,core AUC,prediction/results/performance
-results.tex,78,3,0.018,ledger sequence on this line,core AUC,prediction/results/performance
-results.tex,78,4,-0.011,"same value elsewhere, check context",,
-results.tex,78,5,-0.032,"same value elsewhere, check context",,
-results.tex,78,6,0.023,"same value elsewhere, check context",,
+results.tex,47,1,1035,ledger sequence on this line,matches and predictions,pathology/results/regions
+results.tex,47,2,761,ledger sequence on this line,matches and predictions,pathology/results/regions
+results.tex,47,3,1147,ledger sequence on this line,matches and predictions,pathology/results/regions
+results.tex,47,4,31.5,ledger sequence on this line,annotation recall,pathology/results/cell_metrics
+results.tex,47,5,2413,ledger sequence on this line,annotated lymphocytes,pathology/results/regions
+results.tex,51,1,90,"design, descriptive or other, check manually",,
+results.tex,56,1,366,ledger sequence on this line,deaths core,upgrade/results/flow
+results.tex,56,2,79,ledger sequence on this line,deaths core,upgrade/results/flow
+results.tex,56,3,822,"design, descriptive or other, check manually",,
+results.tex,56,4,0.0029,ledger sequence on this line,original PH,survival_update/results/coefficients
+results.tex,56,5,-0.471,ledger sequence on this line,colon interaction,upgrade/survival/results/coefficients
+results.tex,56,6,-0.828,ledger sequence on this line,colon interaction,upgrade/survival/results/coefficients
+results.tex,56,7,-0.152,ledger sequence on this line,colon interaction,upgrade/survival/results/coefficients
+results.tex,56,8,0.0071,ledger sequence on this line,interaction tests,upgrade/survival/results/time_tests
+results.tex,56,9,0.0142,ledger sequence on this line,interaction tests,upgrade/survival/results/time_tests
+results.tex,56,10,1.025,ledger sequence on this line,colon AI HR,upgrade/survival/results/coefficients
+results.tex,56,11,0.738,ledger sequence on this line,colon AI HR,upgrade/survival/results/coefficients
+results.tex,56,12,1.365,ledger sequence on this line,colon AI HR,upgrade/survival/results/coefficients
+results.tex,58,1,340,ledger sequence on this line,deaths extended,upgrade/results/flow
+results.tex,58,2,74,ledger sequence on this line,deaths extended,upgrade/results/flow
+results.tex,58,3,0.022,ledger sequence on this line,earlier extended epithelial trend,survival_update/results/rank_score
+results.tex,58,4,-0.397,ledger sequence on this line,MSI interaction,upgrade/survival/results/coefficients
+results.tex,58,5,-0.981,ledger sequence on this line,MSI interaction,upgrade/survival/results/coefficients
+results.tex,58,6,0.117,ledger sequence on this line,MSI interaction,upgrade/survival/results/coefficients
+results.tex,58,7,0.157,ledger sequence on this line,interaction test,upgrade/survival/results/time_tests
+results.tex,58,8,1.011,ledger sequence on this line,MSI AI HR,upgrade/survival/results/coefficients
+results.tex,58,9,0.678,ledger sequence on this line,MSI AI HR,upgrade/survival/results/coefficients
+results.tex,58,10,1.403,ledger sequence on this line,MSI AI HR,upgrade/survival/results/coefficients
+results.tex,58,11,0.356,ledger sequence on this line,colon global_test,upgrade/survival/results/diagnostics
+results.tex,58,12,0.368,ledger sequence on this line,MSI global_test,upgrade/survival/results/diagnostics
+results.tex,58,13,0.033,ledger sequence on this line,colon stage_IV,upgrade/survival/results/diagnostics
+results.tex,58,14,0.143,ledger sequence on this line,colon stage_block,upgrade/survival/results/diagnostics
+results.tex,71,1,5,"same value elsewhere, check context",,
+results.tex,71,2,0.093,ledger sequence on this line,null tail percent,extension/stats/results/simulations
+results.tex,71,3,0.081,ledger sequence on this line,null tail percent,extension/stats/results/simulations
+results.tex,71,4,0.107,ledger sequence on this line,null tail percent,extension/stats/results/simulations
+results.tex,72,1,0.134,"same value elsewhere, check context",,
+results.tex,72,2,0.038,"same value elsewhere, check context",,
+results.tex,72,3,0.232,"same value elsewhere, check context",,
+results.tex,73,1,-0.298,"same value elsewhere, check context",,
+results.tex,73,2,-0.495,"same value elsewhere, check context",,
+results.tex,73,3,-0.100,"same value elsewhere, check context",,
+results.tex,73,4,0.003,"same value elsewhere, check context",,
+results.tex,74,1,0.0,"same value elsewhere, check context",,
+results.tex,74,2,-11.1,"same value elsewhere, check context",,
+results.tex,74,3,10.4,"same value elsewhere, check context",,
+results.tex,75,1,-0.011,ledger sequence on this line,extended AUC,prediction/results/performance
+results.tex,75,2,-0.032,ledger sequence on this line,extended AUC,prediction/results/performance
+results.tex,75,3,0.023,ledger sequence on this line,extended AUC,prediction/results/performance
+results.tex,80,1,-0.012,ledger sequence on this line,core AUC,prediction/results/performance
+results.tex,80,2,-0.031,ledger sequence on this line,core AUC,prediction/results/performance
+results.tex,80,3,0.018,ledger sequence on this line,core AUC,prediction/results/performance
+results.tex,80,4,-0.011,"same value elsewhere, check context",,
+results.tex,80,5,-0.032,"same value elsewhere, check context",,
+results.tex,80,6,0.023,"same value elsewhere, check context",,
 risk.tex,11,1,15.47,ledger sequence on this line,core epithelial,prediction/results/performance
 risk.tex,11,2,0.693,ledger sequence on this line,core epithelial,prediction/results/performance
 risk.tex,11,3,0.1206,ledger sequence on this line,core epithelial,prediction/results/performance
@@ -783,77 +880,77 @@ supplement-images.tex,51,8,500,ledger sequence on this line,500,replication/resu
 supplement-images.tex,51,9,5.12,ledger sequence on this line,500,replication/results/spatial
 supplement-images.tex,51,10,6.72,ledger sequence on this line,500,replication/results/spatial
 supplement-images.tex,51,11,320,ledger sequence on this line,500,replication/results/spatial
-supplement-images.tex,58,1,366,"same value elsewhere, check context",,
-supplement-images.tex,58,2,49,ledger sequence on this line,vital status core,upgrade/results/flow
-supplement-images.tex,58,3,178,ledger sequence on this line,vital status core,upgrade/results/flow
-supplement-images.tex,58,4,139,ledger sequence on this line,vital status core,upgrade/results/flow
-supplement-images.tex,58,5,17,"same value elsewhere, check context",,
-supplement-images.tex,58,6,45,ledger sequence on this line,vital status extended,upgrade/results/flow
-supplement-images.tex,58,7,167,ledger sequence on this line,vital status extended,upgrade/results/flow
-supplement-images.tex,58,8,128,ledger sequence on this line,vital status extended,upgrade/results/flow
-supplement-images.tex,58,9,340,"same value elsewhere, check context",,
-supplement-images.tex,60,1,10000,"same value elsewhere, check context",,
-supplement-images.tex,60,2,9820,ledger sequence on this line,valid paired refits,upgrade/survival/results/refits
-supplement-images.tex,60,3,9812,ledger sequence on this line,valid paired refits,upgrade/survival/results/refits
-supplement-images.tex,60,4,16,"same value elsewhere, check context",,
-supplement-images.tex,60,5,10,"same value elsewhere, check context",,
-supplement-images.tex,60,6,-6,"design, descriptive or other, check manually",,
-supplement-images.tex,60,7,730.5,"design, descriptive or other, check manually",,
-supplement-images.tex,60,8,1.547,ledger sequence on this line,early,upgrade/survival/results/split_sensitivity
-supplement-images.tex,60,9,0.893,ledger sequence on this line,early,upgrade/survival/results/split_sensitivity
-supplement-images.tex,60,10,2.681,ledger sequence on this line,early,upgrade/survival/results/split_sensitivity
-supplement-images.tex,60,11,0.662,ledger sequence on this line,late,upgrade/survival/results/split_sensitivity
-supplement-images.tex,60,12,0.347,ledger sequence on this line,late,upgrade/survival/results/split_sensitivity
-supplement-images.tex,60,13,1.263,ledger sequence on this line,late,upgrade/survival/results/split_sensitivity
-supplement-images.tex,63,1,65,"same value elsewhere, check context",,
-supplement-images.tex,63,2,1,"same value elsewhere, check context",,
-supplement-images.tex,63,3,1,"same value elsewhere, check context",,
-supplement-images.tex,72,1,-0.012,ledger sequence on this line,core AUC,prediction/results/performance
-supplement-images.tex,72,2,-0.031,ledger sequence on this line,core AUC,prediction/results/performance
-supplement-images.tex,72,3,0.018,ledger sequence on this line,core AUC,prediction/results/performance
-supplement-images.tex,72,4,0.0009,ledger sequence on this line,core Brier,prediction/results/performance
-supplement-images.tex,72,5,-0.0008,ledger sequence on this line,core Brier,prediction/results/performance
-supplement-images.tex,72,6,0.0035,ledger sequence on this line,core Brier,prediction/results/performance
-supplement-images.tex,72,7,-0.035,ledger sequence on this line,core slope,prediction/results/performance
-supplement-images.tex,72,8,-0.126,ledger sequence on this line,core slope,prediction/results/performance
-supplement-images.tex,72,9,0.012,ledger sequence on this line,core slope,prediction/results/performance
-supplement-images.tex,73,1,-0.011,ledger sequence on this line,extended AUC,prediction/results/performance
-supplement-images.tex,73,2,-0.032,ledger sequence on this line,extended AUC,prediction/results/performance
-supplement-images.tex,73,3,0.023,ledger sequence on this line,extended AUC,prediction/results/performance
-supplement-images.tex,73,4,0.0013,ledger sequence on this line,extended Brier,prediction/results/performance
-supplement-images.tex,73,5,-0.0011,ledger sequence on this line,extended Brier,prediction/results/performance
-supplement-images.tex,73,6,0.0043,ledger sequence on this line,extended Brier,prediction/results/performance
-supplement-images.tex,73,7,-0.039,ledger sequence on this line,extended slope,prediction/results/performance
-supplement-images.tex,73,8,-0.125,ledger sequence on this line,extended slope,prediction/results/performance
-supplement-images.tex,73,9,0.015,ledger sequence on this line,extended slope,prediction/results/performance
-supplement-images.tex,77,1,1000,"design, descriptive or other, check manually",,
-supplement-images.tex,77,2,100,"design, descriptive or other, check manually",,
-supplement-images.tex,77,3,100,"design, descriptive or other, check manually",,
-supplement-images.tex,77,4,1,"same value elsewhere, check context",,
-supplement-images.tex,81,1,100,"design, descriptive or other, check manually",,
-supplement-images.tex,81,2,5,"same value elsewhere, check context",,
-supplement-images.tex,81,3,30,"same value elsewhere, check context",,
-supplement-images.tex,87,1,365,ledger sequence on this line,PFI sample,extension/clinical/pfi
-supplement-images.tex,87,2,95,ledger sequence on this line,PFI sample,extension/clinical/pfi
-supplement-images.tex,87,3,0.848,ledger sequence on this line,PFI,extension/clinical/pfi
-supplement-images.tex,87,4,0.626,ledger sequence on this line,PFI,extension/clinical/pfi
-supplement-images.tex,87,5,1.149,ledger sequence on this line,PFI,extension/clinical/pfi
-supplement-images.tex,87,6,0.0078,ledger sequence on this line,stromal PFI test,extension/clinical/pfi
-supplement-images.tex,90,1,555,"same value elsewhere, check context",,
-supplement-images.tex,90,2,21,"same value elsewhere, check context",,
-supplement-images.tex,90,3,18,"same value elsewhere, check context",,
-supplement-images.tex,90,4,387,ledger sequence on this line,colorectal survival counts,prognosis/results/flow
-supplement-images.tex,90,5,128,ledger sequence on this line,colorectal survival counts,prognosis/results/flow
-supplement-images.tex,90,6,103,ledger sequence on this line,colorectal survival counts,prognosis/results/flow
-supplement-images.tex,90,7,792,"design, descriptive or other, check manually",,
-supplement-images.tex,90,8,0.965,ledger sequence on this line,broader series,prognosis/results/cox
-supplement-images.tex,90,9,0.735,ledger sequence on this line,broader series,prognosis/results/cox
-supplement-images.tex,90,10,1.266,ledger sequence on this line,broader series,prognosis/results/cox
-supplement-images.tex,95,1,7.81,ledger sequence on this line,colorectal median,prognosis/results/profiles
-supplement-images.tex,95,2,55,"design, descriptive or other, check manually",,
-supplement-images.tex,95,3,257,"design, descriptive or other, check manually",,
-supplement-images.tex,95,4,48,"same value elsewhere, check context",,
-supplement-images.tex,95,5,258,"same value elsewhere, check context",,
+supplement-images.tex,59,1,366,"same value elsewhere, check context",,
+supplement-images.tex,59,2,49,ledger sequence on this line,vital status core,upgrade/results/flow
+supplement-images.tex,59,3,178,ledger sequence on this line,vital status core,upgrade/results/flow
+supplement-images.tex,59,4,139,ledger sequence on this line,vital status core,upgrade/results/flow
+supplement-images.tex,59,5,17,"same value elsewhere, check context",,
+supplement-images.tex,59,6,45,ledger sequence on this line,vital status extended,upgrade/results/flow
+supplement-images.tex,59,7,167,ledger sequence on this line,vital status extended,upgrade/results/flow
+supplement-images.tex,59,8,128,ledger sequence on this line,vital status extended,upgrade/results/flow
+supplement-images.tex,59,9,340,"same value elsewhere, check context",,
+supplement-images.tex,61,1,10000,"same value elsewhere, check context",,
+supplement-images.tex,61,2,9820,ledger sequence on this line,valid paired refits,upgrade/survival/results/refits
+supplement-images.tex,61,3,9812,ledger sequence on this line,valid paired refits,upgrade/survival/results/refits
+supplement-images.tex,61,4,16,"same value elsewhere, check context",,
+supplement-images.tex,61,5,10,"same value elsewhere, check context",,
+supplement-images.tex,61,6,-6,"design, descriptive or other, check manually",,
+supplement-images.tex,61,7,730.5,"design, descriptive or other, check manually",,
+supplement-images.tex,61,8,1.547,ledger sequence on this line,early,upgrade/survival/results/split_sensitivity
+supplement-images.tex,61,9,0.893,ledger sequence on this line,early,upgrade/survival/results/split_sensitivity
+supplement-images.tex,61,10,2.681,ledger sequence on this line,early,upgrade/survival/results/split_sensitivity
+supplement-images.tex,61,11,0.662,ledger sequence on this line,late,upgrade/survival/results/split_sensitivity
+supplement-images.tex,61,12,0.347,ledger sequence on this line,late,upgrade/survival/results/split_sensitivity
+supplement-images.tex,61,13,1.263,ledger sequence on this line,late,upgrade/survival/results/split_sensitivity
+supplement-images.tex,64,1,65,"same value elsewhere, check context",,
+supplement-images.tex,64,2,1,"same value elsewhere, check context",,
+supplement-images.tex,64,3,1,"same value elsewhere, check context",,
+supplement-images.tex,73,1,-0.012,ledger sequence on this line,core AUC,prediction/results/performance
+supplement-images.tex,73,2,-0.031,ledger sequence on this line,core AUC,prediction/results/performance
+supplement-images.tex,73,3,0.018,ledger sequence on this line,core AUC,prediction/results/performance
+supplement-images.tex,73,4,0.0009,ledger sequence on this line,core Brier,prediction/results/performance
+supplement-images.tex,73,5,-0.0008,ledger sequence on this line,core Brier,prediction/results/performance
+supplement-images.tex,73,6,0.0035,ledger sequence on this line,core Brier,prediction/results/performance
+supplement-images.tex,73,7,-0.035,ledger sequence on this line,core slope,prediction/results/performance
+supplement-images.tex,73,8,-0.126,ledger sequence on this line,core slope,prediction/results/performance
+supplement-images.tex,73,9,0.012,ledger sequence on this line,core slope,prediction/results/performance
+supplement-images.tex,74,1,-0.011,ledger sequence on this line,extended AUC,prediction/results/performance
+supplement-images.tex,74,2,-0.032,ledger sequence on this line,extended AUC,prediction/results/performance
+supplement-images.tex,74,3,0.023,ledger sequence on this line,extended AUC,prediction/results/performance
+supplement-images.tex,74,4,0.0013,ledger sequence on this line,extended Brier,prediction/results/performance
+supplement-images.tex,74,5,-0.0011,ledger sequence on this line,extended Brier,prediction/results/performance
+supplement-images.tex,74,6,0.0043,ledger sequence on this line,extended Brier,prediction/results/performance
+supplement-images.tex,74,7,-0.039,ledger sequence on this line,extended slope,prediction/results/performance
+supplement-images.tex,74,8,-0.125,ledger sequence on this line,extended slope,prediction/results/performance
+supplement-images.tex,74,9,0.015,ledger sequence on this line,extended slope,prediction/results/performance
+supplement-images.tex,78,1,1000,"design, descriptive or other, check manually",,
+supplement-images.tex,78,2,100,"design, descriptive or other, check manually",,
+supplement-images.tex,78,3,100,"design, descriptive or other, check manually",,
+supplement-images.tex,78,4,1,"same value elsewhere, check context",,
+supplement-images.tex,82,1,100,"design, descriptive or other, check manually",,
+supplement-images.tex,82,2,5,"same value elsewhere, check context",,
+supplement-images.tex,82,3,30,"same value elsewhere, check context",,
+supplement-images.tex,88,1,365,ledger sequence on this line,PFI sample,extension/clinical/pfi
+supplement-images.tex,88,2,95,ledger sequence on this line,PFI sample,extension/clinical/pfi
+supplement-images.tex,88,3,0.848,ledger sequence on this line,PFI,extension/clinical/pfi
+supplement-images.tex,88,4,0.626,ledger sequence on this line,PFI,extension/clinical/pfi
+supplement-images.tex,88,5,1.149,ledger sequence on this line,PFI,extension/clinical/pfi
+supplement-images.tex,88,6,0.0078,ledger sequence on this line,stromal PFI test,extension/clinical/pfi
+supplement-images.tex,91,1,555,"same value elsewhere, check context",,
+supplement-images.tex,91,2,21,"same value elsewhere, check context",,
+supplement-images.tex,91,3,18,"same value elsewhere, check context",,
+supplement-images.tex,91,4,387,ledger sequence on this line,colorectal survival counts,prognosis/results/flow
+supplement-images.tex,91,5,128,ledger sequence on this line,colorectal survival counts,prognosis/results/flow
+supplement-images.tex,91,6,103,ledger sequence on this line,colorectal survival counts,prognosis/results/flow
+supplement-images.tex,91,7,792,"design, descriptive or other, check manually",,
+supplement-images.tex,91,8,0.965,ledger sequence on this line,broader series,prognosis/results/cox
+supplement-images.tex,91,9,0.735,ledger sequence on this line,broader series,prognosis/results/cox
+supplement-images.tex,91,10,1.266,ledger sequence on this line,broader series,prognosis/results/cox
+supplement-images.tex,96,1,7.81,ledger sequence on this line,colorectal median,prognosis/results/profiles
+supplement-images.tex,96,2,55,"design, descriptive or other, check manually",,
+supplement-images.tex,96,3,257,"design, descriptive or other, check manually",,
+supplement-images.tex,96,4,48,"same value elsewhere, check context",,
+supplement-images.tex,96,5,258,"same value elsewhere, check context",,
 supplement.tex,5,1,1,"same value elsewhere, check context",,
 supplement.tex,7,1,123,"design, descriptive or other, check manually",,
 supplement.tex,8,1,006,"design, descriptive or other, check manually",,
@@ -861,311 +958,342 @@ supplement.tex,17,1,1,"same value elsewhere, check context",,
 supplement.tex,18,1,1,"same value elsewhere, check context",,
 supplement.tex,21,1,1,"same value elsewhere, check context",,
 supplement.tex,22,1,1,"same value elsewhere, check context",,
-supplement.tex,38,1,1,"same value elsewhere, check context",,
-supplement.tex,38,2,2,"same value elsewhere, check context",,
-supplement.tex,38,3,2,"same value elsewhere, check context",,
-supplement.tex,38,4,1,"same value elsewhere, check context",,
-supplement.tex,38,5,2,"same value elsewhere, check context",,
-supplement.tex,38,6,0.39731,ledger sequence on this line,calibrated simulation,extension/stats/results/simulations
-supplement.tex,38,7,0.85608,ledger sequence on this line,calibrated simulation,extension/stats/results/simulations
-supplement.tex,38,8,392,"same value elsewhere, check context",,
-supplement.tex,38,9,-0.051,ledger sequence on this line,null distribution,extension/stats/results/simulations
-supplement.tex,38,10,0.102,ledger sequence on this line,null distribution,extension/stats/results/simulations
-supplement.tex,38,11,200000,ledger sequence on this line,null exceedances,extension/stats/results/simulations
-supplement.tex,38,12,186,ledger sequence on this line,null exceedances,extension/stats/results/simulations
-supplement.tex,38,13,187,ledger sequence on this line,null exceedances,extension/stats/results/simulations
-supplement.tex,38,14,0.05,"design, descriptive or other, check manually",,
-supplement.tex,38,15,1,"same value elsewhere, check context",,
-supplement.tex,38,16,0,"same value elsewhere, check context",,
-supplement.tex,41,1,0,"same value elsewhere, check context",,
-supplement.tex,41,2,1,"same value elsewhere, check context",,
-supplement.tex,41,3,2,"same value elsewhere, check context",,
-supplement.tex,41,4,3,"same value elsewhere, check context",,
-supplement.tex,41,5,1,"same value elsewhere, check context",,
-supplement.tex,41,6,1,"same value elsewhere, check context",,
-supplement.tex,41,7,3,"same value elsewhere, check context",,
-supplement.tex,41,8,1,"same value elsewhere, check context",,
-supplement.tex,41,9,1,"same value elsewhere, check context",,
-supplement.tex,41,10,0,"same value elsewhere, check context",,
-supplement.tex,41,11,1,"same value elsewhere, check context",,
-supplement.tex,41,12,2,"same value elsewhere, check context",,
-supplement.tex,41,13,1,"same value elsewhere, check context",,
-supplement.tex,41,14,2,"same value elsewhere, check context",,
-supplement.tex,47,1,3,"same value elsewhere, check context",,
-supplement.tex,47,2,1089,"design, descriptive or other, check manually",,
-supplement.tex,47,3,50,"design, descriptive or other, check manually",,
-supplement.tex,47,4,0.048,ledger sequence on this line,one-direction channels,upgrade/results/error_limits
-supplement.tex,47,5,0.026,ledger sequence on this line,one-direction channels,upgrade/results/error_limits
-supplement.tex,50,1,324,"same value elsewhere, check context",,
-supplement.tex,56,1,0.080,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
-supplement.tex,56,2,-0.067,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
-supplement.tex,56,3,-0.144,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
-supplement.tex,56,4,0.005,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
-supplement.tex,56,5,0.0785,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
-supplement.tex,56,6,0.1570,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
-supplement.tex,56,7,0.6852,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
-supplement.tex,56,8,1.0000,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
-supplement.tex,57,1,0.060,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
-supplement.tex,57,2,-0.088,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
-supplement.tex,57,3,-0.165,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
-supplement.tex,57,4,-0.017,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
-supplement.tex,57,5,0.0217,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
-supplement.tex,57,6,0.0651,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
-supplement.tex,57,7,0.8415,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
-supplement.tex,57,8,1.0000,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
-supplement.tex,58,1,0.037,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
-supplement.tex,58,2,-0.111,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
-supplement.tex,58,3,-0.187,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
-supplement.tex,58,4,-0.038,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
-supplement.tex,58,5,0.0042,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
-supplement.tex,58,6,0.0168,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
-supplement.tex,58,7,0.9401,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
-supplement.tex,58,8,1.0000,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
-supplement.tex,62,1,0.148,"same value elsewhere, check context",,
-supplement.tex,62,2,-0.05,"design, descriptive or other, check manually",,
-supplement.tex,62,3,0.063,"same value elsewhere, check context",,
-supplement.tex,62,4,392,"same value elsewhere, check context",,
-supplement.tex,67,1,616,"design, descriptive or other, check manually",,
-supplement.tex,67,2,254,ledger sequence on this line,phenotype linkage,upgrade/results/human_linkage
-supplement.tex,67,3,189,ledger sequence on this line,phenotype linkage,upgrade/results/human_linkage
-supplement.tex,67,4,1,"same value elsewhere, check context",,
-supplement.tex,67,5,65,ledger sequence on this line,unmatched in either direction,upgrade/results/human_linkage
-supplement.tex,67,6,203,ledger sequence on this line,unmatched in either direction,upgrade/results/human_linkage
-supplement.tex,67,7,392,ledger sequence on this line,unmatched in either direction,upgrade/results/human_linkage
-supplement.tex,69,1,1,"same value elsewhere, check context",,
-supplement.tex,69,2,1,"same value elsewhere, check context",,
-supplement.tex,69,3,5.09,ledger sequence on this line,desert,upgrade/results/phenotypes
-supplement.tex,69,4,2.08,ledger sequence on this line,desert,upgrade/results/phenotypes
-supplement.tex,69,5,9.87,ledger sequence on this line,desert,upgrade/results/phenotypes
-supplement.tex,69,6,8.09,ledger sequence on this line,excluded,upgrade/results/phenotypes
-supplement.tex,69,7,4.39,ledger sequence on this line,excluded,upgrade/results/phenotypes
-supplement.tex,69,8,13.26,ledger sequence on this line,excluded,upgrade/results/phenotypes
-supplement.tex,69,9,9.68,ledger sequence on this line,inflamed,upgrade/results/phenotypes
-supplement.tex,69,10,6.54,ledger sequence on this line,inflamed,upgrade/results/phenotypes
-supplement.tex,69,11,15.21,ledger sequence on this line,inflamed,upgrade/results/phenotypes
-supplement.tex,79,1,5,"same value elsewhere, check context",,
-supplement.tex,79,2,0.5,"design, descriptive or other, check manually",,
-supplement.tex,80,1,0.564,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
-supplement.tex,80,2,0.452,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
-supplement.tex,80,3,0.669,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
-supplement.tex,80,4,0.2516,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
-supplement.tex,80,5,0.2516,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
-supplement.tex,81,1,0.685,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
-supplement.tex,81,2,0.595,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
-supplement.tex,81,3,0.772,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
-supplement.tex,81,4,0.0002,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
-supplement.tex,81,5,0.0010,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
-supplement.tex,82,1,0.616,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
-supplement.tex,82,2,0.519,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
-supplement.tex,82,3,0.713,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
-supplement.tex,82,4,0.0186,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
-supplement.tex,82,5,0.0372,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
-supplement.tex,83,1,0.640,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
-supplement.tex,83,2,0.547,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
-supplement.tex,83,3,0.731,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
-supplement.tex,83,4,0.0031,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
-supplement.tex,83,5,0.0093,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
-supplement.tex,84,1,0.699,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
-supplement.tex,84,2,0.603,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
-supplement.tex,84,3,0.788,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
-supplement.tex,84,4,0.0002,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
-supplement.tex,84,5,0.0010,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
-supplement.tex,86,1,1,"same value elsewhere, check context",,
-supplement.tex,86,2,0.069,ledger sequence on this line,paired probability difference,upgrade/results/phenotype_grade_difference
-supplement.tex,86,3,-0.003,ledger sequence on this line,paired probability difference,upgrade/results/phenotype_grade_difference
-supplement.tex,86,4,0.139,ledger sequence on this line,paired probability difference,upgrade/results/phenotype_grade_difference
-supplement.tex,88,1,5,"same value elsewhere, check context",,
-supplement.tex,89,1,2022,"design, descriptive or other, check manually",,
-supplement.tex,89,2,0.060,ledger sequence on this line,row 1,upgrade/results/tsr
-supplement.tex,89,3,-0.055,ledger sequence on this line,row 1,upgrade/results/tsr
-supplement.tex,89,4,0.171,ledger sequence on this line,row 1,upgrade/results/tsr
-supplement.tex,89,5,0.3056,ledger sequence on this line,row 1,upgrade/results/tsr
-supplement.tex,89,6,1.0000,ledger sequence on this line,row 1,upgrade/results/tsr
-supplement.tex,90,1,2022,"design, descriptive or other, check manually",,
-supplement.tex,90,2,0.0009,ledger sequence on this line,row 4,upgrade/results/tsr
-supplement.tex,90,3,-0.0066,ledger sequence on this line,row 4,upgrade/results/tsr
-supplement.tex,90,4,0.0083,ledger sequence on this line,row 4,upgrade/results/tsr
-supplement.tex,90,5,0.6528,ledger sequence on this line,row 4,upgrade/results/tsr
-supplement.tex,90,6,1.0000,ledger sequence on this line,row 4,upgrade/results/tsr
-supplement.tex,91,1,2021,"design, descriptive or other, check manually",,
-supplement.tex,91,2,0.040,ledger sequence on this line,row 5,upgrade/results/tsr
-supplement.tex,91,3,-0.076,ledger sequence on this line,row 5,upgrade/results/tsr
-supplement.tex,91,4,0.155,ledger sequence on this line,row 5,upgrade/results/tsr
-supplement.tex,91,5,0.4883,ledger sequence on this line,row 5,upgrade/results/tsr
-supplement.tex,91,6,1.0000,ledger sequence on this line,row 5,upgrade/results/tsr
-supplement.tex,92,1,2021,"design, descriptive or other, check manually",,
-supplement.tex,92,2,0.0006,ledger sequence on this line,row 8,upgrade/results/tsr
-supplement.tex,92,3,-0.0066,ledger sequence on this line,row 8,upgrade/results/tsr
-supplement.tex,92,4,0.0070,ledger sequence on this line,row 8,upgrade/results/tsr
-supplement.tex,92,5,0.7052,ledger sequence on this line,row 8,upgrade/results/tsr
-supplement.tex,92,6,1.0000,ledger sequence on this line,row 8,upgrade/results/tsr
-supplement.tex,94,1,5,"same value elsewhere, check context",,
-supplement.tex,95,1,0.134,ledger sequence on this line,row 1,upgrade/results/rna_gap
-supplement.tex,95,2,0.038,ledger sequence on this line,row 1,upgrade/results/rna_gap
-supplement.tex,95,3,0.232,ledger sequence on this line,row 1,upgrade/results/rna_gap
-supplement.tex,95,4,0.0067,ledger sequence on this line,row 1,upgrade/results/rna_gap
-supplement.tex,95,5,0.0134,ledger sequence on this line,row 1,upgrade/results/rna_gap
-supplement.tex,96,1,0.188,ledger sequence on this line,row 2,upgrade/results/rna_gap
-supplement.tex,96,2,0.083,ledger sequence on this line,row 2,upgrade/results/rna_gap
-supplement.tex,96,3,0.296,ledger sequence on this line,row 2,upgrade/results/rna_gap
-supplement.tex,96,4,0.0004,ledger sequence on this line,row 2,upgrade/results/rna_gap
-supplement.tex,96,5,0.0020,ledger sequence on this line,row 2,upgrade/results/rna_gap
-supplement.tex,97,1,0.107,ledger sequence on this line,row 3,upgrade/results/rna_gap
-supplement.tex,97,2,0.012,ledger sequence on this line,row 3,upgrade/results/rna_gap
-supplement.tex,97,3,0.204,ledger sequence on this line,row 3,upgrade/results/rna_gap
-supplement.tex,97,4,0.0311,ledger sequence on this line,row 3,upgrade/results/rna_gap
-supplement.tex,97,5,0.0311,ledger sequence on this line,row 3,upgrade/results/rna_gap
-supplement.tex,98,1,0.150,ledger sequence on this line,row 4,upgrade/results/rna_gap
-supplement.tex,98,2,0.046,ledger sequence on this line,row 4,upgrade/results/rna_gap
-supplement.tex,98,3,0.253,ledger sequence on this line,row 4,upgrade/results/rna_gap
-supplement.tex,98,4,0.0044,ledger sequence on this line,row 4,upgrade/results/rna_gap
-supplement.tex,98,5,0.0132,ledger sequence on this line,row 4,upgrade/results/rna_gap
-supplement.tex,99,1,0.152,ledger sequence on this line,row 5,upgrade/results/rna_gap
-supplement.tex,99,2,0.051,ledger sequence on this line,row 5,upgrade/results/rna_gap
-supplement.tex,99,3,0.255,ledger sequence on this line,row 5,upgrade/results/rna_gap
-supplement.tex,99,4,0.0029,ledger sequence on this line,row 5,upgrade/results/rna_gap
-supplement.tex,99,5,0.0116,ledger sequence on this line,row 5,upgrade/results/rna_gap
+supplement.tex,39,1,1,"same value elsewhere, check context",,
+supplement.tex,39,2,2,"same value elsewhere, check context",,
+supplement.tex,39,3,2,"same value elsewhere, check context",,
+supplement.tex,39,4,1,"same value elsewhere, check context",,
+supplement.tex,39,5,2,"same value elsewhere, check context",,
+supplement.tex,39,6,0.39731,ledger sequence on this line,calibrated simulation,extension/stats/results/simulations
+supplement.tex,39,7,0.85608,ledger sequence on this line,calibrated simulation,extension/stats/results/simulations
+supplement.tex,39,8,392,"same value elsewhere, check context",,
+supplement.tex,39,9,-0.051,ledger sequence on this line,null distribution,extension/stats/results/simulations
+supplement.tex,39,10,0.102,ledger sequence on this line,null distribution,extension/stats/results/simulations
+supplement.tex,39,11,200000,ledger sequence on this line,null exceedances,extension/stats/results/simulations
+supplement.tex,39,12,186,ledger sequence on this line,null exceedances,extension/stats/results/simulations
+supplement.tex,39,13,187,ledger sequence on this line,null exceedances,extension/stats/results/simulations
+supplement.tex,39,14,0.05,"design, descriptive or other, check manually",,
+supplement.tex,39,15,1,"same value elsewhere, check context",,
+supplement.tex,39,16,0,"same value elsewhere, check context",,
+supplement.tex,42,1,0,"same value elsewhere, check context",,
+supplement.tex,42,2,1,"same value elsewhere, check context",,
+supplement.tex,42,3,2,"same value elsewhere, check context",,
+supplement.tex,42,4,3,"same value elsewhere, check context",,
+supplement.tex,42,5,1,"same value elsewhere, check context",,
+supplement.tex,42,6,1,"same value elsewhere, check context",,
+supplement.tex,42,7,3,"same value elsewhere, check context",,
+supplement.tex,42,8,1,"same value elsewhere, check context",,
+supplement.tex,42,9,1,"same value elsewhere, check context",,
+supplement.tex,42,10,0,"same value elsewhere, check context",,
+supplement.tex,42,11,1,"same value elsewhere, check context",,
+supplement.tex,42,12,2,"same value elsewhere, check context",,
+supplement.tex,42,13,1,"same value elsewhere, check context",,
+supplement.tex,42,14,2,"same value elsewhere, check context",,
+supplement.tex,48,1,3,"same value elsewhere, check context",,
+supplement.tex,48,2,1089,"design, descriptive or other, check manually",,
+supplement.tex,48,3,50,"design, descriptive or other, check manually",,
+supplement.tex,48,4,0.048,ledger sequence on this line,one-direction channels,upgrade/results/error_limits
+supplement.tex,48,5,0.026,ledger sequence on this line,one-direction channels,upgrade/results/error_limits
+supplement.tex,51,1,324,"same value elsewhere, check context",,
+supplement.tex,57,1,0.080,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
+supplement.tex,57,2,-0.067,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
+supplement.tex,57,3,-0.144,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
+supplement.tex,57,4,0.005,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
+supplement.tex,57,5,0.0785,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
+supplement.tex,57,6,0.1570,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
+supplement.tex,57,7,0.6852,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
+supplement.tex,57,8,1.0000,ledger sequence on this line,whole tissue,upgrade/results/alternate_gap
+supplement.tex,58,1,0.060,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
+supplement.tex,58,2,-0.088,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
+supplement.tex,58,3,-0.165,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
+supplement.tex,58,4,-0.017,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
+supplement.tex,58,5,0.0217,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
+supplement.tex,58,6,0.0651,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
+supplement.tex,58,7,0.8415,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
+supplement.tex,58,8,1.0000,ledger sequence on this line,tumour restricted,upgrade/results/alternate_gap
+supplement.tex,59,1,0.037,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
+supplement.tex,59,2,-0.111,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
+supplement.tex,59,3,-0.187,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
+supplement.tex,59,4,-0.038,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
+supplement.tex,59,5,0.0042,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
+supplement.tex,59,6,0.0168,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
+supplement.tex,59,7,0.9401,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
+supplement.tex,59,8,1.0000,ledger sequence on this line,stromal density,upgrade/results/alternate_gap
+supplement.tex,63,1,0.148,"same value elsewhere, check context",,
+supplement.tex,63,2,-0.05,"design, descriptive or other, check manually",,
+supplement.tex,63,3,0.063,"same value elsewhere, check context",,
+supplement.tex,63,4,392,"same value elsewhere, check context",,
+supplement.tex,66,1,392,"same value elsewhere, check context",,
+supplement.tex,66,2,22,"same value elsewhere, check context",,
+supplement.tex,66,3,69,ledger sequence on this line,age by grade availability,pathology/results/selection
+supplement.tex,66,4,62.5,ledger sequence on this line,age by grade availability,pathology/results/selection
+supplement.tex,66,5,6.51,ledger sequence on this line,score by grade availability,pathology/results/selection
+supplement.tex,66,6,5.80,ledger sequence on this line,score by grade availability,pathology/results/selection
+supplement.tex,66,7,381,ledger sequence on this line,stage available by selection,pathology/results/selection_counts
+supplement.tex,66,8,22,ledger sequence on this line,stage available by selection,pathology/results/selection_counts
+supplement.tex,66,9,17,ledger sequence on this line,exclusion counts,pathology/results/source_exclusions
+supplement.tex,66,10,10,ledger sequence on this line,exclusion counts,pathology/results/source_exclusions
+supplement.tex,66,11,4,ledger sequence on this line,exclusion counts,pathology/results/source_exclusions
+supplement.tex,66,12,2,ledger sequence on this line,exclusion counts,pathology/results/source_exclusions
+supplement.tex,66,13,1,"same value elsewhere, check context",,
+supplement.tex,66,14,375,"same value elsewhere, check context",,
+supplement.tex,68,1,10000,"same value elsewhere, check context",,
+supplement.tex,68,2,22886,"design, descriptive or other, check manually",,
+supplement.tex,68,3,0,"same value elsewhere, check context",,
+supplement.tex,68,4,1,"same value elsewhere, check context",,
+supplement.tex,68,5,1,"same value elsewhere, check context",,
+supplement.tex,68,6,2,"same value elsewhere, check context",,
+supplement.tex,68,7,2,"same value elsewhere, check context",,
+supplement.tex,68,8,3,"same value elsewhere, check context",,
+supplement.tex,68,9,0.022,ledger sequence on this line,paired change merge_01,pathology/results/grade_changes
+supplement.tex,68,10,-0.073,ledger sequence on this line,paired change merge_01,pathology/results/grade_changes
+supplement.tex,68,11,0.116,ledger sequence on this line,paired change merge_01,pathology/results/grade_changes
+supplement.tex,68,12,-0.083,ledger sequence on this line,paired change merge_12,pathology/results/grade_changes
+supplement.tex,68,13,-0.158,ledger sequence on this line,paired change merge_12,pathology/results/grade_changes
+supplement.tex,68,14,-0.010,ledger sequence on this line,paired change merge_12,pathology/results/grade_changes
+supplement.tex,68,15,-0.001,ledger sequence on this line,paired change merge_23,pathology/results/grade_changes
+supplement.tex,68,16,-0.007,ledger sequence on this line,paired change merge_23,pathology/results/grade_changes
+supplement.tex,68,17,0.006,ledger sequence on this line,paired change merge_23,pathology/results/grade_changes
+supplement.tex,74,1,616,"design, descriptive or other, check manually",,
+supplement.tex,74,2,254,ledger sequence on this line,phenotype linkage,upgrade/results/human_linkage
+supplement.tex,74,3,189,ledger sequence on this line,phenotype linkage,upgrade/results/human_linkage
+supplement.tex,74,4,1,"same value elsewhere, check context",,
+supplement.tex,74,5,65,ledger sequence on this line,unmatched in either direction,upgrade/results/human_linkage
+supplement.tex,74,6,203,ledger sequence on this line,unmatched in either direction,upgrade/results/human_linkage
+supplement.tex,74,7,392,ledger sequence on this line,unmatched in either direction,upgrade/results/human_linkage
+supplement.tex,76,1,1,"same value elsewhere, check context",,
+supplement.tex,76,2,1,"same value elsewhere, check context",,
+supplement.tex,76,3,5.09,ledger sequence on this line,desert,upgrade/results/phenotypes
+supplement.tex,76,4,2.08,ledger sequence on this line,desert,upgrade/results/phenotypes
+supplement.tex,76,5,9.87,ledger sequence on this line,desert,upgrade/results/phenotypes
+supplement.tex,76,6,8.09,ledger sequence on this line,excluded,upgrade/results/phenotypes
+supplement.tex,76,7,4.39,ledger sequence on this line,excluded,upgrade/results/phenotypes
+supplement.tex,76,8,13.26,ledger sequence on this line,excluded,upgrade/results/phenotypes
+supplement.tex,76,9,9.68,ledger sequence on this line,inflamed,upgrade/results/phenotypes
+supplement.tex,76,10,6.54,ledger sequence on this line,inflamed,upgrade/results/phenotypes
+supplement.tex,76,11,15.21,ledger sequence on this line,inflamed,upgrade/results/phenotypes
+supplement.tex,86,1,5,"same value elsewhere, check context",,
+supplement.tex,86,2,0.5,"design, descriptive or other, check manually",,
+supplement.tex,87,1,0.564,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
+supplement.tex,87,2,0.452,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
+supplement.tex,87,3,0.669,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
+supplement.tex,87,4,0.2516,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
+supplement.tex,87,5,0.2516,ledger sequence on this line,row 1,upgrade/results/phenotype_pairs
+supplement.tex,88,1,0.685,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
+supplement.tex,88,2,0.595,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
+supplement.tex,88,3,0.772,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
+supplement.tex,88,4,0.0002,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
+supplement.tex,88,5,0.0010,ledger sequence on this line,row 2,upgrade/results/phenotype_pairs
+supplement.tex,89,1,0.616,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
+supplement.tex,89,2,0.519,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
+supplement.tex,89,3,0.713,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
+supplement.tex,89,4,0.0186,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
+supplement.tex,89,5,0.0372,ledger sequence on this line,row 3,upgrade/results/phenotype_pairs
+supplement.tex,90,1,0.640,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
+supplement.tex,90,2,0.547,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
+supplement.tex,90,3,0.731,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
+supplement.tex,90,4,0.0031,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
+supplement.tex,90,5,0.0093,ledger sequence on this line,row 4,upgrade/results/phenotype_pairs
+supplement.tex,91,1,0.699,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
+supplement.tex,91,2,0.603,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
+supplement.tex,91,3,0.788,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
+supplement.tex,91,4,0.0002,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
+supplement.tex,91,5,0.0010,ledger sequence on this line,row 5,upgrade/results/phenotype_pairs
+supplement.tex,93,1,1,"same value elsewhere, check context",,
+supplement.tex,93,2,0.069,ledger sequence on this line,paired probability difference,upgrade/results/phenotype_grade_difference
+supplement.tex,93,3,-0.003,ledger sequence on this line,paired probability difference,upgrade/results/phenotype_grade_difference
+supplement.tex,93,4,0.139,ledger sequence on this line,paired probability difference,upgrade/results/phenotype_grade_difference
+supplement.tex,95,1,5,"same value elsewhere, check context",,
+supplement.tex,96,1,2022,"design, descriptive or other, check manually",,
+supplement.tex,96,2,0.060,ledger sequence on this line,row 1,upgrade/results/tsr
+supplement.tex,96,3,-0.055,ledger sequence on this line,row 1,upgrade/results/tsr
+supplement.tex,96,4,0.171,ledger sequence on this line,row 1,upgrade/results/tsr
+supplement.tex,96,5,0.3056,ledger sequence on this line,row 1,upgrade/results/tsr
+supplement.tex,96,6,1.0000,ledger sequence on this line,row 1,upgrade/results/tsr
+supplement.tex,97,1,2022,"design, descriptive or other, check manually",,
+supplement.tex,97,2,0.0009,ledger sequence on this line,row 4,upgrade/results/tsr
+supplement.tex,97,3,-0.0066,ledger sequence on this line,row 4,upgrade/results/tsr
+supplement.tex,97,4,0.0083,ledger sequence on this line,row 4,upgrade/results/tsr
+supplement.tex,97,5,0.6528,ledger sequence on this line,row 4,upgrade/results/tsr
+supplement.tex,97,6,1.0000,ledger sequence on this line,row 4,upgrade/results/tsr
+supplement.tex,98,1,2021,"design, descriptive or other, check manually",,
+supplement.tex,98,2,0.040,ledger sequence on this line,row 5,upgrade/results/tsr
+supplement.tex,98,3,-0.076,ledger sequence on this line,row 5,upgrade/results/tsr
+supplement.tex,98,4,0.155,ledger sequence on this line,row 5,upgrade/results/tsr
+supplement.tex,98,5,0.4883,ledger sequence on this line,row 5,upgrade/results/tsr
+supplement.tex,98,6,1.0000,ledger sequence on this line,row 5,upgrade/results/tsr
+supplement.tex,99,1,2021,"design, descriptive or other, check manually",,
+supplement.tex,99,2,0.0006,ledger sequence on this line,row 8,upgrade/results/tsr
+supplement.tex,99,3,-0.0066,ledger sequence on this line,row 8,upgrade/results/tsr
+supplement.tex,99,4,0.0070,ledger sequence on this line,row 8,upgrade/results/tsr
+supplement.tex,99,5,0.7052,ledger sequence on this line,row 8,upgrade/results/tsr
+supplement.tex,99,6,1.0000,ledger sequence on this line,row 8,upgrade/results/tsr
 supplement.tex,101,1,5,"same value elsewhere, check context",,
-supplement.tex,101,2,391,"design, descriptive or other, check manually",,
-supplement.tex,103,1,0.152,ledger sequence on this line,Saltz common scale,upgrade/structure/results/common_scale
-supplement.tex,103,2,0.464,ledger sequence on this line,Saltz common scale,upgrade/structure/results/common_scale
-supplement.tex,103,3,0.312,ledger sequence on this line,Saltz common scale,upgrade/structure/results/common_scale
-supplement.tex,104,1,-0.021,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
-supplement.tex,104,2,0.173,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
-supplement.tex,104,3,0.067,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
-supplement.tex,104,4,0.279,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
-supplement.tex,104,5,0.498,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
-supplement.tex,104,6,0.518,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
-supplement.tex,105,1,-0.103,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
-supplement.tex,105,2,0.255,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
-supplement.tex,105,3,0.147,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
-supplement.tex,105,4,0.364,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
-supplement.tex,105,5,0.474,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
-supplement.tex,105,6,0.577,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
-supplement.tex,106,1,0.014,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
-supplement.tex,106,2,0.137,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
-supplement.tex,106,3,0.028,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
-supplement.tex,106,4,0.244,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
-supplement.tex,106,5,0.506,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
-supplement.tex,106,6,0.492,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
-supplement.tex,107,1,-0.074,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
-supplement.tex,107,2,0.225,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
-supplement.tex,107,3,0.111,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
-supplement.tex,107,4,0.340,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
-supplement.tex,107,5,0.247,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
-supplement.tex,107,6,0.321,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
-supplement.tex,108,1,-0.014,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
-supplement.tex,108,2,0.166,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
-supplement.tex,108,3,0.055,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
-supplement.tex,108,4,0.279,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
-supplement.tex,108,5,0.351,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
-supplement.tex,108,6,0.364,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
-supplement.tex,112,1,10000,"same value elsewhere, check context",,
-supplement.tex,112,2,391,"design, descriptive or other, check manually",,
-supplement.tex,112,3,0.014,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
-supplement.tex,112,4,-0.040,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
-supplement.tex,112,5,0.041,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
-supplement.tex,112,6,-0.003,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
-supplement.tex,112,7,-0.004,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
-supplement.tex,114,1,49,ledger sequence on this line,inflamed and excluded,upgrade/results/phenotype_grade_difference
-supplement.tex,114,2,61,ledger sequence on this line,inflamed and excluded,upgrade/results/phenotype_grade_difference
-supplement.tex,117,1,2022,"design, descriptive or other, check manually",,
-supplement.tex,117,2,311,ledger sequence on this line,TSR22,upgrade/results/human_linkage
-supplement.tex,117,3,333,ledger sequence on this line,TSR22,upgrade/results/human_linkage
-supplement.tex,117,4,300,ledger sequence on this line,TSR21,upgrade/results/human_linkage
-supplement.tex,117,5,335,ledger sequence on this line,TSR21,upgrade/results/human_linkage
-supplement.tex,117,6,296,ledger sequence on this line,identical stroma values,upgrade/results/tsr_overlap
-supplement.tex,117,7,0.172,ledger sequence on this line,area adjustment,upgrade/results/tsr
-supplement.tex,117,8,0.173,ledger sequence on this line,area adjustment,upgrade/results/tsr
-supplement.tex,117,9,0.176,ledger sequence on this line,area adjustment,upgrade/results/tsr
-supplement.tex,117,10,0.177,ledger sequence on this line,area adjustment,upgrade/results/tsr
-supplement.tex,120,1,10000,"same value elsewhere, check context",,
-supplement.tex,120,2,0.152,ledger sequence on this line,latent Saltz gap,upgrade/structure/results/common_scale
-supplement.tex,120,3,0.076,ledger sequence on this line,latent Saltz gap,upgrade/structure/results/common_scale
-supplement.tex,120,4,0.230,ledger sequence on this line,latent Saltz gap,upgrade/structure/results/common_scale
-supplement.tex,125,1,28,"same value elsewhere, check context",,
-supplement.tex,125,2,0.5,"design, descriptive or other, check manually",,
-supplement.tex,125,3,10,"same value elsewhere, check context",,
-supplement.tex,125,4,11,"same value elsewhere, check context",,
-supplement.tex,125,5,0.1081,ledger sequence on this line,RMS error,upgrade/structure/results/factor_fits
-supplement.tex,125,6,0.0967,ledger sequence on this line,RMS error,upgrade/structure/results/factor_fits
-supplement.tex,127,1,79,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
-supplement.tex,127,2,78,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
-supplement.tex,127,3,78,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
-supplement.tex,127,4,78,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
-supplement.tex,127,5,78,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
-supplement.tex,127,6,-1.386,ledger sequence on this line,conditional log scores,upgrade/structure/results/factor_summary
-supplement.tex,127,7,-1.328,ledger sequence on this line,conditional log scores,upgrade/structure/results/factor_summary
-supplement.tex,127,8,10000,"same value elsewhere, check context",,
-supplement.tex,127,9,0.058,"same value elsewhere, check context",,
-supplement.tex,127,10,0.025,"same value elsewhere, check context",,
-supplement.tex,127,11,0.093,"same value elsewhere, check context",,
-supplement.tex,130,1,61,ledger sequence on this line,MSI exclusions from contrast,upgrade/structure/results/negative_scenario
-supplement.tex,130,2,302,ledger sequence on this line,MSI exclusions from contrast,upgrade/structure/results/negative_scenario
-supplement.tex,130,3,29,ledger sequence on this line,MSI exclusions from contrast,upgrade/structure/results/negative_scenario
-supplement.tex,130,4,18,ledger sequence on this line,MSI exclusions from contrast | remaining MSI groups,upgrade/structure/results/negative_scenario | upgrade/structure/results/negative_scenario
-supplement.tex,130,5,11,ledger sequence on this line,MSI exclusions from contrast | remaining MSI groups,upgrade/structure/results/negative_scenario | upgrade/structure/results/negative_scenario
-supplement.tex,130,6,0.1013,ledger sequence on this line,interaction SE and statistic,upgrade/structure/results/interaction
-supplement.tex,130,7,-2.941,ledger sequence on this line,interaction SE and statistic,upgrade/structure/results/interaction
-supplement.tex,130,8,10000,"same value elsewhere, check context",,
-supplement.tex,130,9,29,"same value elsewhere, check context",,
-supplement.tex,130,10,0.0030,ledger sequence on this line,interaction p,upgrade/structure/results/interaction
-supplement.tex,132,1,6.97,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
-supplement.tex,132,2,2.25,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
-supplement.tex,132,3,14.26,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
-supplement.tex,132,4,6.11,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
-supplement.tex,132,5,2.23,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
-supplement.tex,132,6,11.16,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
-supplement.tex,132,7,0,"same value elsewhere, check context",,
-supplement.tex,132,8,3,"same value elsewhere, check context",,
-supplement.tex,132,9,1,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,10,28,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,11,29,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,12,3,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,13,47,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,14,188,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,15,63,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,16,4,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,17,14,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,18,26,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,19,14,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,20,7,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,21,226,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,22,59,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,23,17,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,24,0,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
-supplement.tex,132,25,43.0,ledger sequence on this line,stromal ties by MSI,upgrade/results/msi_margins
-supplement.tex,132,26,45.4,ledger sequence on this line,stromal ties by MSI,upgrade/results/msi_margins
-supplement.tex,132,27,28.9,ledger sequence on this line,epithelial ties by MSI,upgrade/results/msi_margins
-supplement.tex,132,28,60.0,ledger sequence on this line,epithelial ties by MSI,upgrade/results/msi_margins
-supplement.tex,134,1,0.60,"same value elsewhere, check context",,
-supplement.tex,134,2,10000,"same value elsewhere, check context",,
-supplement.tex,134,3,10000,"same value elsewhere, check context",,
-supplement.tex,134,4,4.79,ledger sequence on this line,test size,upgrade/structure/results/power
-supplement.tex,134,5,6.50,ledger sequence on this line,power percent,upgrade/structure/results/power
-supplement.tex,134,6,10.61,ledger sequence on this line,power percent,upgrade/structure/results/power
-supplement.tex,134,7,27.77,ledger sequence on this line,power percent,upgrade/structure/results/power
-supplement.tex,134,8,56.49,ledger sequence on this line,power percent,upgrade/structure/results/power
-supplement.tex,134,9,0.05,"design, descriptive or other, check manually",,
-supplement.tex,134,10,0.10,"design, descriptive or other, check manually",,
-supplement.tex,134,11,0.20,"design, descriptive or other, check manually",,
-supplement.tex,134,12,0.30,"design, descriptive or other, check manually",,
-supplement.tex,134,13,-0.298,ledger sequence on this line,post hoc target and simulated mean,upgrade/structure/results/negative_scenario
-supplement.tex,134,14,-0.294,ledger sequence on this line,post hoc target and simulated mean,upgrade/structure/results/negative_scenario
-supplement.tex,134,15,5434,ledger sequence on this line,post hoc rejections,upgrade/structure/results/negative_scenario
-supplement.tex,134,16,10000,ledger sequence on this line,post hoc rejections,upgrade/structure/results/negative_scenario
-supplement.tex,134,17,54.34,ledger sequence on this line,conditional sensitivity percent,upgrade/structure/results/negative_scenario
-supplement.tex,134,18,53.36,ledger sequence on this line,conditional sensitivity percent,upgrade/structure/results/negative_scenario
-supplement.tex,134,19,55.31,ledger sequence on this line,conditional sensitivity percent,upgrade/structure/results/negative_scenario
-supplement.tex,138,1,11,"same value elsewhere, check context",,
-supplement.tex,138,2,374,"same value elsewhere, check context",,
-supplement.tex,142,1,2,ledger sequence on this line,site extremes,upgrade/structure/results/heterogeneity
-supplement.tex,142,2,143,ledger sequence on this line,site extremes,upgrade/structure/results/heterogeneity
-supplement.tex,142,3,402,ledger sequence on this line,DM nonestimable and valid,upgrade/structure/results/sites
-supplement.tex,142,4,9598,ledger sequence on this line,DM nonestimable and valid,upgrade/structure/results/sites
-supplement.tex,142,5,0.091,ledger sequence on this line,site SD,upgrade/structure/results/heterogeneity
-supplement.tex,142,6,-0.009,ledger sequence on this line,modified HK,upgrade/structure/results/heterogeneity
-supplement.tex,142,7,0.227,ledger sequence on this line,modified HK,upgrade/structure/results/heterogeneity
+supplement.tex,102,1,0.134,ledger sequence on this line,row 1,upgrade/results/rna_gap
+supplement.tex,102,2,0.038,ledger sequence on this line,row 1,upgrade/results/rna_gap
+supplement.tex,102,3,0.232,ledger sequence on this line,row 1,upgrade/results/rna_gap
+supplement.tex,102,4,0.0067,ledger sequence on this line,row 1,upgrade/results/rna_gap
+supplement.tex,102,5,0.0134,ledger sequence on this line,row 1,upgrade/results/rna_gap
+supplement.tex,103,1,0.188,ledger sequence on this line,row 2,upgrade/results/rna_gap
+supplement.tex,103,2,0.083,ledger sequence on this line,row 2,upgrade/results/rna_gap
+supplement.tex,103,3,0.296,ledger sequence on this line,row 2,upgrade/results/rna_gap
+supplement.tex,103,4,0.0004,ledger sequence on this line,row 2,upgrade/results/rna_gap
+supplement.tex,103,5,0.0020,ledger sequence on this line,row 2,upgrade/results/rna_gap
+supplement.tex,104,1,0.107,ledger sequence on this line,row 3,upgrade/results/rna_gap
+supplement.tex,104,2,0.012,ledger sequence on this line,row 3,upgrade/results/rna_gap
+supplement.tex,104,3,0.204,ledger sequence on this line,row 3,upgrade/results/rna_gap
+supplement.tex,104,4,0.0311,ledger sequence on this line,row 3,upgrade/results/rna_gap
+supplement.tex,104,5,0.0311,ledger sequence on this line,row 3,upgrade/results/rna_gap
+supplement.tex,105,1,0.150,ledger sequence on this line,row 4,upgrade/results/rna_gap
+supplement.tex,105,2,0.046,ledger sequence on this line,row 4,upgrade/results/rna_gap
+supplement.tex,105,3,0.253,ledger sequence on this line,row 4,upgrade/results/rna_gap
+supplement.tex,105,4,0.0044,ledger sequence on this line,row 4,upgrade/results/rna_gap
+supplement.tex,105,5,0.0132,ledger sequence on this line,row 4,upgrade/results/rna_gap
+supplement.tex,106,1,0.152,ledger sequence on this line,row 5,upgrade/results/rna_gap
+supplement.tex,106,2,0.051,ledger sequence on this line,row 5,upgrade/results/rna_gap
+supplement.tex,106,3,0.255,ledger sequence on this line,row 5,upgrade/results/rna_gap
+supplement.tex,106,4,0.0029,ledger sequence on this line,row 5,upgrade/results/rna_gap
+supplement.tex,106,5,0.0116,ledger sequence on this line,row 5,upgrade/results/rna_gap
+supplement.tex,108,1,5,"same value elsewhere, check context",,
+supplement.tex,108,2,391,"design, descriptive or other, check manually",,
+supplement.tex,110,1,0.152,ledger sequence on this line,Saltz common scale,upgrade/structure/results/common_scale
+supplement.tex,110,2,0.464,ledger sequence on this line,Saltz common scale,upgrade/structure/results/common_scale
+supplement.tex,110,3,0.312,ledger sequence on this line,Saltz common scale,upgrade/structure/results/common_scale
+supplement.tex,111,1,-0.021,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
+supplement.tex,111,2,0.173,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
+supplement.tex,111,3,0.067,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
+supplement.tex,111,4,0.279,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
+supplement.tex,111,5,0.498,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
+supplement.tex,111,6,0.518,ledger sequence on this line,CD3E common scale,upgrade/structure/results/common_scale
+supplement.tex,112,1,-0.103,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
+supplement.tex,112,2,0.255,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
+supplement.tex,112,3,0.147,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
+supplement.tex,112,4,0.364,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
+supplement.tex,112,5,0.474,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
+supplement.tex,112,6,0.577,ledger sequence on this line,CD8A common scale,upgrade/structure/results/common_scale
+supplement.tex,113,1,0.014,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
+supplement.tex,113,2,0.137,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
+supplement.tex,113,3,0.028,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
+supplement.tex,113,4,0.244,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
+supplement.tex,113,5,0.506,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
+supplement.tex,113,6,0.492,ledger sequence on this line,CD3D common scale,upgrade/structure/results/common_scale
+supplement.tex,114,1,-0.074,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
+supplement.tex,114,2,0.225,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
+supplement.tex,114,3,0.111,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
+supplement.tex,114,4,0.340,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
+supplement.tex,114,5,0.247,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
+supplement.tex,114,6,0.321,ledger sequence on this line,CD8B common scale,upgrade/structure/results/common_scale
+supplement.tex,115,1,-0.014,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
+supplement.tex,115,2,0.166,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
+supplement.tex,115,3,0.055,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
+supplement.tex,115,4,0.279,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
+supplement.tex,115,5,0.351,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
+supplement.tex,115,6,0.364,ledger sequence on this line,PTPRC common scale,upgrade/structure/results/common_scale
+supplement.tex,119,1,10000,"same value elsewhere, check context",,
+supplement.tex,119,2,391,"design, descriptive or other, check manually",,
+supplement.tex,119,3,0.014,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
+supplement.tex,119,4,-0.040,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
+supplement.tex,119,5,0.041,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
+supplement.tex,119,6,-0.003,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
+supplement.tex,119,7,-0.004,ledger sequence on this line,transcript contrasts,upgrade/results/rna_gap
+supplement.tex,121,1,49,ledger sequence on this line,inflamed and excluded,upgrade/results/phenotype_grade_difference
+supplement.tex,121,2,61,ledger sequence on this line,inflamed and excluded,upgrade/results/phenotype_grade_difference
+supplement.tex,124,1,2022,"design, descriptive or other, check manually",,
+supplement.tex,124,2,311,ledger sequence on this line,TSR22,upgrade/results/human_linkage
+supplement.tex,124,3,333,ledger sequence on this line,TSR22,upgrade/results/human_linkage
+supplement.tex,124,4,300,ledger sequence on this line,TSR21,upgrade/results/human_linkage
+supplement.tex,124,5,335,ledger sequence on this line,TSR21,upgrade/results/human_linkage
+supplement.tex,124,6,296,ledger sequence on this line,identical stroma values,upgrade/results/tsr_overlap
+supplement.tex,124,7,0.172,ledger sequence on this line,area adjustment,upgrade/results/tsr
+supplement.tex,124,8,0.173,ledger sequence on this line,area adjustment,upgrade/results/tsr
+supplement.tex,124,9,0.176,ledger sequence on this line,area adjustment,upgrade/results/tsr
+supplement.tex,124,10,0.177,ledger sequence on this line,area adjustment,upgrade/results/tsr
+supplement.tex,127,1,10000,"same value elsewhere, check context",,
+supplement.tex,127,2,0.152,ledger sequence on this line,latent Saltz gap,upgrade/structure/results/common_scale
+supplement.tex,127,3,0.076,ledger sequence on this line,latent Saltz gap,upgrade/structure/results/common_scale
+supplement.tex,127,4,0.230,ledger sequence on this line,latent Saltz gap,upgrade/structure/results/common_scale
+supplement.tex,132,1,28,"same value elsewhere, check context",,
+supplement.tex,132,2,0.5,"design, descriptive or other, check manually",,
+supplement.tex,132,3,10,"same value elsewhere, check context",,
+supplement.tex,132,4,11,"same value elsewhere, check context",,
+supplement.tex,132,5,0.1081,ledger sequence on this line,RMS error,upgrade/structure/results/factor_fits
+supplement.tex,132,6,0.0967,ledger sequence on this line,RMS error,upgrade/structure/results/factor_fits
+supplement.tex,134,1,79,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
+supplement.tex,134,2,78,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
+supplement.tex,134,3,78,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
+supplement.tex,134,4,78,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
+supplement.tex,134,5,78,ledger sequence on this line,fold sizes,upgrade/structure/results/factor_summary
+supplement.tex,134,6,-1.386,ledger sequence on this line,conditional log scores,upgrade/structure/results/factor_summary
+supplement.tex,134,7,-1.328,ledger sequence on this line,conditional log scores,upgrade/structure/results/factor_summary
+supplement.tex,134,8,10000,"same value elsewhere, check context",,
+supplement.tex,134,9,0.058,"same value elsewhere, check context",,
+supplement.tex,134,10,0.025,"same value elsewhere, check context",,
+supplement.tex,134,11,0.093,"same value elsewhere, check context",,
+supplement.tex,137,1,61,ledger sequence on this line,MSI exclusions from contrast,upgrade/structure/results/negative_scenario
+supplement.tex,137,2,302,ledger sequence on this line,MSI exclusions from contrast,upgrade/structure/results/negative_scenario
+supplement.tex,137,3,29,ledger sequence on this line,MSI exclusions from contrast,upgrade/structure/results/negative_scenario
+supplement.tex,137,4,18,ledger sequence on this line,MSI exclusions from contrast | remaining MSI groups,upgrade/structure/results/negative_scenario | upgrade/structure/results/negative_scenario
+supplement.tex,137,5,11,ledger sequence on this line,MSI exclusions from contrast | remaining MSI groups,upgrade/structure/results/negative_scenario | upgrade/structure/results/negative_scenario
+supplement.tex,137,6,0.1013,ledger sequence on this line,interaction SE and statistic,upgrade/structure/results/interaction
+supplement.tex,137,7,-2.941,ledger sequence on this line,interaction SE and statistic,upgrade/structure/results/interaction
+supplement.tex,137,8,10000,"same value elsewhere, check context",,
+supplement.tex,137,9,29,"same value elsewhere, check context",,
+supplement.tex,137,10,0.0030,ledger sequence on this line,interaction p,upgrade/structure/results/interaction
+supplement.tex,139,1,6.97,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
+supplement.tex,139,2,2.25,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
+supplement.tex,139,3,14.26,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
+supplement.tex,139,4,6.11,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
+supplement.tex,139,5,2.23,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
+supplement.tex,139,6,11.16,ledger sequence on this line,subgroup scores,upgrade/results/msi_margins
+supplement.tex,139,7,0,"same value elsewhere, check context",,
+supplement.tex,139,8,3,"same value elsewhere, check context",,
+supplement.tex,139,9,1,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,10,28,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,11,29,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,12,3,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,13,47,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,14,188,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,15,63,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,16,4,ledger sequence on this line,stromal counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,17,14,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,18,26,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,19,14,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,20,7,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,21,226,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,22,59,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,23,17,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,24,0,ledger sequence on this line,epithelial counts by MSI,upgrade/results/msi_margins
+supplement.tex,139,25,43.0,ledger sequence on this line,stromal ties by MSI,upgrade/results/msi_margins
+supplement.tex,139,26,45.4,ledger sequence on this line,stromal ties by MSI,upgrade/results/msi_margins
+supplement.tex,139,27,28.9,ledger sequence on this line,epithelial ties by MSI,upgrade/results/msi_margins
+supplement.tex,139,28,60.0,ledger sequence on this line,epithelial ties by MSI,upgrade/results/msi_margins
+supplement.tex,141,1,0.60,"same value elsewhere, check context",,
+supplement.tex,141,2,10000,"same value elsewhere, check context",,
+supplement.tex,141,3,10000,"same value elsewhere, check context",,
+supplement.tex,141,4,4.79,ledger sequence on this line,test size,upgrade/structure/results/power
+supplement.tex,141,5,6.50,ledger sequence on this line,power percent,upgrade/structure/results/power
+supplement.tex,141,6,10.61,ledger sequence on this line,power percent,upgrade/structure/results/power
+supplement.tex,141,7,27.77,ledger sequence on this line,power percent,upgrade/structure/results/power
+supplement.tex,141,8,56.49,ledger sequence on this line,power percent,upgrade/structure/results/power
+supplement.tex,141,9,0.05,"design, descriptive or other, check manually",,
+supplement.tex,141,10,0.10,"design, descriptive or other, check manually",,
+supplement.tex,141,11,0.20,"design, descriptive or other, check manually",,
+supplement.tex,141,12,0.30,"design, descriptive or other, check manually",,
+supplement.tex,141,13,-0.298,ledger sequence on this line,post hoc target and simulated mean,upgrade/structure/results/negative_scenario
+supplement.tex,141,14,-0.294,ledger sequence on this line,post hoc target and simulated mean,upgrade/structure/results/negative_scenario
+supplement.tex,141,15,5434,ledger sequence on this line,post hoc rejections,upgrade/structure/results/negative_scenario
+supplement.tex,141,16,10000,ledger sequence on this line,post hoc rejections,upgrade/structure/results/negative_scenario
+supplement.tex,141,17,54.34,ledger sequence on this line,conditional sensitivity percent,upgrade/structure/results/negative_scenario
+supplement.tex,141,18,53.36,ledger sequence on this line,conditional sensitivity percent,upgrade/structure/results/negative_scenario
+supplement.tex,141,19,55.31,ledger sequence on this line,conditional sensitivity percent,upgrade/structure/results/negative_scenario
+supplement.tex,145,1,11,"same value elsewhere, check context",,
+supplement.tex,145,2,374,"same value elsewhere, check context",,
+supplement.tex,149,1,2,ledger sequence on this line,site extremes,upgrade/structure/results/heterogeneity
+supplement.tex,149,2,143,ledger sequence on this line,site extremes,upgrade/structure/results/heterogeneity
+supplement.tex,149,3,402,ledger sequence on this line,DM nonestimable and valid,upgrade/structure/results/sites
+supplement.tex,149,4,9598,ledger sequence on this line,DM nonestimable and valid,upgrade/structure/results/sites
+supplement.tex,149,5,0.091,ledger sequence on this line,site SD,upgrade/structure/results/heterogeneity
+supplement.tex,149,6,-0.009,ledger sequence on this line,modified HK,upgrade/structure/results/heterogeneity
+supplement.tex,149,7,0.227,ledger sequence on this line,modified HK,upgrade/structure/results/heterogeneity
 table1.tex,12,1,392,ledger sequence on this line,N,upgrade/results/flow
 table1.tex,12,2,366,ledger sequence on this line,N,upgrade/results/flow
 table1.tex,13,1,69,ledger sequence on this line,age median,paired/results/manual_summary and upgrade/results/flow
