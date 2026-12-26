@@ -1,32 +1,28 @@
 \section{Discussion}
 \subsection{Interpreting the Paired Contrast}
-A patient with a high Saltz score tended to have a higher stromal grade, even among patients with similar intraepithelial grades. The converse association was weaker. Under our Gaussian model, unequal grade frequencies alone seldom produced a contrast this large (Table~\ref{tab:synthesis}).
+Higher Saltz scores tracked higher stromal grades even at similar intraepithelial grades. The converse association was weaker. Under our Gaussian model, unequal grade frequencies seldom produced this contrast (Table~\ref{tab:synthesis}).
 
-The distinction between abundance and location is clearest in the phenotype comparison. The median score rose from immune deserts to excluded tumours and again to inflamed tumours. Yet when the comparison was restricted to the last two groups, the interval for the ranking probability included chance. Although contact with malignant cells distinguishes these phenotypes, stromal grade ranked them in the expected order more often than epithelial grade (0.685 versus 0.616). The paired interval included zero. Both grades may reflect the amount of inflammation.
+The score distinguished immune deserts more clearly than it distinguished inflamed from excluded tumours. Despite the importance of contact with malignant cells in the latter comparison, stromal grade ranked the two groups in the expected order more often than epithelial grade (0.685 versus 0.616). The paired interval included zero. Both grades may reflect inflammatory burden.
 
-A larger gap can arise from a weaker epithelial association. On the common latent scale, \textit{CD3E}, \textit{CD8A} and \textit{CD3D} each correlated more strongly with stromal grade than the Saltz score did, yet all three had smaller gaps (Table~S2). Bulk RNA averages across cells and may come from a different specimen. Ties and limited variation relative to noise can attenuate correlations, and we lack repeat measurements to correct for unequal reliability. Sampling and measurement error could also account for the residual association in the factor model.
+Zhang tumour positivity correlated more strongly with both grades than Saltz did. Its larger increase for epithelial grade narrowed the gap. On a common latent scale, \textit{CD3E}, \textit{CD8A} and \textit{CD3D} also had stronger stromal correlations but smaller gaps than Saltz (Table~S2). Bulk RNA mixes cell types and may sample a different specimen. Restricted variation and measurement error can attenuate each correlation differently. We lack repeated measurements to estimate reliability, and sampling error could contribute to residual dependence in the factor model.
 
-Combining mild and moderate grades removed much of the variation in $S$. Changing the tissue denominator within Zhang's pipeline had a small and uncertain effect. Algorithms also differ in training, classification rules and cell definitions. These data do not identify which difference drove the attenuation across pipelines.
-
-\begin{figure*}[!t]
-\centering\includegraphics[width=.99\linewidth]{summary.pdf}
-\caption{Difference between stromal and intraepithelial rank correlations with a lymphocyte score in TCGA colon cancer. Positive values favour the stromal association. The first two rows compare grade coding and the next four compare AI measures on matched slides. Microsatellite groups are disjoint. The last row is a random-effects mean for eligible sites. Bars are pointwise 95\% intervals. Overlapping patients preclude treating the rows as independent studies.}
-\label{fig:summary}
-\end{figure*}
+Merging mild and moderate grades erased distinctions between many stromal observations. Merging moderate with severe erased far fewer. Selecting a grouping by significance would conceal this sensitivity. Restricting the tissue denominator within Zhang's pipeline had a small, uncertain effect. Even on shared tissue, training, thresholds, preprocessing and registration can differ. We cannot isolate their contributions.
 
 \subsection{Limits on Interpretation and Transport}
-Grasso \emph{et al.} describe frequent lymphocytic infiltration in MSI-H colorectal cancers~\cite{grasso}. If grades cluster near the top of the scale, the correlations may weaken. In our descriptive check, median Saltz scores differed modestly (6.97\% versus 6.11\% in MSI-H and MSS). Ties were less frequent in MSI-H for both grades, especially the epithelial grade (28.9\% versus 60.0\%). We therefore saw little indication of greater grade compression in MSI-H. These counts cannot rule out range effects. Differences in grade distributions complicate the permutation test, and the 61 MSI-H cases leave the direction within this group uncertain.
+Microsatellite-unstable colorectal cancers can show greater T-cell infiltration~\cite{boissiere}. Clustering near the highest grade could attenuate correlations. In a descriptive check, median Saltz scores were 6.97\% in MSI-H and 6.11\% in MSS. Ties were less frequent in MSI-H for both grades, particularly epithelial grade (28.9\% versus 60.0\%). This pattern offers little support for simple compression but cannot exclude range effects. Differing grade distributions complicate permutation inference. The direction in the 61 MSI-H cases remains uncertain.
 
-We linked records by patient and could not verify that the reader and the algorithm assessed the same section. With one reader, agreement between observers is unknown. The mapping from four codes to three categories also remains unresolved. Requiring a visible invasive margin may have influenced which tumours were phenotyped.
+Patient linkage cannot establish that the reader graded the section scored by AI. One reader precludes interobserver assessment. The conversion from four codes to three categories remains unknown. Requiring a visible invasive margin may have selected a different case mix.
 
-The first pilot balanced positive and negative patches. The second sampled tissue without map labels. Both favoured small files. One site supplied ten of the 20 slides. The slide rankings also varied with the fields sampled.
+Both pilots favoured small files. Only the first balanced map-positive and map-negative fields. One site supplied half of the 20 slides in the second pilot, and rankings varied with field selection.
 
-Random fields can contain normal tissue. In biopsy fields, the inflammatory class included plasma cells and missed many labelled lymphocytes. Comparing our counts with Zhang's stromal estimates would also conflate sampled areas.
+Random fields can include normal tissue. In biopsies, inflammatory predictions included plasma cells and missed many lymphocytes. The tissue sampled also differs from Zhang's stromal denominator.
 
-Compartment-specific validation requires expert cell labels and tissue boundaries on the same sections. Independent replication needs comparable grades. Few deaths and incomplete treatment and risk data limit prognostic interpretation.
+An independent study should have blinded readers grade the same scanned section twice. Recording compartment areas, typed nuclei and uncertain borders would help separate cell classification errors from boundary errors. Same-section multiplex staining could check cell identity. We found no independent cohort with both the original score and comparable grades. Rank differences cannot establish agreement, accuracy or causality.
+
+Few deaths, short follow-up and incomplete treatment and pathological risk data limit prediction. We did not assess calibration or error by demographic group. External validation should examine both before any clinical use.
 
 \subsection{Checks for Interpreting Pooled TIL Scores}
-Figure~\ref{fig:summary} shows how much the contrast varies with the score and population. Table~\ref{tab:checks} gives eight checks for an independent study.
+Figure~\ref{fig:summary} shows the sensitivity to measurement and case mix. Table~\ref{tab:checks} lists eight checks for replication.
 
 \begin{table}[!t]
 \caption{Eight Checks for Studies of Pooled Lymphocyte Scores}
@@ -51,23 +47,23 @@ Domain & What to verify or report\\
 \end{table}
 
 \section{Conclusion}
-The Saltz score tracked stromal grade more closely on the four-code scale. The difference weakened with alternative scores. Lymphocyte location and added prognostic value remain unresolved.
+On the four-code scale, the Saltz score tracked stromal grade more closely. The size of that difference depended on coding, measurement and case mix. The ranking contrast cannot locate individual lymphocytes. Adding the score to both grades and clinical factors showed no clear gain in two-year prediction.
 
 
-\section*{Data and Code Availability}
-\ArchiveReference\ The original repositories govern access to source data. We excluded linked patient records.
+\pdfbookmark[1]{Data and declarations}{transparency}\section*{Data and Code Availability}
+\ArchiveReference\ We excluded linked records. Source access terms apply.
 
-\section*{Ethics}
-\EthicsRecord
+\section*{Ethics and Disclosures}
+\noindent\textit{Ethics.} \EthicsRecord
 
-\section*{Funding}
+\par\smallskip\noindent\textit{Funding.}
 \FundingRecord
 
-\section*{Conflict of Interest}
+\par\smallskip\noindent\textit{Conflict of interest.}
 \InterestRecord
 
-\section*{Author Contributions}
+\par\smallskip\noindent\textit{Author contributions.}
 \ContributorRecord
 
 \section*{Acknowledgment}
-The TCGA Research Network generated data used in this study. \textit{AI assistance.} \AIRecord
+The authors acknowledge the \href{https://www.cancer.gov/tcga}{TCGA Research Network} for generating study data. \textit{AI assistance.} \AIRecord

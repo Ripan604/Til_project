@@ -1,0 +1,14 @@
+65932f3 2026-12-25T15:48:55+05:30 Freeze Phase 0 search and prospective decision rules before new analysis
+28e877f 2026-12-25T19:27:02+05:30 Freeze supplemental human evidence and statistical procedures before analysis
+6ab3808 2026-12-25T19:27:11+05:30 Lock planned survival implementation before fitting
+5943294 2026-12-25T19:32:47+05:30 Lock image benchmark and sampling design
+a6bc3aa 2026-12-25T19:32:54+05:30 Lock structure and subgroup specifications
+6b71c17 2026-12-25T19:48:14+05:30 Lock external patch transfer design before inference
+15e6ec5d75212cfd6da960c9b34bf04b283d7e59 Add paired tests, transfer benchmarks, survival refits, IEEE source and numerical audit
+c8f5131d6d9e4d84c64328f09926bfa9c7c05ada Specify post-review descriptive checks before inspecting group margins or computing a paired interval
+2ced6b6f15dea80c9c71bcd62f769ab98d40cec2 Report exploratory grade and MSI checks, clarify timing and revise IEEE article and reporting maps
+5cfd7c65524652a2793823f76c81e3be5b9c8bd7 Record requested latent-scale and directional simulation checks before calculation
+c47805f0bc5f9661e9756b4fcd4a46505f2c15a8 Report common-scale and negative-direction checks and revise IEEE article
+9fbe2a7123128eb45bfcf974195aab6c97759d07 Integrate separate 20-slide feasibility analysis with coded measurements and prediction overlay
+PASS. Git object identities, local sequence, plans and selected result digests agree.
+Local unsigned dates cannot prove execution order or public preregistration.

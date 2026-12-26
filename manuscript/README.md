@@ -1,11 +1,9 @@
-Public edition. Contact information is omitted and Fig. S4 is schematic. Select all the files and the figures folder within this directory to create an Overleaf ZIP.
+# IEEE article and supplementary analyses
 
-# Colon cancer lymphocyte assessment
+This directory contains the public manuscript sources. The author names are retained. Contact details are omitted and Fig. S4 is a schematic. The two documents use the same 39 references, numbered in the main paper.
 
-Upload the entire ZIP as a new Overleaf project. Set the compiler to pdfLaTeX. Select main.tex as the main document to build the article. Select supplement.tex to generate the separate ten-page companion. Both use the IEEEtran journal class. References appear at the end of the main article and compile via BibTeX.
+For Overleaf, upload the contents of this directory with the figures folder intact, choose pdfLaTeX and select main.tex. Select supplement.tex to build the second PDF. The main file uses BibTeX. The tex-support folder contains unmodified support packages for the local build.
 
-Authors are Govind Bhatia, Vanshika Miglani and Ripan Konar. The author names have been supplied. Insert confirmed affiliations and correspondence in declarations.tex. Add the signed funding, funder role, contributions, competing interests and institutional review information in declarations.tex. Verify the AI assistance statement, keep the GitHub source link and add a registered archive DOI when issued, and reconcile Section S7 of the supplement with that information. Update both reporting maps after pagination changes. The reference index is an optional offline HTML file linking to the sources. Extract and open it locally.
+For a local build run python -B build.py from the repository root. The resulting files are in reports/. See the [reproduction guide](../REPRODUCIBILITY.md) for QA and data access. The reference index opens locally in a browser.
 
-The 20-slide feasibility pilot appears in Sections II-F, III-E and IV-B. Section S5 continues on pages 6 and 7 of the supplement with Figures S6 and S7 and Table S4. Keep figures/pilot-rows.tex in the figures subdirectory.
-
-See the separate code-and-results archive for reproducibility instructions, source checks, statistics and a limitations log. No new human verification, ethics exemption, preregistration or acceptance is implied.
+These documents describe exploratory research. Institutional review, author disclosures and final verification have not been confirmed.

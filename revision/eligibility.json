@@ -1,0 +1,20 @@
+{
+  "OS": {
+    "n": 392,
+    "missing": 1,
+    "day0": 14,
+    "day0_events": 4,
+    "missing_stage": 11,
+    "complete": 366,
+    "events": 79
+  },
+  "PFI": {
+    "n": 392,
+    "missing": 1,
+    "day0": 15,
+    "day0_events": 5,
+    "missing_stage": 11,
+    "complete": 365,
+    "events": 95
+  }
+}

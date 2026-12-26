@@ -1,0 +1,51 @@
+[
+  {
+    "document": "Main",
+    "pass_number": 1,
+    "command": "pdflatex -interaction=nonstopmode -halt-on-error -file-line-error -recorder main.tex",
+    "seconds": 1.844,
+    "exit_code": 0
+  },
+  {
+    "document": "Main",
+    "pass_number": 2,
+    "command": "bibtex main",
+    "seconds": 0.406,
+    "exit_code": 0
+  },
+  {
+    "document": "Main",
+    "pass_number": 3,
+    "command": "pdflatex -interaction=nonstopmode -halt-on-error -file-line-error -recorder main.tex",
+    "seconds": 0.86,
+    "exit_code": 0
+  },
+  {
+    "document": "Main",
+    "pass_number": 4,
+    "command": "pdflatex -interaction=nonstopmode -halt-on-error -file-line-error -recorder main.tex",
+    "seconds": 0.844,
+    "exit_code": 0
+  },
+  {
+    "document": "Supplement",
+    "pass_number": 1,
+    "command": "pdflatex -interaction=nonstopmode -halt-on-error -file-line-error -recorder supplement.tex",
+    "seconds": 2.344,
+    "exit_code": 0
+  },
+  {
+    "document": "Supplement",
+    "pass_number": 2,
+    "command": "pdflatex -interaction=nonstopmode -halt-on-error -file-line-error -recorder supplement.tex",
+    "seconds": 1.75,
+    "exit_code": 0
+  },
+  {
+    "document": "Supplement",
+    "pass_number": 3,
+    "command": "pdflatex -interaction=nonstopmode -halt-on-error -file-line-error -recorder supplement.tex",
+    "seconds": 2.781,
+    "exit_code": 0
+  }
+]

@@ -8,7 +8,7 @@
 \definecolor{accent}{HTML}{006E68}
 \usepackage[colorlinks=true,urlcolor=accent,linkcolor=black]{hyperref}
 \input{authors}
-\hypersetup{pdftitle={Measurement Validity and Prognostic Analyses in Colon Cancer},pdfauthor={\authornames}}
+\hypersetup{pdftitle={Supplement to Whole-Tissue AI Scores and Compartment-Specific Lymphocyte Grades in Colon Cancer},pdfauthor={\authornames},pdfsubject={Measurement validity, image pilots, survival models and reporting checklists},bookmarksopen=true}
 \graphicspath{{figures/}}
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\thetable}{S\arabic{table}}
@@ -28,24 +28,24 @@
 \begin{document}
 \raggedbottom
 \markboth{Lymphocyte Assessment in Colon Cancer \quad / \quad Supplementary Analyses}{Supplementary Analyses}
-\begin{center}
-{\Large\bfseries Measurement Validity and Prognostic Analyses\par}
-{\small Supplement to \emph{Whole-Tissue AI Scores and Compartment-Specific Lymphocyte Grades in Colon Cancer}\par}
+\pdfbookmark[1]{Supplementary material}{supplement}\begin{center}
+{\Large\bfseries Supplementary Material\par}
+{\small\itshape Whole-Tissue AI Scores and Compartment-Specific Lymphocyte Grades in Colon Cancer\par}
 {\normalsize\authornames\par}
 \end{center}
 \begingroup\fontsize{9.4}{10.8}\selectfont\setlength{\parskip}{2pt}
-\head{S1. Grade distributions, error channels and alternate measurements}
+\pdfbookmark[1]{S1. Grade distributions, error channels and alternate measurements}{unit1}\head{S1. Grade distributions, error channels and alternate measurements}
 \sub{Simulation under equal latent associations}
-Let $X^*$ be a standard normal score and $G^*_k=aX^*+\sqrt{1-a^2}\epsilon_k$ for compartment $k$. The errors are standard normal, independent of $X^*$, with correlation $(b-a^2)/(1-a^2)$. The mean of two fitted polyserial correlations gave $a=0.39731$. Calibration to the manual grade correlation gave $b=0.85608$. Within each simulated sample of 392 patients we sorted each grade and imposed its observed counts. The central 95\% of simulated contrasts ranged from $-0.051$ to 0.102. Of 200,000 simulations, 186 reached the observed gap in its direction and 187 in absolute magnitude. These are conditional model checks. For example, the underlying threshold model expected about 0.05 cases with $E=1$ and $S=0$, compared with two observed.
+The gap is the Spearman correlation of the artificial intelligence (AI) score $X$ with stromal grade $S$ minus that with intraepithelial grade $E$. Intervals are descriptive. For standard normal $X^*$, set $G^*_k=aX^*+\sqrt{1-a^2}\epsilon_k$ in compartment $k$. Standard normal errors independent of $X^*$ have correlation $(b-a^2)/(1-a^2)$. The mean polyserial estimate gave $a=0.39731$. Calibration to the grade correlation gave $b=0.85608$. We imposed the observed grade counts by sorting each simulated sample of 392. The central 95\% of gaps ranged from $-0.051$ to 0.102. Of 200,000 simulations, 186 reached the observed gap in its direction and 187 in absolute magnitude. These frequencies depend on the model. It expected about 0.05 cases with $E=1$ and $S=0$ versus two observed.
 
 \sub{Expected additional grading error}
 For codes $i,j\in\{0,1,2,3\}$, set $U_{ij}=1\{j=\min(i+1,3)\}$ and $L_{ij}=1\{j=\max(i-1,0)\}$. The transition matrix is $(1-q)I+qA$ for $A\in\{U,L,(U+L)/2\}$. We multiplied category counts and sums of centred AI ranks by this matrix. For expected category counts $m_j$, the new midrank is $\sum_{k<j}m_k+(m_j+1)/2$. Computing the weighted covariance and variance then gives the correlation for the implied distribution. This calculation does not overwrite grades or estimate the reader's actual confusion matrix.
 
 \begin{center}
 \includegraphics[width=.75\linewidth]{grading-error.pdf}
-\fc{Expected difference between the AI correlations with stromal and epithelial grade across one-compartment error scenarios. The other grade remains fixed. Shading shows 95\% pointwise bootstrap intervals for symmetric moves. Attempted changes at the end of the scale may leave a label unchanged.}
+\fc{Expected stromal minus epithelial correlation when one grade is perturbed. Shading gives pointwise 95\% bootstrap intervals for symmetric moves. Attempted moves beyond the scale leave grades unchanged.}
 \end{center}
-The grid crossed three error directions and eleven probabilities in each compartment ($3\times11$ choices per grade, 1,089 combinations). Figure S1 varies the error probability for one grade while holding the other at zero. Stromal-only attempts at 50\% left gaps of 0.048 for upward moves and 0.026 for downward moves. Epithelial-only errors left positive lower limits throughout. Holding all other measurements fixed is a sensitivity assumption.
+Three directions and eleven probabilities per grade gave 1,089 combinations. Figure S1 varies one grade's attempt probability, fixing the other at zero. At 50\% stromal attempts the gap was 0.048 upwards and 0.026 downwards. Lower limits remained positive throughout the epithelial-only scenarios.
 
 \begin{center}
 \tc{Matched differences from Saltz in 324 colon cancers}
@@ -60,18 +60,18 @@ Stromal cell density & 0.037 & $-0.111$ ($-0.187$, $-0.038$) & 0.0042 & 0.0168 &
 \bottomrule
 \end{tabular*}
 \end{center}
-Changes subtract Saltz (\D\ 0.148). Equivalence uses the larger of the two one-sided probabilities at $\pm0.05$ and requires a 95\% interval within both margins. The density interval excludes zero but overlaps $-0.05$. Combining mild and moderate grades gave 0.063 in 392 patients. The original draws were not retained. The planned equivalence analysis left this test unperformed and counted four slots in both Holm adjustments.
+Changes subtract Saltz (\D\ 0.148). Equivalence requires the larger of two one-sided probabilities at $\pm0.05$ to pass adjustment and the 95\% interval to lie within both margins. The density interval excludes zero but overlaps $-0.05$. The original merger draws were unavailable. Each Holm family retained the untested merger as its fourth slot ($P=1$).
 
 \sub{Selection and coding}
 The 392 graded and 22 ungraded colon cases had median ages of 69 and 62.5 years and median scores of 6.51\% and 5.80\%. Stage was known in 381 and 22, respectively. Genomic eligibility was not required. Grasso S23 lists 17 included patients for low tumour coverage (10), unavailable alignment (4), low normal coverage (2) or no tumour sample (1). The latter is a genomic exclusion code. Restriction to S1 left 375.
 
-We replayed 10,000 paired patient draws (seed 22886), reproducing the archived regrouping summaries. Merging 0--1, 1--2 or 2--3 in both grades changed \D\ by 0.022 ($-0.073$, 0.116), $-0.083$ ($-0.158$, $-0.010$) and $-0.001$ ($-0.007$, 0.006), respectively. These post hoc, pointwise intervals neither resolve the published coding nor change the equivalence tests.
+A post hoc replay of 10,000 paired draws (seed 22886) reproduced the archived summaries. Merging 0--1, 1--2 or 2--3 in both grades changed \D\ by 0.022 ($-0.073$, 0.116), $-0.083$ ($-0.158$, $-0.010$) and $-0.001$ ($-0.007$, 0.006). These pointwise intervals leave the coding and original equivalence decisions unchanged.
 
 \endgroup
 \newpage
-\head{S2. Human assessments and molecular comparisons}
+\pdfbookmark[1]{S2. Human assessments and molecular comparisons}{unit2}\head{S2. Human assessments and molecular comparisons}
 \sub{Phenotypes}
-Two pathologists reviewed 616 TCGA colorectal images in Wu \emph{et al.} [21]. Of 254 cases with adequate images and an evaluable invasive margin, 189 in file 1i matched our cohort. The other 65 were outside our series and 203 of our 392 patients lacked a phenotype. Reader-specific calls and exact section identity could not be verified.
+Two pathologists reviewed 616 colorectal images from The Cancer Genome Atlas (TCGA) in Wu \emph{et al.} [16]. Of 254 cases with adequate images and an evaluable invasive margin, 189 in file 1i matched our cohort. The other 65 were outside our series and 203 of our 392 patients lacked a phenotype. Reader-specific calls and exact section identity could not be verified.
 
 Deserts have sparse infiltration, excluded tumours retain lymphocytes in stroma and inflamed tumours permit contact with malignant cells. For each nominal comparison we averaged $1(x_a>x_b)+\tfrac12 1(x_a=x_b)$ over cross-group pairs and resampled patients within phenotype. Saltz medians (quartiles) were 5.09\% (2.08--9.87) in deserts, 8.09\% (4.39--13.26) in excluded and 9.68\% (6.54--15.21) in inflamed tumours.
 
@@ -121,20 +121,58 @@ Intervals are pointwise over 10,000 patient bootstrap draws. Holm correction app
 For the post hoc probability difference we kept both grades together in each draw of 49 inflamed and 61 excluded cases. Neither this comparison nor the post hoc latent-scale contrasts entered the Holm families.
 
 \sub{Stromal area}
-Ravensbergen \emph{et al.} [22], [23] assessed a stroma-rich field. The 2022 series used two trained observers and repeat readings in a subset. We matched 311 of 333 and 300 of 335 cases, with identical percentages in 296 shared records. Adjustment changed \D\ from 0.172 to 0.173 and from 0.176 to 0.177, respectively.
+Ravensbergen \emph{et al.} [23], [24] assessed a stroma-rich field. The 2022 series used two trained observers and repeat readings in a subset. We matched 311 of 333 and 300 of 335 cases, with identical percentages in 296 shared records. Adjustment changed \D\ from 0.172 to 0.173 and from 0.176 to 0.177, respectively.
 
 \sub{Latent measurement model}
 A unit-variance immune factor oriented toward \textit{CD3E} linked normal scores for AI and RNA with latent probit grades. Both models allowed residual dependence within \textit{CD3E}/\textit{CD3D} and \textit{CD8A}/\textit{CD8B}. Only the expanded model added dependence between $X$ and latent $S$. For the post hoc check we re-estimated normal scores and grade thresholds (S3) in each paired draw. All 10,000 draws were valid. The Saltz gap was 0.152 (0.076 to 0.230). These are marginal latent correlations. Repeat-measure reliability remains unknown.
 
 \newpage
-\head{S3. Internal validation, microsatellite status and site heterogeneity}
+\head{S2 (continued). Reading the components of a difference}
+\sub{A comparison on the same patients}
+Each of the 324 participants contributed two grades and all four image measures. We averaged ranks for tied observations, kept all six variables together and recalculated ranks in each of 10,000 patient resamples. Table S3 uses one set of indices for all component changes. An interval for one change cannot be reconstructed by subtracting the endpoints of two marginal intervals.
+
+\begin{center}
+\tc{A. Correlations and paired changes in 324 patients, with pointwise 95\% percentile intervals}
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllll@{}}
+\toprule
+Quantity & Saltz & Zhang whole tissue & Zhang tumour & Zhang density\\
+\midrule
+\plaininput component-values.tex
+\bottomrule
+\end{tabular*}\endgroup
+\end{center}
+Changes subtract the Saltz result in the first column. Whole-tissue positivity uses all tissue patches. Tumour positivity divides positive tumour patches by tumour patches. Density uses Zhang's stromal inflammatory-cell measurement. Only the three gap changes entered the two four-slot families in Table S1. The fourth slot cannot contribute a rejection. For a change $d$ and a centred bootstrap draw $u=d^*-d$, the two-sided tail compares $|u|$ with $|d|$. The lower and upper equivalence tests count $u\geq d+0.05$ and $u\leq d-0.05$. Each probability adds one to count and denominator. The decision rule also required the pointwise 95\% interval inside the margins. This is stricter than a conventional unadjusted 90\% interval. The margin is exploratory.
+
+\sub{Why the stromal correlation alone can mislead}
+On the common scale in Table S2, the stromal correlation was 0.498 for \textit{CD3E} and 0.464 for Saltz. Yet the gaps were $-0.021$ and 0.152. Both the tissue sampled for RNA and the mix of cell types can differ from those on the stained section. The latent transformation does not supply repeatability data. The 391 patients contributed 402 primary tumour expression records, with multiple records for 11 patients. All 189 Wu cases had RNA data, as did 323 of the 324 Zhang cases. The three comparisons shared 156 patients.
+
+\sub{Reliability sensitivity under independent additive error}
+Assume standardised latent measurements with independent errors uncorrelated with true values. Write $R_j$ for reliability and $r_{jk}$ for the common-scale correlation. Disattenuation divides $r_{jk}$ by $\sqrt{R_jR_k}$. Set $b_j=r_{jS}/\sqrt{R_S}-r_{jE}/\sqrt{R_E}$. Then the corrected gap is $b_j/\sqrt{R_j}$. For nonzero terms of like sign, equality of the gene and AI gaps requires $R_G/R_X=(b_G/b_X)^2$. With positive gaps, a still smaller ratio would reverse the ordering. Opposite signs rule out equality for strictly positive reliabilities.
+
+\begin{center}
+\textsc{Table S3B. RNA-to-AI reliability ratios required for equal gaps, by grade reliability}\\[5pt]
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Assumed $(R_S,R_E)$ & \textit{CD3E} & \textit{CD8A} & \textit{CD3D} & \textit{CD8B} & \textit{PTPRC}\\
+\midrule
+$(1,1)$ or $(0.90,0.90)$ & Opposite & Opposite & 0.009 & Opposite & Opposite\\
+$(0.85,1)$ & 0.012 & Opposite & 0.090 & Opposite & 0.007\\
+$(1,0.85)$ & Opposite & Opposite & Opposite & Opposite & Opposite\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Table S3B entries are algebraic equality ratios, all inadmissible. In each four-variable covariance matrix we replaced the diagonal by the proposed reliabilities. For ratio $q$ the largest feasible pair before the covariance check is $R_X=\min(1,1/q)$ and $R_G=\min(1,q)$. Even this pair gave a negative minimum eigenvalue for each numerical entry. Smaller common scaling cannot restore positive semidefiniteness. These are selected scenarios using point estimates. Correlated errors, other grade reliabilities or uncertainty in the moments can change the conclusion. The data do not identify a correction.
+
+\newpage
+\pdfbookmark[1]{S3. Internal validation, microsatellite status and site heterogeneity}{unit3}\head{S3. Internal validation, microsatellite status and site heterogeneity}
 \sub{Measurement model checks}
 We minimised unweighted squared discrepancies over 28 pairwise latent correlation moments. Grade thresholds used training counts with 0.5 added in each category. The continuous--ordinal moment divides the normal-score covariance with the observed grade by the sum of standard normal densities at the thresholds. The ordinal pair used a thresholded Gaussian covariance equation. Full-data Jacobian ranks were 10 and 11, matching the free parameter counts. Both implied matrices were positive definite. Root mean squared moment error fell from 0.1081 to 0.0967.
 
 Five fixed folds held 79, 78, 78, 78 and 78 patients. Training cases alone determined transforms and thresholds. The conditional log density of $X$ given RNA and both grades equals its log density given RNA plus the log ratio of the grade rectangle probabilities conditional on RNA with versus without $X$. We integrated the bivariate probabilities numerically. All five folds favoured the expanded model. The patient-weighted mean log scores were $-1.386$ and $-1.328$. All 10,000 paired within-fold bootstrap refits were estimable. The observed gain of 0.058 (95\% CI 0.025 to 0.093) is conditional on the partition and transformed scale. The endpoint here is prediction of the AI measurement.
 
 \sub{Microsatellite interaction}
-The MSI-H and MSS groups contained 61 and 302 patients. The other 29 remained in the primary analysis, including 18 with unknown status and 11 with \textit{POLE} mutation alone. The observed high-minus-stable difference divided by its jackknife standard error of 0.1013 gave $-2.941$. In 10,000 label permutations, 29 absolute statistics reached this magnitude. The plus-one probability was 0.0030. Different grade margins or other group characteristics can violate exchangeability. Studentisation alone cannot make this an exact randomisation test.
+The high microsatellite instability (MSI-H) and microsatellite-stable (MSS) groups contained 61 and 302 patients. The other 29 remained in the primary analysis, including 18 with unknown status and 11 with \textit{POLE} mutation alone. The observed high-minus-stable difference divided by its jackknife standard error of 0.1013 gave $-2.941$. In 10,000 label permutations, 29 absolute statistics reached this magnitude. The plus-one probability was 0.0030. Different grade margins or other group characteristics can violate exchangeability. Studentisation alone cannot make this an exact randomisation test.
 
 In MSI-H and MSS, respectively, median Saltz scores were 6.97\% (quartiles 2.25--14.26) and 6.11\% (2.23--11.16). Counts for grades 0 through 3 were 1/28/29/3 and 47/188/63/4 for stroma, and 14/26/14/7 and 226/59/17/0 for epithelium. Among distinct within-group patient pairs, 43.0\% and 45.4\% tied on $S$, and 28.9\% and 60.0\% on $E$.
 

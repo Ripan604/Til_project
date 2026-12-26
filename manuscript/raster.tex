@@ -1,0 +1,30 @@
+\head{S5 (continued). Which differences persist under a common tissue mask?}
+\sub{Links and geometry}
+All 324 Zhang map filenames matched a complete diagnostic scan stem in the Genomic Data Commons. The Saltz filenames identified the slide only. Counts matched both sources. Seventeen local scans in this subset passed file checksum and header checks. Pixel spacing ranged from 0.2325 to 0.252~\um. Discrepancies between physical extent divided by 50~\um\ and grid length were below two cells on each axis in these scans. Other headers were unavailable. Equal dimensions do not verify offsets, crop origin, section or pixel identity.
+
+\sub{Post hoc transformation}
+We assumed a common top-left origin and orientation. For an output index $i$ starting at zero, we sampled input index $\lfloor(i+0.5)n_{\rm in}/n_{\rm out}\rfloor$ on each axis, mapping Saltz to Zhang by nearest neighbour. The 139 equal-size pairs required no interpolation. The 185 unequal pairs included seven with a discrepancy above 2\% on either axis relative to Zhang. Results excluding those seven accompany the full comparison. No transform was fitted to the grades.
+
+\begin{center}
+\tc{Median overlap and Zhang minus Saltz gap changes by grid comparison}
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllll@{}}
+\toprule
+Measure & All (324) & Equal (139) & Resized (185) & Within 2\% (317)\\
+\midrule
+\plaininput map-values.tex
+\bottomrule
+\end{tabular*}\endgroup
+\end{center}
+Table S6 uses 10,000 paired patient resamples for 95\% intervals, with a separate random stream from Table S3. Equal and resized groups are disjoint. Tissue Dice uses full masks and positive Dice uses shared tissue. Native change uses original fractions and shared change restricts both numerators and denominators to that intersection. All original comparisons had nonempty support. Undefined overlaps were omitted.
+
+\begin{center}
+\includegraphics[width=.765\linewidth]{overlay.pdf}
+\fc{Recoloured tissue maps (top) and positive calls in shared tissue (bottom) nearest the lower quartile, median and upper quartile of positive Dice. Dark purple indicates overlap. Scales vary by column. Derived from Saltz and colleagues [19] and Zhang and colleagues [22]. These are nominal grid comparisons. Zhang maps adapted under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\end{center}
+
+\sub{Substituting one mask at a time}
+The gap moved from 0.1478 to 0.1480 after resampling Saltz, then to 0.1507 on shared tissue. Replacing Saltz calls with Zhang calls on that support gave 0.0785. Restoring Zhang tissue gave 0.0805. The common-mask contrast includes detection and registration differences.
+
+\sub{Overlap and offsets}
+The median tissue intersection over union was 0.971. Positive calls had median intersection over union 0.244 and Cohen's $\kappa=0.328$ on shared tissue. Restricting further to Zhang tumour gave Dice 0.370, intersection over union 0.227 and $\kappa=0.289$. Across slides, a median 31.3\% of Zhang positive patches lay outside its tumour mask. Outside can include normal tissue. A one-cell shift of Saltz with background padding gave median positive Dice between 0.303 and 0.350 across four directions. Horizontal and vertical flips reduced median tissue Dice to 0.720 and 0.687. 

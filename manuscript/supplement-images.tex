@@ -1,7 +1,7 @@
 \newpage
-\head{S4. Tissue classification across two colorectal image collections}
+\pdfbookmark[1]{S4. Tissue classification across two colorectal image collections}{unit4}\head{S4. Tissue classification across two colorectal image collections}
 \sub{Benchmark}
-The original nine-class ResNet-18 and the frozen DenseNet-121 extractor received the same 7,180 CRC-VAL images. The latter used standardised features with an L2-penalised multinomial logistic head ($C=1$) fitted on 96 NCT training examples per class. Feature centring and scaling used training examples only. We found no identical decoded images between these 864 examples and the evaluation sets. This check cannot detect partial tissue overlap or establish participant disjointness. Because CRC-VAL informed development, we treat it as a development benchmark.
+Table S4 compares the two classifiers. The nine-class ResNet-18 and the frozen DenseNet-121 extractor received the same 7,180 CRC-VAL images. The latter used standardised features with an L2-penalised multinomial logistic head ($C=1$) fitted on 96 NCT training examples per class. Feature centring and scaling used training examples only. We found no identical decoded images between these 864 examples and the evaluation sets. This check cannot detect partial tissue overlap or establish participant disjointness. Because CRC-VAL informed development, we treat it as a development benchmark.
 
 We repeated inference with each colour transfer on each patch separately, using a common reference from 96 NCT tumour training patches. We retained the raw input after an invalid or degenerate transform. This occurred for one Reinhard and 16 Macenko transformations. The primary benchmark used the supplied pixels.
 
@@ -19,7 +19,7 @@ Classifier & Input & Stroma precision (\%) & Stroma recall (\%) & BG & Muscle & 
 The first six rows use 7,180 patches in nine classes. BG counts correctly identified backgrounds out of 847. Muscle counts smooth muscle patches classified as stroma out of 592. Stable denotes the percentage retaining the raw predicted class. The final two rows use all 2,770 Finnish patches with three classes. Precision and recall include 95\% Wilson working intervals. Patch clustering can make these intervals too narrow. They do not quantify patient-level uncertainty.
 
 \sub{Transfer to Finnish images}
-The Pet\"ainen release [29] comprises $224\times224$ pixel H\&E patches from 17 patients in Central Finland. Pathologist J.~P.~V\"ayrynen annotated tissue regions. The provider retained fields with at least 75\% annotated pixels at 0.5~\um\ per pixel, with 64-pixel overlap and Macenko normalisation. We used the supplied colours and mapped all predictions other than stroma and tumour to the remaining class. A reliable patient key was unavailable. Overall accuracy was 79.9\% for ResNet and 73.1\% for DenseNet. The errors differ substantially even on identical test fields.
+The Pet\"ainen release [30] comprises $224\times224$ pixel haematoxylin and eosin (H\&E) patches from 17 patients in Central Finland. Pathologist J.~P.~V\"ayrynen annotated tissue regions. The provider retained fields with at least 75\% annotated pixels at 0.5~\um\ per pixel, with 64-pixel overlap and Macenko normalisation. We used the supplied colours and mapped all predictions other than stroma and tumour to the remaining class. A reliable patient key was unavailable. Overall accuracy was 79.9\% for ResNet and 73.1\% for DenseNet. The errors differ substantially even on identical test fields.
 
 \begin{center}
 \includegraphics[width=.91\linewidth]{finland.pdf}
@@ -27,17 +27,17 @@ The Pet\"ainen release [29] comprises $224\times224$ pixel H\&E patches from 17 
 \end{center}
 
 \sub{Measurement decision}
-Both primary classifiers missed the prespecified eligibility requirements. Even accurate predominant-tissue labels would leave the epithelial boundary unknown. No verified reference pairing malignant epithelial and stromal masks with typed nuclei was available for this workflow. Boundary error, lymphocyte-specific precision, compartment densities and an error-corrected location contrast therefore remain unestimated. The external tissue test cannot validate the clinical association.
+Both primary classifiers missed the eligibility requirements. Even accurate predominant-tissue labels would leave the epithelial boundary unknown. No verified reference pairing malignant epithelial and stromal masks with typed nuclei was available for this workflow. Boundary error, lymphocyte-specific precision, compartment densities and an error-corrected location contrast therefore remain unestimated. The external tissue test cannot validate the clinical association.
 
 \newpage
-\head{S5. Matched image fields and tumour-boundary sensitivity}
+\pdfbookmark[1]{S5. Matched image fields and tumour-boundary sensitivity}{unit5}\head{S5. Matched image fields and tumour-boundary sensitivity}
 \sub{Map-guided pilot}
 The pilot selected the 13 smallest matched diagnostic files by byte size. One had no eligible positive field after tissue coverage checks. The 12 included slides had a median Saltz score of 9.46\%, compared with 6.40\% for the remaining 380 patients. File size can reflect scanning and tissue coverage. The convenience sample may overrepresent immune-rich slides.
 
 We used physical slide resolution and the published grid to align patch centres. A nonoverlapping $112\times112$~\um\ field had to be inside the image and contain at least half of its pixels below 215 in one or more colour channels. We sampled 12 locations per arm per slide. ResNet assigned a tissue class at 0.5~\um\ per pixel. PanNuke fast HoVer-Net used $256\times256$ pixel inputs at 0.25~\um\ per pixel and returned instances in a central square approximately 41~\um\ across.
 \begin{center}
 \includegraphics[width=.84\linewidth]{alignment.pdf}
-\fc{Schematic of the map-guided pilot [17]. Each eligible slide contributed equal numbers of positive and negative fields (A). The measurement windows share a centre (B). Field counts do not locate nuclei within compartments.}
+\fc{Schematic of the map-guided pilot using Saltz maps [19]. (A) Each of 12 slides contributed 12 positive and 12 negative fields. (B) The measurement windows share a centre. Field counts cannot locate nuclei within tissue compartments.}
 \end{center}
 The 288 fields contained 4,656 detected nuclei, 656 classified as inflammatory. Mean inflammatory counts were 4.02 at positive and 0.53 at negative locations. The category includes non-lymphocytes. The paired differences used equal slide weights with 10,000 slide resamples. The interval for dominant stromal tissue extended beyond both sides of $\pm10$ percentage points. That field-level estimate cannot adjudicate the separate nuclear endpoint.
 
@@ -45,7 +45,7 @@ The 288 fields contained 4,656 detected nuclei, 656 classified as inflammatory. 
 In 324 Zhang maps the mean share of positive patches outside the predicted tumour was 32.55\%. The corresponding tissue share was 34.47\%, a paired difference of $-1.91$ points (95\% CI $-3.50$ to $-0.32$). Positive rates outside and inside differed by $-0.16$ points ($-1.32$ to 0.97). An outside patch need not be stromal.
 
 \begin{center}
-\includegraphics[width=.50\linewidth]{tumour-maps.pdf}
+\includegraphics[width=.64\linewidth]{tumour-maps.pdf}
 \fc{Zhang maps ranked 81st and 243rd of 324 by tumour-patch positivity. Each pixel denotes a $50\times50$~\um\ patch. Display scale varies by slide. Recoloured from \href{https://doi.org/10.5281/zenodo.21985179}{Zhang and colleagues} under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
 \end{center}
 Distance was measured from tumour-patch centres to the closest non-tumour tissue centre. With at least 100 patches in each region, the band-minus-interior difference was 6.34 percentage points at 250~\um\ (5.54 to 7.12, $n=324$) and 5.91 at 500~\um\ (5.12 to 6.72, $n=320$). Internal gaps also generate bands. These regions cannot identify the pathological invasive margin.
@@ -54,9 +54,14 @@ Distance was measured from tumour-patch centres to the closest non-tumour tissue
 \input{pilot}
 \input{checks}
 \newpage
-\head{S6. Survival model checks and additional clinical endpoints}
-\sub{Overall survival}
-Both grades entered all main colon models. For the 366 complete cases, 49 deaths occurred by two years, 178 patients had longer follow-up and 139 were censored earlier. After excluding 17 with unknown microsatellite status and nine \textit{POLE}-only cases, these counts were 45, 167 and 128 in the extended analysis ($n=340$).
+\input{raster}
+\newpage
+\pdfbookmark[1]{S6. Survival associations and internal validation}{unit6}\head{S6. Survival associations and internal validation}
+\input{time-effects}
+\newpage
+\head{S6 (continued). Prediction, censoring and additional endpoints}
+\sub{Events and follow-up}
+Both grades entered the adjusted survival comparison. The colon analysis excluded one missing time, 14 zero-day records including four deaths, and 11 missing stage values. For the 366 complete cases, 49 deaths occurred by two years, 178 patients had longer follow-up and 139 were censored earlier. After excluding 17 with unknown microsatellite status and nine \textit{POLE}-only cases, these counts were 45, 167 and 128 in the extended analysis ($n=340$).
 
 Of 10,000 draws per cohort, 9,820 and 9,812 paired time-varying fits were estimable. Singular draws were excluded from intervals. The resulting uncertainty is conditional on successful estimation. Direct Efron risk-set calculations reproduced all 16 full-data fits within $10^{-6}$ in log coefficients. The stromal hazard ratios using a post hoc 730.5-day split were 1.547 (0.893 to 2.681) through that point and 0.662 (0.347 to 1.263) later. The split followed inspection of the same data.
 
@@ -93,5 +98,5 @@ Of 555 linked records, one lacked time, 21 had zero follow-up and 18 lacked usab
 \end{minipage}\hfill
 \begin{minipage}[t]{.46\linewidth}\vspace{0pt}
 \includegraphics[width=\linewidth]{colorectal-survival.pdf}
-\fc{Colorectal Kaplan--Meier curves split descriptively at 7.81\%. Deaths numbered 55 of 257 below the median and 48 of 258 at or above it. Bands are pointwise 95\% intervals. The adjusted analysis used the continuous score.}
+\fc{Colorectal Kaplan--Meier curves split at 7.81\% (low below, high at or above). Deaths numbered 55 of 257 below the median and 48 of 258 at or above it. Bands are pointwise 95\% intervals. The unadjusted log-rank test gave $P=0.316$. The adjusted model used the continuous score.}
 \end{minipage}

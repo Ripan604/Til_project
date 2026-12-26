@@ -2,9 +2,13 @@
 
 Govind Bhatia, Vanshika Miglani and Ripan Konar
 
-## Research review · version 1.3.0
+## IEEE manuscript and reproducible analyses
 
-[Faculty brief](research/pathology/MEETING.md) · [IEEE paper](reports/Colon_Cancer_Lymphocyte_Assessment.pdf) · [Supplement](reports/Measurement_Validity_and_Prognostic_Analyses.pdf) · [Review questions](research/pathology/REVIEW.md) · [Editable IEEE sources](manuscript) · [Data sources](research/pilot20/SOURCES.md)
+[Main paper · 8 pages](reports/Colon_Cancer_Lymphocyte_Assessment.pdf) · [Supplement · 13 pages](reports/Measurement_Validity_and_Prognostic_Analyses.pdf) · [Editable IEEE sources](manuscript) · [Data sources](DATA_ACQUISITION.md)
+
+[Reproduction guide](REPRODUCIBILITY.md) · [Results ledger](results_ledger.csv) · [Verification](QA_AUDIT_REPORT.md) · [Reference audit](PRIOR_WORK_AND_REFERENCES.md) · [External validation protocol](EXTERNAL_VALIDATION.md)
+
+The primary question is whether a whole-tissue score ranks patients more like the stromal or the intraepithelial grade. The difference between the two rank correlations was selected after inspecting the data. Intervals describe the selected comparison. They do not account for that selection.
 
 **Research use only.** The authors' final verification, complete disclosures and institutional review determination are outstanding. No clinical validation, regulatory authorisation, external patient validation, DOI or peer review is claimed.
 
@@ -15,7 +19,14 @@ Govind Bhatia, Vanshika Miglani and Ripan Konar
 | Is an inflammatory prediction a lymphocyte? | In annotated DigestPath biopsy fields, 761 of 1,147 matched a lymphocyte. This recovered 31.5% of the labelled lymphocytes. These figures cannot calibrate TCGA measurements. |
 | Is there demonstrated prognostic gain? | Added two-year discrimination and clinical net benefit were not established. |
 
-The [technical review](research/pathology/README.md) gives commands to rerun all new analyses. To reproduce the main uncertainty checks and reader tooling, use a fresh environment as specified there. The reader [protocol](research/pathology/reader/Protocol.md) and viewer generator ship without any images, keys, approvals or real ratings. The public manuscript omits private contact details and uses a design schematic in Fig. S4 in place of the local tissue thumbnail. The original data and precomputed parameters are subject to source-specific restrictions. The [reference index](manuscript/Reference_Index.html) contains fallback routes for sources that block automated retrieval. Download it before opening locally.
+### What changed since [v1.3.0](https://github.com/Ripan604/Til_project/tree/v1.3.0)
+
+* On the same 324 patients, the gaps were 0.148 for Saltz, 0.080 for Zhang whole tissue, 0.060 for Zhang tumour positivity and 0.037 for stromal inflammatory-cell density. Tumour positivity correlated more strongly with both grades. The intraepithelial correlation increased more. See [component estimates](revision/components.csv).
+* With positive calls compared on shared tissue, the Zhang minus Saltz gap change was −0.072 (−0.153 to 0.001). Only 17 scan headers could be checked. The [mask comparison](revision/raster.csv) assumes common orientation and extent. It cannot establish physical registration.
+* The supplement now gives bootstrap ranges for every two-year model in Table S7 alongside changes in Table S8. The 12-slide and 20-slide pilots remain separate. A further 50-slide design is [planning only](revision/planning.json).
+* The [analysis inventory](audit/MODULES.md) distinguishes completed work and proposed validation. [Numerical changes](audit/NUMERICAL_CHANGELOG.md) explain the common resampling streams.
+
+The [technical review](research/pathology/README.md) documents the earlier pathology checks. To reproduce the main uncertainty checks and reader tooling, use a fresh environment as specified there. The reader [protocol](research/pathology/reader/Protocol.md) and viewer generator ship without any images, keys, approvals or real ratings. The public manuscript omits private contact details and uses a design schematic in Fig. S4 in place of the local tissue thumbnail. The original data and precomputed parameters are subject to source-specific restrictions. The [reference index](manuscript/Reference_Index.html) contains fallback routes for sources that block automated retrieval. Download it before opening locally.
 
 ### Offline checks
 
@@ -30,28 +41,16 @@ With the scientific environment installed, also run
 
     python -B research/pathology/test.py
 
+For the IEEE article, install the PDF reader in requirements-qa.txt and use a full TeX installation. Run these commands in a working copy after verifying the original files.
+
+    python -B qa_verify_final.py
+    python -B build.py
+    python -B qa_verify_final.py
+    python -B revision/check_render.py
+
+Source files are under [manuscript](manuscript). The build updates the two PDFs in reports/ and the compiler logs in audit/. Run the integrity check before rebuilding because PDF timestamps and logs change. The [full guide](REPRODUCIBILITY.md) lists inputs, environments and refit commands.
+
 [Source selection](research/pathology/results/selection.csv) · [Grade sensitivity](research/pathology/results/grade_changes.csv) · [Cell estimates](research/pathology/results/cell_metrics.csv) · [Pilot robustness](research/pathology/robustness/results) · [Independent reconstruction](research/pathology/results/independent.txt) · [Numerical review](research/upgrade/results/number_review.txt)
-
-## Study and provenance
-
-Analysis software and aggregate results for a retrospective study of paired histological grades in 392 TCGA colon adenocarcinomas. The analysis compares published whole-tissue AI scores against two separate grades. It includes a secondary mortality analysis, tissue classification benchmarks and two image pilots. This work does not validate cell localisation, clinical use or an individual prediction tool.
-
-## Verification from the extracted directory
-
-Use CPython 3.10.11 with assertions enabled. The first two commands use the Python standard library. The third requires Git. No network access is needed.
-
-    python verify_archive.py
-    python research/upgrade/refit.py offline
-    python provenance/verify_history.py
-
-Read provenance/README.md for the dated plans, commit corrections and limits of the evidence. Local plans were not publicly preregistered. The code checks 884 numerical entries across 274 groups. To compare the results with the supplied LaTeX, use python research/upgrade/audit.py manuscript in a fresh working copy. The latter operation updates the local metric ledger.
-
-## Contents
-
-* research/upgrade/REPRODUCIBILITY.md gives the source-data workflow, package versions and seeds. The full workflow requires a separate working copy, original repositories, licensed access as applicable and sufficient storage.
-* research/upgrade/Reference_Index.html links to the journal and dataset records. The article bibliography and access checks are listed in research/upgrade/results/reference_check.csv.
-* research/upgrade/results contains the metric ledger, group summaries, patient-level association estimates in aggregate, nonlinear measurement checks, and post-review checks. See msi_margins.csv, phenotype_grade_difference.csv and the two further checks in structure/results/common_scale.csv and structure/results/negative_scenario.csv.
-* research/upgrade/structure, survival and imaging contain the corresponding scripts and aggregate outputs. The earlier comparisons use the other modules in research. Distributed source records are limited to metadata. Data supplied by TCGA and contributing investigators remain subject to their respective access and use terms. Do not attempt re-identification.
 
 ## Twenty-slide technical feasibility pilot
 
@@ -59,7 +58,7 @@ Coded slide and field results, original local plan records and source acquisitio
 
     python research/pilot20/verify.py
 
-Run python research/upgrade/pilot_artwork.py in the analysis environment to rebuild Figure S6 and the rows of Table S4 from saved predictions. Original images are required for new inference. The project checkpoint for the compact U-Net is in the separate faculty package and is omitted from this archive. See research/pilot20/README.md for the limitations and exact inputs. These 20 slides share five scans with the map-guided pilot. Do not combine the counts.
+Run python research/upgrade/pilot_artwork.py in the analysis environment to rebuild Figure S6 and the rows of Table S5 from saved predictions. Original images are required for new inference. The compact U-Net checkpoint is excluded from this repository. See research/pilot20/README.md for the limitations and exact inputs. These 20 slides share five scans with the map-guided pilot. Do not combine the counts.
 
 ## Map-guided image pilot
 
@@ -69,11 +68,11 @@ The 12-slide pilot needs original images and additional storage. After assemblin
 
 The study used published scores and new model predictions on sampled tissue. No new reader, clinical or external patient validation is claimed. OpenAI Codex assisted with retrieval, programming, statistics, figures and drafting. The automated checks do not substitute for human verification. No original patient linkage, individual images, trained weights, journal texts or teaching examples are included. File versions and distribution terms for original data remain with their source providers.
 
-# How to inspect the analysis chronology
+## How to inspect the analysis chronology
 
 These are **local, unsigned records** for the colon cancer TIL study. Original results had already been seen. The additional analyses and the later checks are exploratory. Dates are in Indian Standard Time (UTC+05:30) on 25 December 2026 unless otherwise stated. No prior public registration, trusted time authority, third-party witness or proof of the first execution is implied.
 
-## Inspect the two original plan histories
+### Inspect the two original plan histories
 
 From the extracted archive root with Python and Git installed, run
 
@@ -91,7 +90,7 @@ The script checks the Git objects and commit chain, compares the plans with the 
 
 The same original plan has SHA-256 5cf0cd33cc87fc10c6158a16b1ab7519febfee1456b3c8ab137dc7dc17be31eb in both repositories. The text exports phase0-history.txt and analysis-history.txt give full identifiers and local commit dates. The file output_times.csv records the local modification times and fingerprints of selected original results relative to research/upgrade. ZIP extraction times are immaterial.
 
-## Chronology
+### Chronology
 
 The primary comparison dates to 24 December 2026 and the field pilot to 25 December according to retained local file dates. Their findings informed the later criteria. There is no claim that the primary comparison was prespecified.
 

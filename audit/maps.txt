@@ -1,0 +1,8 @@
+Frame, calibrated screened and shape passed 392 25 25
+exact       139
+within2     317
+samefile    324
+ws           17
+dtype: int64      diffY  diffX   pitch  saltzerr  zhangerr
+min   -240   -243  0.2325   0.18080   0.18080
+max      2      3  0.2520   0.99464   1.73368

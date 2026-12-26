@@ -1,0 +1,41 @@
+\sub{Overall survival in the colon cohort}
+We required positive follow-up and stage. Core models used age, sex, stage, both grades and AI. The extended model also adjusted for differentiation and stratified the baseline hazard by microsatellite status.
+Diagnostics suggested time trends for stromal grade and, after stratification by microsatellite instability (MSI), for epithelial grade. With Efron ties, we modelled the stromal coefficient at failure day $t$ using (S1)
+\begin{equation}\tag{S1}
+ b_S(t)=b_{S0}+b_{S1}\log\{(t+30)/395.25\}.
+\end{equation}
+The extended model used the same form for epithelial grade. We penalised the partial log likelihood by half the sum of squared interaction coefficients and tested the core stromal and extended epithelial trends as a pair. We checked residual scores against event-time midranks and independently recomputed the risk sets.
+
+
+Among 366 eligible patients, 79 died. Reverse Kaplan--Meier median follow-up was 822 days. The constant-effect model violated proportional hazards for stromal grade ($P=0.0029$). Its log-time interaction in the continuous model was $-0.471$ ($-0.828$ to $-0.152$, raw $P=0.0071$, adjusted $P=0.0142$). Intervals for the stromal log hazard ratio included zero at one and three years (Fig.~S9). The AI hazard ratio per ten percentage points was 1.025 (0.738 to 1.365).
+
+Among 340 patients with 74 deaths in the MSI-stratified analysis, the residual epithelial trend in the split-time model had $P=0.022$. The continuous epithelial log-time coefficient was $-0.397$ ($-0.981$ to 0.117, raw and adjusted $P=0.157$). The AI hazard ratio was 1.011 (0.678 to 1.403). Global residual trend tests gave $P=0.356$ and 0.368 in the core and extended analyses. Core stage tests gave unadjusted $P=0.033$ for stage IV and $P=0.143$ for all stage indicators jointly.
+
+\begin{center}
+\centering\includegraphics[width=.74\linewidth]{effects.pdf}
+\fc{Adjusted log hazard ratios per grade at each failure time in colon adenocarcinoma. The core model allows a time-varying stromal association. The model stratified by MSI permits an epithelial time trend. Shading gives pointwise 95\% bootstrap intervals across the central 90\% of death times. Zero denotes no association. Counts below each panel give patients at risk.}
+
+\end{center}
+
+\sub{Two-year mortality prediction}
+We averaged held-out risks from ten repeats of stratified five-fold cross-validation. Cox models used two-year truncation, a ridge penalty of $\tfrac12\sum_j\beta_j^2$ and Breslow baseline hazards. Extended models added MSI and differentiation. Inverse censoring weights gave time-dependent area under the receiver operating characteristic curve (AUC), Brier score, calibration slope and net benefit per 100. Duplicate records stayed together in each of 1,000 patient bootstrap refits.
+\begin{center}
+\centering\footnotesize
+\tc{Two-Year Mortality Prediction With Both Manual Grades}
+
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Model & Mean risk (\%) & AUC & Brier & Slope\\
+\midrule
+Core & 15.47 (11.79, 19.58) & 0.693 (0.552, 0.782) & 0.1206 (0.0940, 0.1506) & 0.799 (0.290, 0.928)\\
+Core + AI & 15.46 (11.73, 19.60) & 0.681 (0.536, 0.779) & 0.1214 (0.0951, 0.1534) & 0.764 (0.233, 0.891)\\
+Extended & 15.29 (11.37, 19.12) & 0.705 (0.546, 0.789) & 0.1220 (0.0963, 0.1551) & 0.731 (0.185, 0.820)\\
+Extended + AI & 15.32 (11.37, 19.20) & 0.694 (0.542, 0.786) & 0.1232 (0.0970, 0.1570) & 0.692 (0.135, 0.787)\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\small{Parentheses give central 95\% bootstrap ranges. Two-year mortality was 15.59\% in the core set ($n=366$) and 15.41\% in the extended set ($n=340$).}
+\end{center}
+
+Calibration slopes declined. All pointwise ranges for changes in net benefit included zero (Table S8 and Fig. S10).

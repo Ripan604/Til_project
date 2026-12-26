@@ -1,0 +1,2 @@
+planning half-widths {40: 0.841625055430767, 45: 0.7906187993804114, 50: 0.7478911518449006, 60: 0.6798131907450053}
+{'candidates': 392, 'previously_screened': 25, 'calibrated_verified': 25, 'unexposed_calibrated': 0, 'provisional': 367, 'design_n': 50, 'inclusion_probability': 0.1362397820163488, 'bytes': 30580773267, 'max_file': 1919176771, 'frame_bytes': 229747477134, 'halfwidths': {40: 0.841625055430767, 45: 0.7906187993804114, 50: 0.7478911518449006, 60: 0.6798131907450053}}

@@ -3,10 +3,10 @@
 \head{S5 (continued). Image measurements without map-guided sampling}
 \fontsize{9.4}{10.8}\selectfont
 \sub{Selection and scope}
-Full slide identifiers linked 347 open TCGA-COAD scans to Zhang maps [20]. We chose the 20 smallest files from distinct patients, breaking ties by filename. Of these, 17 patients were in the paired cohort and 5 scans were in the 12-slide pilot. Sampling and counting windows differed. We analysed the pilots separately.
+Full slide identifiers linked 347 open TCGA-COAD scans to Zhang maps [22]. We chose the 20 smallest files from distinct patients, breaking ties by filename. Of these, 17 patients were in the paired cohort and 5 scans were in the 12-slide pilot. Sampling and counting windows differed. We analysed the pilots separately.
 
 \sub{Technical endpoint}
-All 20 scans passed without replacement. We checked file size, checksum, full-resolution access, pixel spacing (0.1--0.6~\um{} on each axis, difference below 0.001~\um), nonzero tumour area and a finite stromal estimate. Tissue, tumour, lymphocyte-positive and double-positive counts matched [20]. We computed $P=100\,B/T$, where $B$ counts double-positive patches and $T$ counts all tumour patches. Stromal density came directly from [20].
+All 20 scans passed without replacement. We checked file size, checksum, full-resolution access, pixel spacing (0.1--0.6~\um{} on each axis, difference below 0.001~\um), nonzero tumour area and a finite stromal estimate. Tissue, tumour, lymphocyte-positive and double-positive counts matched [22]. We computed $P=100\,B/T$, where $B$ counts double-positive patches and $T$ counts all tumour patches. Stromal density came directly from [22].
 
 \begin{center}
 \includegraphics[width=.93\linewidth]{pilot-cores.pdf}
@@ -16,7 +16,7 @@ All 20 scans passed without replacement. We checked file size, checksum, full-re
 \sub{Sampling and readout}
 We permuted nonoverlapping fields using seed 26122600 plus slide rank. For both the full field and core, at least 70\% of pixels had to have an 8-bit minimum colour channel below 215. Of 3,664 positions examined, 960 met this rule. Each slide reached the stopping count of 48, exceeding the required 24. The screen cannot exclude all blur or artefacts.
 
-HoVer-Net [30] received a $256\times256$ input, upsampled from 254 pixels per side on 10 slides. We counted centroids in the central $128\times128$ pixels of the $164\times164$ output. For slide $i$ we calculated $D_i=I_i/\sum_j A_{ij}$, where $I_i$ counts predicted inflammatory nuclei and $A_{ij}$ is the area of core $j$ in mm$^2$ from native pixel spacing. The 960 cores covered 0.986~mm$^2$. The compact U-Net [31] trained on Lizard fields [32] used a standardised $256\times256$ input. We measured the percentage of central $64\times64$ pixels with probability at least 0.80. Neither network was refitted. Figure S7 checks the predictions on separate images.
+HoVer-Net [31] received a $256\times256$ input, upsampled from 254 pixels per side on 10 slides. We counted centroids in the central $128\times128$ pixels of the $164\times164$ output. For slide $i$ we calculated $D_i=I_i/\sum_j A_{ij}$, where $I_i$ counts predicted inflammatory nuclei and $A_{ij}$ is the area of core $j$ in mm$^2$ from native pixel spacing. The 960 cores covered 0.986~mm$^2$. The compact U-Net [32] trained on Lizard fields [33] used a standardised $256\times256$ input. We measured the percentage of central $64\times64$ pixels with probability at least 0.80. Neither network was refitted. Figure S7 checks the predictions on separate images.
 
 \begin{center}
 \tc{Whole-slide measurements and results in randomly sampled cores, ordered by file size}
@@ -25,7 +25,7 @@ HoVer-Net [30] received a $256\times256$ input, upsampled from 254 pixels per si
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{.995\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
 \toprule
-&\multicolumn{4}{c}{Zhang maps and supplied density [20]}&\multicolumn{4}{c}{Sampled tissue cores}\\
+&\multicolumn{4}{c}{Zhang maps and supplied density [22]}&\multicolumn{4}{c}{Sampled tissue cores}\\
 \cmidrule(lr){2-5}\cmidrule(l){6-9}
 Slide & $B$ & $T$ & $P$ (\%) & Stroma (/mm$^2$) & $I_i$ & All nuclei & $D_i$ (/mm$^2$) & U-Net area (\%)\\
 \midrule

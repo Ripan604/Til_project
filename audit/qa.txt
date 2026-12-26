@@ -1,0 +1,20 @@
+PASS S7 four models, 16 estimates and 32 paired-bootstrap endpoints
+PASS 531 ledger rows, 417 locked source contexts, 223 with result or figure IDs
+PASS sign mutation caught at ['results.tex:20']
+PASS denominator mutation caught at ['results.tex:20']
+PASS 193 exact input fingerprints
+Stored metric ledger and numerical outputs agree. Supply the Overleaf folder for TeX comparison.
+PASS. Selected numerical assertions and plan fingerprints verified.
+PASS 274 archived result groups and 884 source values including superseded entries
+PASS matched components and all matched/overlap table estimates and limits
+PASS OS and PFI eligibility, S4 confusion matrices and denominators, 392 Saltz maps, pilot arm counts
+PASS Holm families, reserved slots, two one-sided maximum and studentised permutation tail
+PASS plan fingerprint, grade counts and ties, simulation tails, immune matching, pixel ratios, Finnish matrices, time curves, net benefit and reliability constraints
+PASS 198 whitespace tokens in one abstract paragraph, replacing each numeric macro by one token
+PASS 39 references in first-use order, labels, delimiters and prose scans
+PASS Main 8 pages, 0 overfull, 1 underfull
+PASS Supplement 13 pages, 0 overfull, 1 underfull
+PASS 21 full rendered text contexts, 2717 signed numeric tokens including labels and citations
+PASS 17 figure assets, caption order and table/checklist pages. 44 unique external PDF links
+BLOCKED independent confirmation for every underlying image, every DOI landing page and author-only declarations. See QA_AUDIT_REPORT.md for coverage boundaries.
+PASS all 39 references carry their recorded links, S1 to S8 bookmarks and per-model bootstrap intervals
