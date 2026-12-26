@@ -1,0 +1,35 @@
+{
+  "hub": "https://gdc.xenahubs.net",
+  "dataset": "TCGA-COAD.star_tpm.tsv",
+  "data_version": "05-09-2024",
+  "unit": "log2(tpm+1)",
+  "sha256": {
+    "TCGA-COAD.star_tpm.tsv.json": "2dc38e3a156e69759b961b4c3781986b9b737da8e602e418d8456346cdfeef48",
+    "gencode.v36.annotation.gtf.gene.probemap": "f027752d663b1da74f4113998bf008e6ebecfa3732607513e027bb6eb1f635b5",
+    "matrix": "5c20c72e7893e7c402696b00ced35f0fabd0654b7399f6dadf9b36a5524dd7d2"
+  },
+  "genes": {
+    "CD3E": "ENSG00000198851.10",
+    "CD8A": "ENSG00000153563.16",
+    "CD3D": "ENSG00000167286.10",
+    "CD8B": "ENSG00000172116.23",
+    "PTPRC": "ENSG00000081237.20"
+  },
+  "matrix_samples": 514,
+  "excluded_nonprimary": 43,
+  "primary_vials": 471,
+  "unique_primary_patients": 458,
+  "eligible": 392,
+  "common_complete": 391,
+  "unmatched": 1,
+  "matched_vials": 402,
+  "one_vial": 380,
+  "two_vials": 11,
+  "bootstrap_draws": 10000,
+  "seed": 867241,
+  "python": "3.10.11",
+  "numpy": "1.26.2",
+  "scipy": "1.15.3",
+  "pandas": "2.1.4",
+  "requests": "2.34.2"
+}

@@ -1,0 +1,17 @@
+cohort,n,COAD,READ,events
+Saltz S1,556,414,142,
+TCGA-CDR,629,459,170,
+Linked,555,414,141,
+"Linked, non-redacted",555,414,141,
+OS - Missing status/time,1,1,0,0.0
+OS - Zero time,21,15,6,4.0
+OS - Positive time and status available,533,398,135,109.0
+OS - Complete cases,515,387,128,103.0
+PFI - Missing status/time,1,1,0,0.0
+PFI - Zero time,23,16,7,6.0
+PFI - Positive time and status available,531,397,134,135.0
+PFI - Complete cases,513,386,127,132.0
+DFI - Missing status/time,341,241,100,0.0
+DFI - Zero time,0,0,0,0.0
+DFI - Positive time and status available,214,173,41,29.0
+DFI - Complete cases,203,166,37,27.0

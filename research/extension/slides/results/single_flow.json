@@ -1,0 +1,20 @@
+{
+  "coad_cases": 461,
+  "coad_dx_open_files": 459,
+  "paired_patients": 392,
+  "paired_dx_biospecimen_counts": {
+    "1": 389,
+    "2": 3
+  },
+  "paired_dx_file_counts": {
+    "1": 389,
+    "2": 3
+  },
+  "paired_discrepant_slide_sets": 0,
+  "paired_saltz_matches": 392,
+  "paired_single_dx": 389,
+  "source_sha256": {
+    "files.json": "de95e272508bb8e3fb2af007221d812b53584c00e66303c7dafb0c4310aa5610",
+    "gdc.json": "502769fc15fc6b0f8c3daaa9294e09698f3c6679fbbf766f0a40c2360f17ffca"
+  }
+}

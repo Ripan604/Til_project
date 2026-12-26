@@ -1,0 +1,28 @@
+{
+  "ascending_file_size_rank_0_based": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "n": 13,
+  "smallest_bytes": 39144385,
+  "largest_bytes": 92767481,
+  "mpp_range": [
+    0.2325,
+    0.252
+  ],
+  "grid_residuals_in_patch_units": [
+    0.02016129032256231,
+    1.0030241935483843
+  ]
+}

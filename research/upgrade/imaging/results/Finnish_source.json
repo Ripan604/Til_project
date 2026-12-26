@@ -1,0 +1,14 @@
+{
+  "doi": "10.17632/37t2d6xmy2.1",
+  "license": "CC BY 4.0",
+  "release": "2023-04-03T09:30:04.915Z",
+  "source": "https://data.mendeley.com/public-api/zip/37t2d6xmy2/download/1",
+  "record": "https://data.mendeley.com/public-api/datasets/37t2d6xmy2?version=1",
+  "sha256": "1dd8c7355221d2639d278bc028e11cd7628e620ddc8619248e68cdc12a4db11c",
+  "bytes": 37547343,
+  "counts": {
+    "Other": 903,
+    "Stroma": 973,
+    "Tumor": 894
+  }
+}

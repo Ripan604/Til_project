@@ -1,0 +1,10 @@
+phenotype,n,variable,q1,median,q3
+desert,79,TIL_pct,2.075876266775,5.09229160189,9.873176497435
+desert,79,stromal_grade,1.0,1.0,1.0
+desert,79,TIL_grade,0.0,0.0,0.0
+excluded,61,TIL_pct,4.39126662811,8.08519611978,13.2614239381
+excluded,61,stromal_grade,1.0,1.0,2.0
+excluded,61,TIL_grade,0.0,0.0,1.0
+inflamed,49,TIL_pct,6.54170641824,9.68086951494,15.2110801984
+inflamed,49,stromal_grade,1.0,2.0,2.0
+inflamed,49,TIL_grade,0.0,1.0,1.0

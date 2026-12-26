@@ -1,0 +1,14 @@
+{
+  "returned": 207,
+  "duplicate_records": 44,
+  "records": 163,
+  "titled": 162,
+  "abstracts_available": 94,
+  "disposition": {
+    "reserve": 57,
+    "comparison": 10,
+    "lower priority": 94,
+    "version": 1,
+    "unverified": 1
+  }
+}

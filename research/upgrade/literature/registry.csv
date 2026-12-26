@@ -1,0 +1,26 @@
+number,source,requested_doi,endpoint,result,returned_title,returned_doi
+1,Crossref,10.1126/science.1129139,https://api.crossref.org/works/10.1126/science.1129139,match,"Type, Density, and Location of Immune Cells Within Human Colorectal Tumors Predict Clinical Outcome",10.1126/science.1129139
+2,Crossref,10.1016/S0140-6736(18)30789-X,https://api.crossref.org/works/10.1016/S0140-6736(18)30789-X,match,International validation of the consensus Immunoscore for the classification of colon cancer: a prognostic and accuracy study,10.1016/s0140-6736(18)30789-x
+3,Crossref,10.1097/CM9.0000000000002964,https://api.crossref.org/works/10.1097/CM9.0000000000002964,unverified HTTPError,,
+4,Crossref,10.1186/s12967-025-06254-3,https://api.crossref.org/works/10.1186/s12967-025-06254-3,match,Automated deep learning-based assessment of tumour-infiltrating lymphocyte density determines prognosis in colorectal cancer,10.1186/s12967-025-06254-3
+5,Crossref,10.1007/s00262-026-04409-9,https://api.crossref.org/works/10.1007/s00262-026-04409-9,match,Artificial intelligence-powered H&amp;E-based quantification of spatial tumor-infiltrating lymphocyte distribution identifies prognostic immune niches in colorectal cancer,10.1007/s00262-026-04409-9
+6,Crossref,10.1016/j.celrep.2018.03.086,https://api.crossref.org/works/10.1016/j.celrep.2018.03.086,match,Spatial Organization and Molecular Correlation of Tumor-Infiltrating Lymphocytes Using Deep Learning on Pathology Images,10.1016/j.celrep.2018.03.086
+7,Crossref,10.1016/j.cell.2018.02.052,https://api.crossref.org/works/10.1016/j.cell.2018.02.052,match,An Integrated TCGA Pan-Cancer Clinical Data Resource to Drive High-Quality Survival Outcome Analytics,10.1016/j.cell.2018.02.052
+8,Crossref,10.1158/2159-8290.CD-17-1327,https://api.crossref.org/works/10.1158/2159-8290.CD-17-1327,match,Genetic Mechanisms of Immune Evasion in Colorectal Cancer,10.1158/2159-8290.cd-17-1327
+9,Crossref,10.1158/2159-8290.22532702.v1,https://api.crossref.org/works/10.1158/2159-8290.22532702.v1,match,"Supp. Tables S1, S3-S15, S20, and S23 from Genetic Mechanisms of Immune Evasion in Colorectal Cancer",10.1158/2159-8290.22532702.v1
+10,NCI,,https://docs.gdc.cancer.gov/Encyclopedia/pages/TCGA_Barcode/,match,TCGA Barcode,
+11,DataCite,10.7937/K9/TCIA.2018.Y75F9W1,https://api.datacite.org/dois/10.7937/K9/TCIA.2018.Y75F9W1,match,Tumor-Infiltrating Lymphocytes Maps from TCGA H&E Whole Slide Pathology Images,10.7937/k9/tcia.2018.y75f9w1
+12,Crossref,10.1007/bf02294164,https://api.crossref.org/works/10.1007/bf02294164,match,The Polyserial Correlation Coefficient,10.1007/bf02294164
+13,Crossref,10.1016/0304-4076(85)90158-7,https://api.crossref.org/works/10.1016/0304-4076(85)90158-7,match,Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties,10.1016/0304-4076(85)90158-7
+14,Crossref,10.1038/s41597-026-09096-w,https://api.crossref.org/works/10.1038/s41597-026-09096-w,unverified HTTPError,,
+15,DataCite,10.5281/zenodo.21985179,https://api.datacite.org/dois/10.5281/zenodo.21985179,match,Pathomics tumor-infiltrating lymphocytes maps in colorectal cancer for translational immuno-oncology,10.5281/zenodo.21985179
+16,Crossref,10.1038/s41587-020-0546-8,https://api.crossref.org/works/10.1038/s41587-020-0546-8,match,Visualizing and interpreting cancer genomics data via the Xena platform,10.1038/s41587-020-0546-8
+17,Crossref,10.1038/s43856-022-00186-5,https://api.crossref.org/works/10.1038/s43856-022-00186-5,match,TIAToolbox as an end-to-end library for advanced tissue image analytics,10.1038/s43856-022-00186-5
+18,DataCite,10.5281/zenodo.1214456,https://api.datacite.org/dois/10.5281/zenodo.1214456,match,"100,000 Histological Images Of Human Colorectal Cancer And Healthy Tissue",10.5281/zenodo.1214456
+19,Crossref,10.1109/ISBI.2009.5193250,https://api.crossref.org/works/10.1109/ISBI.2009.5193250,match,A method for normalizing histology slides for quantitative analysis,10.1109/isbi.2009.5193250
+20,Crossref,10.1109/38.946629,https://api.crossref.org/works/10.1109/38.946629,match,Color transfer between images,10.1109/38.946629
+21,Crossref,10.1016/j.media.2019.101563,https://api.crossref.org/works/10.1016/j.media.2019.101563,match,Hover-Net: Simultaneous segmentation and classification of nuclei in multi-tissue histology images,10.1016/j.media.2019.101563
+22,Crossref,10.1109/ICCV.2017.74,https://api.crossref.org/works/10.1109/ICCV.2017.74,match,Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization,10.1109/iccv.2017.74
+23,Crossref,10.7326/M22-0844,https://api.crossref.org/works/10.7326/M22-0844,match,Assessing Performance and Clinical Usefulness in Prediction Models With Survival Outcomes: Practical Guidance for Cox Proportional Hazards Models,10.7326/m22-0844
+24,Crossref,10.1002/bimj.200610301,https://api.crossref.org/works/10.1002/bimj.200610301,match,Consistent Estimation of the Expected Brier Score in General Survival Models with Right‐Censored Event Times,10.1002/bimj.200610301
+25,Crossref,10.1186/1472-6947-8-53,https://api.crossref.org/works/10.1186/1472-6947-8-53,match,"Extensions to decision curve analysis, a novel method for evaluating diagnostic tests, prediction models and molecular markers",10.1186/1472-6947-8-53

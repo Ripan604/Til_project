@@ -1,0 +1,77 @@
+{
+  "inputs": {
+    "phase0/ANALYSIS_PLAN.md": {
+      "sha256": "5cf0cd33cc87fc10c6158a16b1ab7519febfee1456b3c8ab137dc7dc17be31eb",
+      "bytes": 14970
+    },
+    "paired/cache/manual_paired.csv": {
+      "sha256": "3549b74a83b49c86ab6497455a297e27f50446defef312e85efd8b2494f55a1f",
+      "bytes": 33431
+    },
+    "prognosis/cache/til.xlsx": {
+      "sha256": "c87d325c9cdcf6391728e36d1a830734b5e334f10d3f85eba28c8ad0bd8e713a",
+      "bytes": 1746174
+    },
+    "extension/slides/cache/files.json": {
+      "sha256": "de95e272508bb8e3fb2af007221d812b53584c00e66303c7dafb0c4310aa5610",
+      "bytes": 386222
+    },
+    "extension/slides/cache/mask_check.csv": {
+      "sha256": "090efaf4f12b60d3ffd5b4b0b5e6128fb18f9328324a9c60930078b576ff93e7",
+      "bytes": 63543
+    },
+    "extension/vision/colour.py": {
+      "sha256": "006550b50e4d6ac46ec1fe5e00837ec9baed2825efaa24bb90ccb37a0793ed30",
+      "bytes": 2738
+    },
+    "extension/vision/models.py": {
+      "sha256": "465c61a4b7326b732742f43faf4f5a8e2d4c274b37619cbc1a0c6d487bc2ead0",
+      "bytes": 3534
+    },
+    "extension/vision/probes.py": {
+      "sha256": "216f761fa16d18f7cdf4ce070c5b02ce541baadf85c5d43d9cb39edc59472ac8",
+      "bytes": 3953
+    },
+    "extension/vision/results/validation_confusion.csv": {
+      "sha256": "7397f7a3b072e6f8e69871fd060050ca0d26faaaba9a402b5afaceae0a701a65",
+      "bytes": 283
+    },
+    "extension/vision/results/DenseNet-121_test.csv": {
+      "sha256": "4c8cf9529c2e737e67e7e2b61428b98a9ce8588c728eb607fc9dd645f16d2668",
+      "bytes": 259
+    },
+    "extension/vision/cache/hub/checkpoints/densenet121-a639ec97.pth": {
+      "sha256": "a639ec97d7c33b07ae66f0b5fb7d0192f95a3b11b7576c66c0126c2a727c4395",
+      "bytes": 32342954
+    },
+    "extension/vision/cache/DenseNet-121-features.npy": {
+      "sha256": "fe4e066053eb4ae2713cd65f6e946401062afde88456ec62a8c26b20cbcf7ee9",
+      "bytes": 5382272
+    },
+    "extension/vision/cache/probes.npz": {
+      "sha256": "61a676d50c8126bbc9a800cba6f2f4420c0a877e004b22a7e95f92505d21f310",
+      "bytes": 197794296
+    },
+    "extension/vision/cache/CRC-VAL-HE-7K.zip": {
+      "sha256": "1bcb631804a7136dbea427bc83826f2b6b6f61939470d8aec4aede93bfaaf1af",
+      "bytes": 800276929
+    },
+    "extension/vision/cache/resnet18-kather100k.pth": {
+      "sha256": "5d80d1f7f5a547c89fae07eb38af0a3c08ee440208f7893c466a2a337cdd8f49",
+      "bytes": 44799245
+    }
+  },
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.2",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.3.2",
+    "torch": "2.5.1",
+    "torchvision": "0.20.1",
+    "opencv-python-headless": "4.10.0.84",
+    "Pillow": "12.2.0",
+    "pandas": "2.1.4",
+    "openpyxl": "3.1.5",
+    "threadpoolctl": "3.6.0"
+  }
+}

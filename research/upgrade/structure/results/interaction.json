@@ -1,0 +1,16 @@
+{
+  "high": 61,
+  "stable": 302,
+  "msi_other": 29,
+  "estimate": -0.29798251492912253,
+  "low": -0.4951057747467182,
+  "high_limit": -0.10030109893337405,
+  "boot_valid": 10000,
+  "studentised": -2.9410848249775303,
+  "SE": 0.1013172120703452,
+  "permutations": 10000,
+  "permutations_valid": 10000,
+  "extreme": 29,
+  "p_two_sided": 0.0029997000299970002,
+  "holm_singleton": 0.0029997000299970002
+}

@@ -1,0 +1,7 @@
+# Additional engineering tests planned before benchmark training
+
+These secondary tests answer a narrower implementation question from the original workflow. Can four common encoders supply useful tissue features with a small labelled training set? They have no patient outcomes. They do not change the primary clinical analysis or the frozen tissue application.
+
+Use one deterministic contiguous block of 96 images per class in the NCT-CRC-HE-100K archive, with the starting offset chosen by a fixed pseudorandom seed per class. This reduces network load and is a convenience training sample. Preserve a distinct CRC-VAL-HE-7K test set, 50 patches per class drawn by seed without using model scores. Use identical patches for all methods. Fit standardised, regularised multinomial logistic regression on frozen ImageNet ResNet-18, DenseNet-121, EfficientNet-B0 and DeiT-Tiny features. Report accuracy, macro F1, stroma recall and precision for each fixed method, no search or post-test model selection. ImageNet training and NCT supervised tissue classification are separate tasks. The small probes must not replace the prespecified ResNet-18 Kather model in the clinical pilot.
+
+Construct Grad-CAM and gradient saliency for the predicted tissue class in the prespecified model. Use recorded centre patches in a deterministic example selection, with the cell model overlay in a separate panel. Attention maps from the transformer probe are exploratory. These images cannot establish cell identity or causation.

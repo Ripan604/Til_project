@@ -1,0 +1,14 @@
+{
+  "design": "cube",
+  "frame_n": 392,
+  "selected_n": 80,
+  "missing_size": 0,
+  "inclusion_probability": 0.20408163265306123,
+  "roster_sha256": "8523fcd220936d87dc7f6b66f63f5ee1c34550eee983dc43854e7b89bd7ca168",
+  "selected_bytes": 50146346153,
+  "largest_selected_slide_bytes": 2029458767,
+  "max_abs_SMD": 0.11359236684941296,
+  "over_0_1": 3,
+  "number_of_margins": 28,
+  "acquired_bytes": 0
+}

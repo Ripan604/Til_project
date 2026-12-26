@@ -1,0 +1,178 @@
+{
+  "pmcid": "PMC8750571",
+  "doi": "10.3390/cancers14010163",
+  "listing": 200,
+  "attachments": [
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8750571.1/cancers-14-00163-s001.zip",
+      "bytes": 3101122,
+      "SupplementaryData1_cohort_scores.xlsx": {
+        "sheets": {
+          "TCGA_patientID": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Tumor-stroma ratio (TSR)": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Gene_sets": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Gene_set_enrichment_scores": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Consensus_Molecular_Subtypes": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "RiskScores_TCGA_COAD": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "RiskScores_GSE17538": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "SupplementaryData2_signature_construction.xlsx": {
+        "sheets": {
+          "Stromal_gene_expression": [
+            "Supplementary Data 2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Mean_expression_cell_population": [
+            "Supplementary Data 2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Z-scores_signature_inclusion": [
+            "Supplementary Data 2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "sha256": "9f8cdd002233f706d6f365176f40be1ed3526d4645e4eb895b8b0760eecb70b7"
+    }
+  ]
+}

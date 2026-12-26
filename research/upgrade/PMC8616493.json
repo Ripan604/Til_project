@@ -1,0 +1,66 @@
+{
+  "pmcid": "PMC8616493",
+  "doi": "10.3390/cells10112935",
+  "listing": 200,
+  "attachments": [
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8616493.1/cells-10-02935-s001.zip",
+      "bytes": 754101,
+      "SupplementaryDataS1_computed_scores.xlsx": {
+        "sheets": {
+          "TCGA_patientID": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Computed_scores": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "TMB": [
+            "Supplementary Data 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "Gene_lists": [
+            "BIOCARTA_TGFB_PATHWAY",
+            "BIOCARTA_CXCR4_PATHWAY"
+          ],
+          "Abbreviations": [
+            "Abbreviations",
+            ""
+          ]
+        }
+      },
+      "sha256": "fce2c2731efeb866cf6ea768d4d424e742e342eacaa9b121a5e3867867be5408"
+    }
+  ]
+}

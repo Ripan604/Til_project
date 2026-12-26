@@ -1,0 +1,8 @@
+tree f872191a26a9875110e3062977eae64a9569aa26
+parent 6b71c171d34603eb121a5f900ba4ad35e8884f97
+author Research workflow <local-record@localhost> 1798209954 +0530
+committer Research workflow <local-record@localhost> 1798209954 +0530
+
+Add paired tests, transfer benchmarks, survival refits, IEEE source and numerical audit
+
+Correction to 6b71c17: Finnish specification and SHA files predate inference, but that Git commit was made afterwards. Details in CHANGELOG.md.

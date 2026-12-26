@@ -1,0 +1,234 @@
+{
+  "pmcid": "PMC10238095",
+  "doi": "10.7554/eLife.86032",
+  "listing": 200,
+  "attachments": [
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10238095.1/elife-86032-mdarchecklist1.docx",
+      "bytes": 102059
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10238095.1/elife-86032-supp1.xlsx",
+      "bytes": 495299,
+      "sheets": {
+        "Supplementary file 1a": [
+          "Signature",
+          "Source",
+          "Category",
+          "Genes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "Supplementary file 1b": [
+          "",
+          "T cells",
+          "NK cells",
+          "Effector cells",
+          "B cells",
+          "Th1 cells",
+          "Th2 cells",
+          "Th17 cells",
+          "Treg cells",
+          "Tfh cells",
+          "M1 macrophages",
+          "M2 macrophages",
+          "DCs",
+          "aDCs",
+          "iDCs",
+          "pDCs",
+          "MDSCs",
+          "Neutrophils",
+          "Mast cells",
+          "T cell co inhibition"
+        ],
+        "Supplementary file 1c": [
+          "Dataset",
+          "Source",
+          "Data accession",
+          "platform",
+          "Normalisation",
+          "tumor samples",
+          "normal samples",
+          "Available DFS data",
+          "Available OS data",
+          "cohort"
+        ],
+        "Supplementary file 1d": [
+          "Univariate cox analysis and Kaplan-Meier method showed that the ability of of each TME signature to predict disease-free",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Univariate cox analysis and Kaplan-Meier method showed that the ability of of each TME signature to predict overall surv",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Univariate cox analysis and Kaplan-Meier method showed that the ability of of each TME signature to predict disease-free",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "Supplementary file 1e": [
+          "Metabolism signatures",
+          "C1 vs the other subtypes",
+          "",
+          "",
+          "",
+          "C2 vs the other subtypes",
+          "",
+          "",
+          "",
+          "C3 vs the other subtypes",
+          "",
+          "",
+          "",
+          "C4 vs the other subtypes",
+          "",
+          "",
+          "",
+          "category"
+        ],
+        "Supplementary file 1f": [
+          "id",
+          "CCCRC",
+          "age (continuous variable)",
+          "age (<=65yr, >65yr)",
+          "gender",
+          "pt",
+          "pn",
+          "pm",
+          "TNM_stage",
+          "grade",
+          "DFS",
+          "DFStime_months",
+          "OS",
+          "OStime_months",
+          "MSI_status",
+          "CIMP_subtype",
+          "CMS",
+          "Tumor_Site",
+          "Adjuvant_chemotherapy",
+          "kras_mut"
+        ],
+        "Supplementary file 1g": [
+          "Clinicopathological characteristics",
+          "",
+          "All samples",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "P value"
+        ],
+        "Supplementary file 1h": [
+          "Multivariate Cox proportional hazard regression analysis",
+          "Disease-free survival",
+          "",
+          "",
+          "",
+          "Overall survival",
+          "",
+          "",
+          ""
+        ],
+        "Supplementary file 1i": [
+          "id",
+          "CCCRC",
+          "immunophenotype"
+        ]
+      },
+      "sha256": "6a476f35f10a40c41420f350174be019f386928bd73d4de59ae9260c628af82f"
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10238095.1/elife-86032-supp2.xlsx",
+      "bytes": 30342618
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10238095.1/elife-86032-supp3.xlsx",
+      "bytes": 100179,
+      "sheets": {
+        "Supplementary file 3a": [
+          "Gene",
+          "CCCRC"
+        ],
+        "Supplementary file 3b": [
+          "id",
+          "CCCRC",
+          "cell_line_name",
+          "Fraction Genome Altered (FGA)",
+          "Tumor mutation burden (TMB) (nonsynonymous)",
+          "Microsatellite (MSI) status"
+        ],
+        "Supplementary file 3c": [
+          "Gene",
+          "CCCRC"
+        ],
+        "Supplementary file 3d": [
+          "CCCRC classifier (xgboost algorithm)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "CCCRC classifier (xgboost algorithm)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "Supplementary file 3e": [
+          "genes",
+          "signatures"
+        ],
+        "Supplementary file 3f": [
+          "Regulon",
+          "type"
+        ],
+        "Supplementary file 3g": [
+          "gene",
+          "class",
+          "classification system"
+        ],
+        "Supplementary file 3h": [
+          "Dataset",
+          "Source",
+          "Data accession",
+          "Platform",
+          "Normalisation",
+          "Available treament data",
+          "Treament type",
+          "Available PFS/DFS data",
+          "Available OS data",
+          "RAS mutation/wild",
+          "Available treament response data"
+        ]
+      },
+      "sha256": "740090d956efab3da50b29f34b4382dc7a0ea7a72b8ff0fd4142baa6bc4ae6cc"
+    }
+  ]
+}

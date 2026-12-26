@@ -1,0 +1,381 @@
+[
+  {
+    "number": 1,
+    "key": "galon",
+    "work": "Type, Density, and Location of Immune Cells Within Human Colorectal Tumors Predict Clinical Outcome",
+    "journal": "Science",
+    "year": 2006,
+    "doi": "10.1126/science.1129139",
+    "url": "https://doi.org/10.1126/science.1129139",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/17008531/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 2,
+    "key": "pages",
+    "work": "International validation of the consensus Immunoscore for the classification of colon cancer: a prognostic and accuracy study",
+    "journal": "The Lancet",
+    "year": 2018,
+    "doi": "10.1016/S0140-6736(18)30789-X",
+    "url": "https://doi.org/10.1016/S0140-6736(18)30789-X",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/29754777/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 3,
+    "key": "cai",
+    "work": "Artificial intelligence-based analysis of tumor-infiltrating lymphocyte spatial distribution for colorectal cancer prognosis",
+    "journal": "Chinese Medical Journal",
+    "year": 2024,
+    "doi": "10.1097/CM9.0000000000002964",
+    "url": "https://doi.org/10.1097/CM9.0000000000002964",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/38238158/"
+      ],
+      [
+        "PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10876244/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 4,
+    "key": "millward",
+    "work": "Automated deep learning-based assessment of tumour-infiltrating lymphocyte density determines prognosis in colorectal cancer",
+    "journal": "Journal of Translational Medicine",
+    "year": 2025,
+    "doi": "10.1186/s12967-025-06254-3",
+    "url": "https://doi.org/10.1186/s12967-025-06254-3",
+    "alternate": [
+      [
+        "PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11892243/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 5,
+    "key": "koh",
+    "work": "Artificial intelligence-powered H&E-based quantification of spatial tumor-infiltrating lymphocyte distribution identifies prognostic immune niches in colorectal cancer",
+    "journal": "Cancer Immunology, Immunotherapy",
+    "year": 2026,
+    "doi": "10.1007/s00262-026-04409-9",
+    "url": "https://doi.org/10.1007/s00262-026-04409-9",
+    "alternate": [
+      [
+        "PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13139513/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 6,
+    "key": "saltz",
+    "work": "Spatial Organization and Molecular Correlation of Tumor-Infiltrating Lymphocytes Using Deep Learning on Pathology Images",
+    "journal": "Cell Reports",
+    "year": 2018,
+    "doi": "10.1016/j.celrep.2018.03.086",
+    "url": "https://doi.org/10.1016/j.celrep.2018.03.086",
+    "alternate": [
+      [
+        "PMC",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5943714/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 7,
+    "key": "liu",
+    "work": "An Integrated TCGA Pan-Cancer Clinical Data Resource to Drive High-Quality Survival Outcome Analytics",
+    "journal": "Cell",
+    "year": 2018,
+    "doi": "10.1016/j.cell.2018.02.052",
+    "url": "https://doi.org/10.1016/j.cell.2018.02.052",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/29625055/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 8,
+    "key": "grasso",
+    "work": "Genetic Mechanisms of Immune Evasion in Colorectal Cancer",
+    "journal": "Cancer Discovery",
+    "year": 2018,
+    "doi": "10.1158/2159-8290.CD-17-1327",
+    "url": "https://doi.org/10.1158/2159-8290.CD-17-1327",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/29510987/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 9,
+    "key": "grassoData",
+    "work": "Supp. Tables S1, S3-S15, S20, and S23 from Genetic Mechanisms of Immune Evasion in Colorectal Cancer",
+    "journal": "AACR Figshare",
+    "year": 2023,
+    "doi": "10.1158/2159-8290.22532702.v1",
+    "url": "https://doi.org/10.1158/2159-8290.22532702.v1",
+    "alternate": [
+      [
+        "XLSX",
+        "https://ndownloader.figshare.com/files/39995939"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 10,
+    "key": "barcode",
+    "work": "TCGA Barcode",
+    "journal": "NCI Genomic Data Commons",
+    "year": "2026 (accessed)",
+    "doi": "",
+    "url": "https://docs.gdc.cancer.gov/Encyclopedia/pages/TCGA_Barcode/",
+    "alternate": [],
+    "registry": "NCI"
+  },
+  {
+    "number": 11,
+    "key": "masks",
+    "work": "Tumor-Infiltrating Lymphocytes Maps from TCGA H&E Whole Slide Pathology Images",
+    "journal": "The Cancer Imaging Archive",
+    "year": 2018,
+    "doi": "10.7937/K9/TCIA.2018.Y75F9W1",
+    "url": "https://doi.org/10.7937/K9/TCIA.2018.Y75F9W1",
+    "alternate": [],
+    "registry": "DataCite"
+  },
+  {
+    "number": 12,
+    "key": "polyserial",
+    "work": "The Polyserial Correlation Coefficient",
+    "journal": "Psychometrika",
+    "year": 1982,
+    "doi": "10.1007/bf02294164",
+    "url": "https://doi.org/10.1007/bf02294164",
+    "alternate": [],
+    "registry": "Crossref"
+  },
+  {
+    "number": 13,
+    "key": "hc3",
+    "work": "Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties",
+    "journal": "Journal of Econometrics",
+    "year": 1985,
+    "doi": "10.1016/0304-4076(85)90158-7",
+    "url": "https://doi.org/10.1016/0304-4076(85)90158-7",
+    "alternate": [
+      [
+        "RePEc",
+        "https://ideas.repec.org/a/eee/econom/v29y1985i3p305-325.html"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 14,
+    "key": "zhang",
+    "work": "Pathomics tumor infiltrating lymphocytes maps in colorectal cancer for translational immuno-oncology research",
+    "journal": "Scientific Data",
+    "year": 2026,
+    "doi": "10.1038/s41597-026-09096-w",
+    "url": "https://doi.org/10.1038/s41597-026-09096-w",
+    "alternate": [
+      [
+        "OpenAlex",
+        "https://openalex.org/works/W7253916375"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 15,
+    "key": "zhangData",
+    "work": "Pathomics tumor-infiltrating lymphocytes maps in colorectal cancer for translational immuno-oncology",
+    "journal": "Zenodo",
+    "year": 2026,
+    "doi": "10.5281/zenodo.21985179",
+    "url": "https://doi.org/10.5281/zenodo.21985179",
+    "alternate": [],
+    "registry": "DataCite"
+  },
+  {
+    "number": 16,
+    "key": "xena",
+    "work": "Visualizing and interpreting cancer genomics data via the Xena platform",
+    "journal": "Nature Biotechnology",
+    "year": 2020,
+    "doi": "10.1038/s41587-020-0546-8",
+    "url": "https://doi.org/10.1038/s41587-020-0546-8",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/32444850/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 17,
+    "key": "tia",
+    "work": "TIAToolbox as an end-to-end library for advanced tissue image analytics",
+    "journal": "Communications Medicine",
+    "year": 2022,
+    "doi": "10.1038/s43856-022-00186-5",
+    "url": "https://doi.org/10.1038/s43856-022-00186-5",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/36168445/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 18,
+    "key": "nct",
+    "work": "100,000 Histological Images Of Human Colorectal Cancer And Healthy Tissue",
+    "journal": "Zenodo",
+    "year": 2018,
+    "doi": "10.5281/zenodo.1214456",
+    "url": "https://doi.org/10.5281/zenodo.1214456",
+    "alternate": [],
+    "registry": "DataCite"
+  },
+  {
+    "number": 19,
+    "key": "macenko",
+    "work": "A method for normalizing histology slides for quantitative analysis",
+    "journal": "2009 IEEE International Symposium on Biomedical Imaging: From Nano to Macro",
+    "year": 2009,
+    "doi": "10.1109/ISBI.2009.5193250",
+    "url": "https://doi.org/10.1109/ISBI.2009.5193250",
+    "alternate": [
+      [
+        "PDF",
+        "https://www.cs.unc.edu/~mn/sites/default/files/macenko2009.pdf"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 20,
+    "key": "reinhard",
+    "work": "Color transfer between images",
+    "journal": "IEEE Computer Graphics and Applications",
+    "year": 2001,
+    "doi": "10.1109/38.946629",
+    "url": "https://doi.org/10.1109/38.946629",
+    "alternate": [
+      [
+        "PDF",
+        "https://www.cs.tau.ac.il/~turkel/imagepapers/ColorTransfer.pdf"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 21,
+    "key": "hover",
+    "work": "Hover-Net: Simultaneous segmentation and classification of nuclei in multi-tissue histology images",
+    "journal": "Medical Image Analysis",
+    "year": 2019,
+    "doi": "10.1016/j.media.2019.101563",
+    "url": "https://doi.org/10.1016/j.media.2019.101563",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/31561183/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 22,
+    "key": "gradcam",
+    "work": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+    "journal": "2017 IEEE International Conference on Computer Vision (ICCV)",
+    "year": 2017,
+    "doi": "10.1109/ICCV.2017.74",
+    "url": "https://doi.org/10.1109/ICCV.2017.74",
+    "alternate": [
+      [
+        "DBLP",
+        "https://dblp.org/rec/conf/iccv/SelvarajuCDVPB17.html"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 23,
+    "key": "mclernon",
+    "work": "Assessing Performance and Clinical Usefulness in Prediction Models With Survival Outcomes: Practical Guidance for Cox Proportional Hazards Models",
+    "journal": "Annals of Internal Medicine",
+    "year": 2023,
+    "doi": "10.7326/M22-0844",
+    "url": "https://doi.org/10.7326/M22-0844",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/36571841/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 24,
+    "key": "gerds",
+    "work": "Consistent Estimation of the Expected Brier Score in General Survival Models with Right\u2010Censored Event Times",
+    "journal": "Biometrical Journal",
+    "year": 2006,
+    "doi": "10.1002/bimj.200610301",
+    "url": "https://doi.org/10.1002/bimj.200610301",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/17240660/"
+      ]
+    ],
+    "registry": "Crossref"
+  },
+  {
+    "number": 25,
+    "key": "vickers",
+    "work": "Extensions to decision curve analysis, a novel method for evaluating diagnostic tests, prediction models and molecular markers",
+    "journal": "BMC Medical Informatics and Decision Making",
+    "year": 2008,
+    "doi": "10.1186/1472-6947-8-53",
+    "url": "https://doi.org/10.1186/1472-6947-8-53",
+    "alternate": [
+      [
+        "PubMed",
+        "https://pubmed.ncbi.nlm.nih.gov/19036144/"
+      ]
+    ],
+    "registry": "Crossref"
+  }
+]

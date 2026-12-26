@@ -1,0 +1,59 @@
+{
+  "AI": 556,
+  "clinical": 555,
+  "COAD": 414,
+  "grades": 425,
+  "paired": 392,
+  "phenotype": 189,
+  "area": 311,
+  "expression": 391,
+  "AI2": 324,
+  "core": 366,
+  "core_risk": [
+    49,
+    178,
+    139
+  ],
+  "core_events": 79,
+  "core_age": [
+    59.0,
+    68.5,
+    77.0
+  ],
+  "core_sex": 192,
+  "core_stage": [
+    67,
+    140,
+    112,
+    47
+  ],
+  "core_score": [
+    2.449004286865,
+    6.403810195975,
+    11.7351497504
+  ],
+  "extended": 340,
+  "extended_risk": [
+    45,
+    167,
+    128
+  ],
+  "extended_events": 74,
+  "extended_age": [
+    59.0,
+    69.0,
+    77.0
+  ],
+  "extended_sex": 177,
+  "extended_stage": [
+    62,
+    128,
+    105,
+    45
+  ],
+  "extended_score": [
+    2.2332164428750003,
+    6.16728660264,
+    11.5640875586
+  ]
+}

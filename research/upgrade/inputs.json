@@ -1,0 +1,15 @@
+{
+  "lock_time": "2026-12-25T19:26:58.312280+05:30",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "sha256": {
+    "ANALYSIS_PLAN.md": "5cf0cd33cc87fc10c6158a16b1ab7519febfee1456b3c8ab137dc7dc17be31eb",
+    "ADDENDUM.md": "07d95e524cb96be262f7a87fb294b329e42805fc1b10beabf732d8b7b954f2d4",
+    "../paired/cache/manual_paired.csv": "3549b74a83b49c86ab6497455a297e27f50446defef312e85efd8b2494f55a1f",
+    "../replication/cache/overlap.csv": "bd6248047bae7e1ce8750f98a2af909a405514b5bcd2b5211756c211c20e081e",
+    "../extension/rna/cache/extract.json": "77c61e3fbdeccf4e2ec4c7016fb4fd2b45dbb6ed1c50a874e3f8f479e2c5303b",
+    "../extension/stats/original_contrasts.csv": "1ea2bb6264393d3310fae2bd8d24ba410855ef01006c213374be60bac00439ad",
+    "PMC10238095.json": "64bece7dc64816c6e64ef869214176c2e2c21339b9f77720e362744d1cbac07f",
+    "PMC8616493.json": "e7c9c070784fe10388ab24c9f986ea831d866ca98286fabf8656faa726a5a118",
+    "PMC8750571.json": "f5dc54f37829864ddccacd913bbcf55b4a8c8f0c6d10e74c371fbba8f3d5f64d"
+  }
+}

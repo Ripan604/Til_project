@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the archive and the original data sources used."
+type: software
+title: "Whole-Tissue AI Scores and Compartment-Specific Lymphocyte Grades in Colon Cancer — Analysis Code and Aggregate Results"
+authors:
+  - family-names: "Bhatia"
+    given-names: "Govind"
+  - family-names: "Miglani"
+    given-names: "Vanshika"
+  - family-names: "Konar"
+    given-names: "Ripan"
+version: "1.2.0"
+keywords:
+  - colon adenocarcinoma
+  - tumour-infiltrating lymphocytes
+  - computational pathology
+  - reproducibility

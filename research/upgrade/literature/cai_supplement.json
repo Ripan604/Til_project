@@ -1,0 +1,20 @@
+{
+  "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10876244.1/cm9-137-421-s001.pdf",
+  "status": 200,
+  "bytes": 1271135,
+  "sha256": "6ad45483a8d1b684834d59811e54fbd962e000fd388759c38eea4379de8d55b8",
+  "pages": 6,
+  "embedded_files": 0,
+  "headings": [
+    "Supplementary Figure 1",
+    "Supplementary Figure 2",
+    "Supplementary Figure 3",
+    "Supplementary Figure 4",
+    "Supplementary Figure 6",
+    "Supplementary Figure 7",
+    "Supplementary Figure 8",
+    "Supplementary Method 1",
+    "Supplementary Table 1"
+  ],
+  "web_links": 0
+}

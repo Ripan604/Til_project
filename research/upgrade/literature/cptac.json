@@ -1,0 +1,82 @@
+{
+  "study": {
+    "url": "https://www.cbioportal.org/api/studies/coad_cptac_2019?projection=DETAILED",
+    "http_status": 200,
+    "sha256": "48da47f829ca6534c7f4cfc7335235829c0b8a91086c5fe6fbbf7fe02ecdbcdc",
+    "counts": {
+      "status": 1,
+      "allSampleCount": 110,
+      "sequencedSampleCount": 106,
+      "cnaSampleCount": 105,
+      "mrnaRnaSeqSampleCount": 106,
+      "mrnaRnaSeqV2SampleCount": 0,
+      "mrnaMicroarraySampleCount": 0,
+      "miRnaSampleCount": 105,
+      "methylationHm27SampleCount": 0,
+      "rppaSampleCount": 0,
+      "massSpectrometrySampleCount": 97,
+      "completeSampleCount": 0,
+      "treatmentCount": 0,
+      "structuralVariantCount": 0
+    }
+  },
+  "fields": {
+    "url": "https://www.cbioportal.org/api/studies/coad_cptac_2019/clinical-attributes",
+    "http_status": 200,
+    "sha256": "ac82a6f6bb1151d4a5bd9f2460c35438864242a2e5fe2abec5a796b9a3e1ca80",
+    "fields": [
+      "AGE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "COPY_NUMBER",
+      "DFS_MONTHS",
+      "DFS_STATUS",
+      "FRACTION_GENOME_ALTERED",
+      "HISTOLOGY",
+      "INTEGRATED_PHENOTYPE",
+      "METHYLATION_STATUS",
+      "MICRORNA_DATA",
+      "MRNA_DATA",
+      "MSI_STATUS",
+      "MUTATION_COUNT",
+      "MUTATION_PHENOTYPE",
+      "MUTATION_RATE",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "PATHOLOGY_N_STAGE",
+      "PATHOLOGY_STATUS",
+      "PATHOLOGY_T_STAGE",
+      "PHOSPHOPROTEIN",
+      "POLYPS_HISTORY",
+      "POLYPS_PRESENT",
+      "PRIMARY_SITE",
+      "PROTEIN",
+      "SAMPLE_COUNT",
+      "SEQUENCED",
+      "SEX",
+      "SOMATIC_STATUS",
+      "SPECIMEN_PRESERVATION",
+      "STAGE",
+      "TMB_NONSYNONYMOUS",
+      "TUMOR_SITE"
+    ]
+  },
+  "listing": {
+    "url": "https://www.linkedomics.org/cptac-colon/",
+    "http_status": 200,
+    "sha256": "d995244ee6074980522268e900e484723727a1ff8ed341ed613bfd353708f904",
+    "files": [
+      {
+        "url": "https://linkedomics.org/cptac-colon/Human__CPTAC_COAD__UNC__RNAseq__HiSeq_RNA__03_01_2017__BCM__Gene__BCM_RSEM_UpperQuartile_log2.cct.gz",
+        "head": 200,
+        "bytes": "3453868"
+      },
+      {
+        "url": "https://linkedomics.org/cptac-colon/Human__CPTAC_COAD__MS__Clinical__Clinical__03_01_2017__CPTAC__Clinical__BCM.tsi",
+        "head": 200,
+        "bytes": "19263"
+      }
+    ]
+  }
+}
